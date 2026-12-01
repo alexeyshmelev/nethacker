@@ -1,4 +1,29 @@
-# Changes over the parent engine (pf_s25p)
+# Changes
+
+## 2026-12-02: ascension foundation over cc37d9c
+
+- Retained the stronger historical `cc37d9c` engine portfolio and identity router.
+  No new leaderboard result is claimed for this development branch.
+- Added an exact, source-verified catalogue of 121 action indices and a partial
+  rule inventory with 72 requirements, provenance and explicit audit gaps.
+- Added guarded public-observation skill execution and a conventional ascension
+  dependency planner. Executor return values cannot manufacture successful
+  postconditions. Missing executors are visible.
+- Implemented and tested Invocation after its prerequisites have been supplied.
+  The real-engine fixture verifies the staircase after all More prompts finish.
+  Wizard mode arranges this development fixture only. The controller itself uses
+  public observations and ordinary actions. It is not connected to the bot router.
+- Fixed unsigned terminal cursor underflow in all six vendored engines.
+- Added observed, explicitly noncursed sickness potion selection at full HP in
+  all six engines, guarded quaff prompts and bounded failed-attempt retry.
+- Fixed two main-engine petrification fallbacks: no prayer rescue in Gehennom,
+  and no direct eating call for a corpse inside a bag.
+- Added complete-panel evaluation, immutable runtime provenance, clustered paired
+  comparisons and separate progression and ascension metrics. Small smoke tests
+  are labeled as integration checks, with no leaderboard extrapolation.
+- Added source audits, saved public leaderboard evidence and a staged roadmap.
+
+## Inherited changes over the parent engine (pf_s25p)
 
 - **eL1fe's fixes** (ported from eL1fe/nethacker@cfc3828, its `dag25` engine = this same base): the spell-direction fix
   (`Agent.cast` sent the compass string as keys: every aimed cast was wasted), force bolt for Wizards (from

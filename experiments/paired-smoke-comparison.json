@@ -1,0 +1,182 @@
+{
+  "baseline": {
+    "ascensions": 0,
+    "by_identity": {
+      "hea-gno-neu-fem": {
+        "ascension_rate": 0.0,
+        "ascensions": 0,
+        "episodes": 2,
+        "mean_progress": 0.028849613234046896,
+        "status_counts": {
+          "completed": 2
+        }
+      },
+      "hea-hum-neu-fem": {
+        "ascension_rate": 0.0,
+        "ascensions": 0,
+        "episodes": 2,
+        "mean_progress": 0.09518838414699342,
+        "status_counts": {
+          "completed": 2
+        }
+      },
+      "sam-hum-law-fem": {
+        "ascension_rate": 0.0,
+        "ascensions": 0,
+        "episodes": 2,
+        "mean_progress": 0.022485886185145264,
+        "status_counts": {
+          "completed": 2
+        }
+      },
+      "val-dwa-law-fem": {
+        "ascension_rate": 0.0,
+        "ascensions": 0,
+        "episodes": 2,
+        "mean_progress": 0.02663456128384286,
+        "status_counts": {
+          "completed": 2
+        }
+      }
+    },
+    "dungeons": 2,
+    "eligible_for_comparison": true,
+    "episodes": 8,
+    "identities": 4,
+    "kind": "executed",
+    "macro_ascension_rate": 0.0,
+    "macro_mean_progress": 0.04328961121250711,
+    "normalized_bot_failure_rows": 0,
+    "panel": "four-engine-contract-smoke-v1",
+    "purpose": "smoke",
+    "runtime_fingerprint": "a8e8429fc0e981e7a1706e5ae28918de71ffce6e7b7bb22dba8cf50cc69b18f1",
+    "solution_id": "runtime-tree-sha256:19717e8b1df0a47029518d977540eb0d4f279c91029a1012f2fe2f62ee9f2ead",
+    "status_counts": {
+      "completed": 8
+    }
+  },
+  "by_identity": {
+    "hea-gno-neu-fem": {
+      "ascension_noninferiority_bound_passes": false,
+      "ascension_rate_delta": 0.0,
+      "dungeons": 2,
+      "progress_delta": 0.0,
+      "progress_noninferiority_bound_passes": false,
+      "simultaneous_ascension_lower": -1.0,
+      "simultaneous_progress_lower": -1.0
+    },
+    "hea-hum-neu-fem": {
+      "ascension_noninferiority_bound_passes": false,
+      "ascension_rate_delta": 0.0,
+      "dungeons": 2,
+      "progress_delta": 0.0,
+      "progress_noninferiority_bound_passes": false,
+      "simultaneous_ascension_lower": -1.0,
+      "simultaneous_progress_lower": -1.0
+    },
+    "sam-hum-law-fem": {
+      "ascension_noninferiority_bound_passes": false,
+      "ascension_rate_delta": 0.0,
+      "dungeons": 2,
+      "progress_delta": 0.0,
+      "progress_noninferiority_bound_passes": false,
+      "simultaneous_ascension_lower": -1.0,
+      "simultaneous_progress_lower": -1.0
+    },
+    "val-dwa-law-fem": {
+      "ascension_noninferiority_bound_passes": false,
+      "ascension_rate_delta": 0.0,
+      "dungeons": 2,
+      "progress_delta": 0.0,
+      "progress_noninferiority_bound_passes": false,
+      "simultaneous_ascension_lower": -1.0,
+      "simultaneous_progress_lower": -1.0
+    }
+  },
+  "candidate": {
+    "ascensions": 0,
+    "by_identity": {
+      "hea-gno-neu-fem": {
+        "ascension_rate": 0.0,
+        "ascensions": 0,
+        "episodes": 2,
+        "mean_progress": 0.028849613234046896,
+        "status_counts": {
+          "completed": 2
+        }
+      },
+      "hea-hum-neu-fem": {
+        "ascension_rate": 0.0,
+        "ascensions": 0,
+        "episodes": 2,
+        "mean_progress": 0.09518838414699342,
+        "status_counts": {
+          "completed": 2
+        }
+      },
+      "sam-hum-law-fem": {
+        "ascension_rate": 0.0,
+        "ascensions": 0,
+        "episodes": 2,
+        "mean_progress": 0.022485886185145264,
+        "status_counts": {
+          "completed": 2
+        }
+      },
+      "val-dwa-law-fem": {
+        "ascension_rate": 0.0,
+        "ascensions": 0,
+        "episodes": 2,
+        "mean_progress": 0.02663456128384286,
+        "status_counts": {
+          "completed": 2
+        }
+      }
+    },
+    "dungeons": 2,
+    "eligible_for_comparison": true,
+    "episodes": 8,
+    "identities": 4,
+    "kind": "executed",
+    "macro_ascension_rate": 0.0,
+    "macro_mean_progress": 0.04328961121250711,
+    "normalized_bot_failure_rows": 0,
+    "panel": "four-engine-contract-smoke-v1",
+    "purpose": "smoke",
+    "runtime_fingerprint": "a8e8429fc0e981e7a1706e5ae28918de71ffce6e7b7bb22dba8cf50cc69b18f1",
+    "solution_id": "runtime-tree-sha256:fabb456e92afe8240778da28ec89a4c003c0512c154eb120208309078f459da0",
+    "status_counts": {
+      "completed": 8
+    }
+  },
+  "direction": "candidate minus baseline",
+  "macro_ascension_rate_delta": 0.0,
+  "macro_progress_delta": 0.0,
+  "paired_dungeon_bootstrap": {
+    "alpha": 0.05,
+    "ascension_rate_percentile_interval": [
+      0.0,
+      0.0
+    ],
+    "interpretation": "Exploratory paired cluster bootstrap. A narrow or zero interval is not a rank guarantee.",
+    "progress_percentile_interval": [
+      0.0,
+      0.0
+    ],
+    "random_seed": 0,
+    "samples": 10000
+  },
+  "rank_claim": "none; an offline pairwise comparison cannot establish current leaderboard rank",
+  "simultaneous_bounds": {
+    "all_ascension_bounds_pass": false,
+    "all_progress_bounds_pass": false,
+    "assumptions": "Independent sampled dungeons, fixed policies and no test-data selection. Repeated comparisons need a separate predeclared multiplicity budget.",
+    "family_size": 8,
+    "familywise_alpha": 0.05,
+    "fresh_test_label": false,
+    "independent_units": 2,
+    "method": "one-sided Hoeffding with Bonferroni across identities and both metrics",
+    "noninferiority_margin": 0.0
+  },
+  "units": "fractions, not percentages"
+}

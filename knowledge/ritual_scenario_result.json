@@ -1,0 +1,177 @@
+{
+  "schema": "nethacker.dev-ritual/v1",
+  "dev_wizard_fixture": true,
+  "benchmark_evaluation": false,
+  "seed": 1001,
+  "version": "Unix NetHack Version 3.6.7 - last build Sat Apr 25 17:40:20 2026.",
+  "setup_steps": 177,
+  "controller_steps": 14,
+  "initial_turn": 3,
+  "completion_turn": 7,
+  "completion_modal": false,
+  "controller_succeeded": true,
+  "stair_visible_in_public_map": true,
+  "stair_look_observed": true,
+  "controller_audit": {
+    "public_observation_keys_only": true,
+    "all_controller_keycodes_in_normal_actions": true,
+    "debug_topology_used_only_by_fixture_setup": true,
+    "clue_source": "current normal vibration message on arrival",
+    "artifact_state_source": "public inventory strings",
+    "implicit_uncursed_display_disabled_for_fixture": true,
+    "fresh_controller_and_evidence_for_this_episode": true
+  },
+  "failed_reason": null,
+  "trace": [
+    {
+      "turn": 3,
+      "message": "You feel a strange vibration under your feet.",
+      "more": false,
+      "yn": false,
+      "text_entry": false,
+      "keycode": 97,
+      "status": "awaiting_item_prompt",
+      "reason": "request inventory action"
+    },
+    {
+      "turn": 3,
+      "message": "What do you want to use or apply? [cmno or ?*]",
+      "more": false,
+      "yn": true,
+      "text_entry": false,
+      "keycode": 110,
+      "status": "awaiting_observed_effect",
+      "reason": "select current inventory letter"
+    },
+    {
+      "turn": 3,
+      "message": "The Candelabrum of Invocation's candles burn brightly!",
+      "more": true,
+      "yn": false,
+      "text_entry": false,
+      "keycode": 13,
+      "status": "awaiting_observed_effect",
+      "reason": "advance observed More prompt"
+    },
+    {
+      "turn": 4,
+      "message": "The Candelabrum of Invocation glows with a strange light!",
+      "more": false,
+      "yn": false,
+      "text_entry": false,
+      "keycode": 97,
+      "status": "awaiting_item_prompt",
+      "reason": "request inventory action"
+    },
+    {
+      "turn": 4,
+      "message": "What do you want to use or apply? [cmno or ?*]",
+      "more": false,
+      "yn": true,
+      "text_entry": false,
+      "keycode": 111,
+      "status": "awaiting_observed_effect",
+      "reason": "select current inventory letter"
+    },
+    {
+      "turn": 4,
+      "message": "You ring the Bell of Opening.",
+      "more": true,
+      "yn": false,
+      "text_entry": false,
+      "keycode": 13,
+      "status": "awaiting_observed_effect",
+      "reason": "advance observed More prompt"
+    },
+    {
+      "turn": 5,
+      "message": "The Bell of Opening issues an unsettling shrill sound...",
+      "more": false,
+      "yn": false,
+      "text_entry": false,
+      "keycode": 114,
+      "status": "awaiting_item_prompt",
+      "reason": "request inventory action"
+    },
+    {
+      "turn": 5,
+      "message": "What do you want to read? [h-lp or ?*]",
+      "more": false,
+      "yn": true,
+      "text_entry": false,
+      "keycode": 112,
+      "status": "awaiting_observed_effect",
+      "reason": "select current inventory letter"
+    },
+    {
+      "turn": 6,
+      "message": "You begin to recite the runes.",
+      "more": true,
+      "yn": false,
+      "text_entry": false,
+      "keycode": 13,
+      "status": "awaiting_observed_effect",
+      "reason": "advance observed More prompt"
+    },
+    {
+      "turn": 6,
+      "message": "You turn the pages of the Book of the Dead...",
+      "more": true,
+      "yn": false,
+      "text_entry": false,
+      "keycode": 13,
+      "status": "awaiting_observed_effect",
+      "reason": "advance observed More prompt"
+    },
+    {
+      "turn": 6,
+      "message": "The floor shakes violently under you!",
+      "more": true,
+      "yn": false,
+      "text_entry": false,
+      "keycode": 13,
+      "status": "awaiting_observed_effect",
+      "reason": "advance observed More prompt"
+    },
+    {
+      "turn": 6,
+      "message": "The walls around you begin to bend and crumble!",
+      "more": true,
+      "yn": false,
+      "text_entry": false,
+      "keycode": 13,
+      "status": "awaiting_observed_effect",
+      "reason": "advance observed More prompt"
+    },
+    {
+      "turn": 6,
+      "message": "You drown the mastodon.  Welcome to experience level 2.",
+      "more": true,
+      "yn": false,
+      "text_entry": false,
+      "keycode": 13,
+      "status": "awaiting_observed_effect",
+      "reason": "advance observed More prompt"
+    },
+    {
+      "turn": 6,
+      "message": "You are standing at the top of a stairwell leading down!",
+      "more": true,
+      "yn": false,
+      "text_entry": false,
+      "keycode": 13,
+      "status": "awaiting_observed_effect",
+      "reason": "advance observed More prompt"
+    },
+    {
+      "turn": 7,
+      "message": "A tower of flame erupts from the floor under the clay golem!",
+      "more": false,
+      "yn": false,
+      "text_entry": false,
+      "keycode": null,
+      "status": "succeeded",
+      "reason": "invocation stairwell observed"
+    }
+  ]
+}

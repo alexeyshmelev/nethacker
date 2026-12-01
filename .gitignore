@@ -4,3 +4,8 @@ __pycache__/
 *.pyc
 devruns/
 dev/
+*.pyo
+.pytest_cache/
+*.nbc
+*.nbi
+experiments/**/*.log

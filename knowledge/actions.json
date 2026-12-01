@@ -1,0 +1,3066 @@
+{
+  "schema": "nethacker.actions/v1",
+  "source": {
+    "repository": "https://github.com/NetHack-LE/nle",
+    "tag": "v1.3.0",
+    "commit": "70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655",
+    "path": "nle/nethack/actions.py",
+    "url": "https://github.com/NetHack-LE/nle/blob/70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655/nle/nethack/actions.py",
+    "git_blob_sha1": "7f3ea5f86dff0797db3fe6a7df564b5d0f215b34",
+    "sha256": "132def6a1f8afbc729ff46ffca04a57cf1c56f2d0ddeaa44c0da95296e67aab4",
+    "pin_verified": true
+  },
+  "semantics": {
+    "index_is_not_keycode": true,
+    "actions_are_contextual_keystrokes": true,
+    "parameters_are_exhaustive": false,
+    "wizard_commands_in_action_table": false,
+    "mapping_scope": "exact ACTIONS tuple, including duplicate keycodes across enum classes"
+  },
+  "action_count": 121,
+  "unique_keycode_count": 118,
+  "command_count": 85,
+  "actions": [
+    {
+      "index": 0,
+      "class": "CompassDirection",
+      "name": "N",
+      "keycode": 107,
+      "source_line": 37,
+      "description": "",
+      "key": "k",
+      "aliases": [
+        "CompassDirection.N"
+      ],
+      "source_enum_aliases": [
+        "CompassCardinalDirection.N",
+        "CompassDirection.N"
+      ],
+      "same_key_indices": [
+        0
+      ],
+      "category": "movement",
+      "parameters": [],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": false,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 1,
+      "class": "CompassDirection",
+      "name": "E",
+      "keycode": 108,
+      "source_line": 38,
+      "description": "",
+      "key": "l",
+      "aliases": [
+        "CompassDirection.E"
+      ],
+      "source_enum_aliases": [
+        "CompassCardinalDirection.E",
+        "CompassDirection.E"
+      ],
+      "same_key_indices": [
+        1
+      ],
+      "category": "movement",
+      "parameters": [],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": false,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 2,
+      "class": "CompassDirection",
+      "name": "S",
+      "keycode": 106,
+      "source_line": 39,
+      "description": "",
+      "key": "j",
+      "aliases": [
+        "CompassDirection.S"
+      ],
+      "source_enum_aliases": [
+        "CompassCardinalDirection.S",
+        "CompassDirection.S"
+      ],
+      "same_key_indices": [
+        2
+      ],
+      "category": "movement",
+      "parameters": [],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": false,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 3,
+      "class": "CompassDirection",
+      "name": "W",
+      "keycode": 104,
+      "source_line": 40,
+      "description": "",
+      "key": "h",
+      "aliases": [
+        "CompassDirection.W"
+      ],
+      "source_enum_aliases": [
+        "CompassCardinalDirection.W",
+        "CompassDirection.W"
+      ],
+      "same_key_indices": [
+        3
+      ],
+      "category": "movement",
+      "parameters": [],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": false,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 4,
+      "class": "CompassDirection",
+      "name": "NE",
+      "keycode": 117,
+      "source_line": 44,
+      "description": "",
+      "key": "u",
+      "aliases": [
+        "CompassDirection.NE"
+      ],
+      "source_enum_aliases": [
+        "CompassIntercardinalDirection.NE",
+        "CompassDirection.NE"
+      ],
+      "same_key_indices": [
+        4
+      ],
+      "category": "movement",
+      "parameters": [],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": false,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 5,
+      "class": "CompassDirection",
+      "name": "SE",
+      "keycode": 110,
+      "source_line": 45,
+      "description": "",
+      "key": "n",
+      "aliases": [
+        "CompassDirection.SE"
+      ],
+      "source_enum_aliases": [
+        "CompassIntercardinalDirection.SE",
+        "CompassDirection.SE"
+      ],
+      "same_key_indices": [
+        5
+      ],
+      "category": "movement",
+      "parameters": [],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": false,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 6,
+      "class": "CompassDirection",
+      "name": "SW",
+      "keycode": 98,
+      "source_line": 46,
+      "description": "",
+      "key": "b",
+      "aliases": [
+        "CompassDirection.SW"
+      ],
+      "source_enum_aliases": [
+        "CompassIntercardinalDirection.SW",
+        "CompassDirection.SW"
+      ],
+      "same_key_indices": [
+        6
+      ],
+      "category": "movement",
+      "parameters": [],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": false,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 7,
+      "class": "CompassDirection",
+      "name": "NW",
+      "keycode": 121,
+      "source_line": 47,
+      "description": "",
+      "key": "y",
+      "aliases": [
+        "CompassDirection.NW"
+      ],
+      "source_enum_aliases": [
+        "CompassIntercardinalDirection.NW",
+        "CompassDirection.NW"
+      ],
+      "same_key_indices": [
+        7
+      ],
+      "category": "movement",
+      "parameters": [],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": false,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 8,
+      "class": "CompassDirectionLonger",
+      "name": "N",
+      "keycode": 75,
+      "source_line": 61,
+      "description": "",
+      "key": "K",
+      "aliases": [
+        "CompassDirectionLonger.N"
+      ],
+      "source_enum_aliases": [
+        "CompassCardinalDirectionLonger.N",
+        "CompassDirectionLonger.N"
+      ],
+      "same_key_indices": [
+        8
+      ],
+      "category": "movement",
+      "parameters": [],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": false,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 9,
+      "class": "CompassDirectionLonger",
+      "name": "E",
+      "keycode": 76,
+      "source_line": 62,
+      "description": "",
+      "key": "L",
+      "aliases": [
+        "CompassDirectionLonger.E"
+      ],
+      "source_enum_aliases": [
+        "CompassCardinalDirectionLonger.E",
+        "CompassDirectionLonger.E"
+      ],
+      "same_key_indices": [
+        9
+      ],
+      "category": "movement",
+      "parameters": [],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": false,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 10,
+      "class": "CompassDirectionLonger",
+      "name": "S",
+      "keycode": 74,
+      "source_line": 63,
+      "description": "",
+      "key": "J",
+      "aliases": [
+        "CompassDirectionLonger.S"
+      ],
+      "source_enum_aliases": [
+        "CompassCardinalDirectionLonger.S",
+        "CompassDirectionLonger.S"
+      ],
+      "same_key_indices": [
+        10
+      ],
+      "category": "movement",
+      "parameters": [],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": false,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 11,
+      "class": "CompassDirectionLonger",
+      "name": "W",
+      "keycode": 72,
+      "source_line": 64,
+      "description": "",
+      "key": "H",
+      "aliases": [
+        "CompassDirectionLonger.W"
+      ],
+      "source_enum_aliases": [
+        "CompassCardinalDirectionLonger.W",
+        "CompassDirectionLonger.W"
+      ],
+      "same_key_indices": [
+        11
+      ],
+      "category": "movement",
+      "parameters": [],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": false,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 12,
+      "class": "CompassDirectionLonger",
+      "name": "NE",
+      "keycode": 85,
+      "source_line": 68,
+      "description": "",
+      "key": "U",
+      "aliases": [
+        "CompassDirectionLonger.NE"
+      ],
+      "source_enum_aliases": [
+        "CompassIntercardinalDirectionLonger.NE",
+        "CompassDirectionLonger.NE"
+      ],
+      "same_key_indices": [
+        12
+      ],
+      "category": "movement",
+      "parameters": [],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": false,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 13,
+      "class": "CompassDirectionLonger",
+      "name": "SE",
+      "keycode": 78,
+      "source_line": 69,
+      "description": "",
+      "key": "N",
+      "aliases": [
+        "CompassDirectionLonger.SE"
+      ],
+      "source_enum_aliases": [
+        "CompassIntercardinalDirectionLonger.SE",
+        "CompassDirectionLonger.SE"
+      ],
+      "same_key_indices": [
+        13
+      ],
+      "category": "movement",
+      "parameters": [],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": false,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 14,
+      "class": "CompassDirectionLonger",
+      "name": "SW",
+      "keycode": 66,
+      "source_line": 70,
+      "description": "",
+      "key": "B",
+      "aliases": [
+        "CompassDirectionLonger.SW"
+      ],
+      "source_enum_aliases": [
+        "CompassIntercardinalDirectionLonger.SW",
+        "CompassDirectionLonger.SW"
+      ],
+      "same_key_indices": [
+        14
+      ],
+      "category": "movement",
+      "parameters": [],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": false,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 15,
+      "class": "CompassDirectionLonger",
+      "name": "NW",
+      "keycode": 89,
+      "source_line": 71,
+      "description": "",
+      "key": "Y",
+      "aliases": [
+        "CompassDirectionLonger.NW"
+      ],
+      "source_enum_aliases": [
+        "CompassIntercardinalDirectionLonger.NW",
+        "CompassDirectionLonger.NW"
+      ],
+      "same_key_indices": [
+        15
+      ],
+      "category": "movement",
+      "parameters": [],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": false,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 16,
+      "class": "MiscDirection",
+      "name": "UP",
+      "keycode": 60,
+      "source_line": 84,
+      "description": "go up a staircase",
+      "key": "<",
+      "aliases": [
+        "MiscDirection.UP"
+      ],
+      "source_enum_aliases": [
+        "MiscDirection.UP"
+      ],
+      "same_key_indices": [
+        16
+      ],
+      "category": "movement",
+      "parameters": [],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": false,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 17,
+      "class": "MiscDirection",
+      "name": "DOWN",
+      "keycode": 62,
+      "source_line": 85,
+      "description": "go down a staircase",
+      "key": ">",
+      "aliases": [
+        "MiscDirection.DOWN"
+      ],
+      "source_enum_aliases": [
+        "MiscDirection.DOWN"
+      ],
+      "same_key_indices": [
+        17
+      ],
+      "category": "movement",
+      "parameters": [],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": false,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 18,
+      "class": "MiscDirection",
+      "name": "WAIT",
+      "keycode": 46,
+      "source_line": 86,
+      "description": "rest one move while doing nothing / apply to self",
+      "key": ".",
+      "aliases": [
+        "MiscDirection.WAIT"
+      ],
+      "source_enum_aliases": [
+        "MiscDirection.WAIT"
+      ],
+      "same_key_indices": [
+        18
+      ],
+      "category": "movement",
+      "parameters": [],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": false,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 19,
+      "class": "MiscAction",
+      "name": "MORE",
+      "keycode": 13,
+      "source_line": 90,
+      "description": "read the next message",
+      "key": "ENTER",
+      "aliases": [
+        "MiscAction.MORE"
+      ],
+      "source_enum_aliases": [
+        "MiscAction.MORE"
+      ],
+      "same_key_indices": [
+        19
+      ],
+      "category": "interface",
+      "parameters": [],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": false,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 20,
+      "class": "Command",
+      "name": "EXTCMD",
+      "keycode": 35,
+      "source_line": 100,
+      "description": "perform an extended command",
+      "key": "#",
+      "aliases": [
+        "Command.EXTCMD"
+      ],
+      "source_enum_aliases": [
+        "Command.EXTCMD"
+      ],
+      "same_key_indices": [
+        20
+      ],
+      "category": "interface",
+      "parameters": [
+        "command_text"
+      ],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": true,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 21,
+      "class": "Command",
+      "name": "EXTLIST",
+      "keycode": 191,
+      "source_line": 101,
+      "description": "list all extended commands",
+      "key": "META-?",
+      "aliases": [
+        "Command.EXTLIST"
+      ],
+      "source_enum_aliases": [
+        "Command.EXTLIST"
+      ],
+      "same_key_indices": [
+        21
+      ],
+      "category": "information",
+      "parameters": [],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": true,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 22,
+      "class": "Command",
+      "name": "ADJUST",
+      "keycode": 225,
+      "source_line": 102,
+      "description": "adjust inventory letters",
+      "key": "META-a",
+      "aliases": [
+        "Command.ADJUST"
+      ],
+      "source_enum_aliases": [
+        "Command.ADJUST"
+      ],
+      "same_key_indices": [
+        22
+      ],
+      "category": "inventory",
+      "parameters": [
+        "inventory_item",
+        "letter"
+      ],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": true,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 23,
+      "class": "Command",
+      "name": "ANNOTATE",
+      "keycode": 193,
+      "source_line": 103,
+      "description": "name current level",
+      "key": "META-A",
+      "aliases": [
+        "Command.ANNOTATE"
+      ],
+      "source_enum_aliases": [
+        "Command.ANNOTATE"
+      ],
+      "same_key_indices": [
+        23
+      ],
+      "category": "interface",
+      "parameters": [
+        "text"
+      ],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": true,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 24,
+      "class": "Command",
+      "name": "APPLY",
+      "keycode": 97,
+      "source_line": 104,
+      "description": "apply (use) a tool (pick-axe, key, lamp...)",
+      "key": "a",
+      "aliases": [
+        "Command.APPLY"
+      ],
+      "source_enum_aliases": [
+        "Command.APPLY"
+      ],
+      "same_key_indices": [
+        24
+      ],
+      "category": "resource_use",
+      "parameters": [
+        "inventory_item",
+        "object_specific"
+      ],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": true,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 25,
+      "class": "Command",
+      "name": "ATTRIBUTES",
+      "keycode": 24,
+      "source_line": 105,
+      "description": "show your attributes",
+      "key": "CTRL-X",
+      "aliases": [
+        "Command.ATTRIBUTES"
+      ],
+      "source_enum_aliases": [
+        "Command.ATTRIBUTES"
+      ],
+      "same_key_indices": [
+        25
+      ],
+      "category": "information",
+      "parameters": [],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": true,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 26,
+      "class": "Command",
+      "name": "AUTOPICKUP",
+      "keycode": 64,
+      "source_line": 106,
+      "description": "toggle the pickup option on/off",
+      "key": "@",
+      "aliases": [
+        "Command.AUTOPICKUP"
+      ],
+      "source_enum_aliases": [
+        "Command.AUTOPICKUP"
+      ],
+      "same_key_indices": [
+        26
+      ],
+      "category": "interface",
+      "parameters": [],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": true,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 27,
+      "class": "Command",
+      "name": "CALL",
+      "keycode": 67,
+      "source_line": 107,
+      "description": "call (name) something",
+      "key": "C",
+      "aliases": [
+        "Command.CALL"
+      ],
+      "source_enum_aliases": [
+        "Command.CALL"
+      ],
+      "same_key_indices": [
+        27
+      ],
+      "category": "interface",
+      "parameters": [
+        "selection",
+        "text"
+      ],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": true,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 28,
+      "class": "Command",
+      "name": "CAST",
+      "keycode": 90,
+      "source_line": 108,
+      "description": "zap (cast) a spell",
+      "key": "Z",
+      "aliases": [
+        "Command.CAST"
+      ],
+      "source_enum_aliases": [
+        "Command.CAST"
+      ],
+      "same_key_indices": [
+        28
+      ],
+      "category": "combat",
+      "parameters": [
+        "spell",
+        "direction_or_target"
+      ],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": true,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 29,
+      "class": "Command",
+      "name": "CHAT",
+      "keycode": 227,
+      "source_line": 109,
+      "description": "talk to someone",
+      "key": "META-c",
+      "aliases": [
+        "Command.CHAT"
+      ],
+      "source_enum_aliases": [
+        "Command.CHAT"
+      ],
+      "same_key_indices": [
+        29
+      ],
+      "category": "character",
+      "parameters": [
+        "direction",
+        "dialogue"
+      ],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": true,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 30,
+      "class": "Command",
+      "name": "CLOSE",
+      "keycode": 99,
+      "source_line": 110,
+      "description": "close a door",
+      "key": "c",
+      "aliases": [
+        "Command.CLOSE"
+      ],
+      "source_enum_aliases": [
+        "Command.CLOSE"
+      ],
+      "same_key_indices": [
+        30
+      ],
+      "category": "terrain",
+      "parameters": [
+        "direction"
+      ],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": true,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 31,
+      "class": "Command",
+      "name": "CONDUCT",
+      "keycode": 195,
+      "source_line": 111,
+      "description": "list voluntary challenges you have maintained",
+      "key": "META-C",
+      "aliases": [
+        "Command.CONDUCT"
+      ],
+      "source_enum_aliases": [
+        "Command.CONDUCT"
+      ],
+      "same_key_indices": [
+        31
+      ],
+      "category": "information",
+      "parameters": [],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": true,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 32,
+      "class": "Command",
+      "name": "DIP",
+      "keycode": 228,
+      "source_line": 112,
+      "description": "dip an object into something",
+      "key": "META-d",
+      "aliases": [
+        "Command.DIP"
+      ],
+      "source_enum_aliases": [
+        "Command.DIP"
+      ],
+      "same_key_indices": [
+        32
+      ],
+      "category": "resource_use",
+      "parameters": [
+        "inventory_item",
+        "inventory_item_or_terrain",
+        "confirmation"
+      ],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": true,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 33,
+      "class": "Command",
+      "name": "DROP",
+      "keycode": 100,
+      "source_line": 113,
+      "description": "drop an item",
+      "key": "d",
+      "aliases": [
+        "Command.DROP"
+      ],
+      "source_enum_aliases": [
+        "Command.DROP"
+      ],
+      "same_key_indices": [
+        33
+      ],
+      "category": "inventory",
+      "parameters": [
+        "inventory_item",
+        "count"
+      ],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": true,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 34,
+      "class": "Command",
+      "name": "DROPTYPE",
+      "keycode": 68,
+      "source_line": 114,
+      "description": "drop specific item types",
+      "key": "D",
+      "aliases": [
+        "Command.DROPTYPE"
+      ],
+      "source_enum_aliases": [
+        "Command.DROPTYPE"
+      ],
+      "same_key_indices": [
+        34
+      ],
+      "category": "inventory",
+      "parameters": [
+        "class",
+        "menu",
+        "count"
+      ],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": true,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 35,
+      "class": "Command",
+      "name": "EAT",
+      "keycode": 101,
+      "source_line": 115,
+      "description": "eat something",
+      "key": "e",
+      "aliases": [
+        "Command.EAT"
+      ],
+      "source_enum_aliases": [
+        "Command.EAT"
+      ],
+      "same_key_indices": [
+        35
+      ],
+      "category": "resource_use",
+      "parameters": [
+        "inventory_or_floor_item",
+        "confirmation"
+      ],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": true,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 36,
+      "class": "Command",
+      "name": "ENGRAVE",
+      "keycode": 69,
+      "source_line": 116,
+      "description": "engrave writing on the floor",
+      "key": "E",
+      "aliases": [
+        "Command.ENGRAVE"
+      ],
+      "source_enum_aliases": [
+        "Command.ENGRAVE"
+      ],
+      "same_key_indices": [
+        36
+      ],
+      "category": "resource_use",
+      "parameters": [
+        "inventory_item_or_fingers",
+        "append_confirmation",
+        "text"
+      ],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": true,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 37,
+      "class": "Command",
+      "name": "ENHANCE",
+      "keycode": 229,
+      "source_line": 117,
+      "description": "advance or check weapon and spell skills",
+      "key": "META-e",
+      "aliases": [
+        "Command.ENHANCE"
+      ],
+      "source_enum_aliases": [
+        "Command.ENHANCE"
+      ],
+      "same_key_indices": [
+        37
+      ],
+      "category": "character",
+      "parameters": [
+        "skill_menu",
+        "confirmation"
+      ],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": true,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 38,
+      "class": "Command",
+      "name": "ESC",
+      "keycode": 27,
+      "source_line": 118,
+      "description": "escape from the current query/action",
+      "key": "ESC",
+      "aliases": [
+        "Command.ESC"
+      ],
+      "source_enum_aliases": [
+        "Command.ESC"
+      ],
+      "same_key_indices": [
+        38
+      ],
+      "category": "interface",
+      "parameters": [],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": true,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 39,
+      "class": "Command",
+      "name": "FIGHT",
+      "keycode": 70,
+      "source_line": 119,
+      "description": "Prefix: force fight even if you don't see a monster",
+      "key": "F",
+      "aliases": [
+        "Command.FIGHT"
+      ],
+      "source_enum_aliases": [
+        "Command.FIGHT"
+      ],
+      "same_key_indices": [
+        39
+      ],
+      "category": "movement",
+      "parameters": [
+        "direction"
+      ],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": true,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 40,
+      "class": "Command",
+      "name": "FIRE",
+      "keycode": 102,
+      "source_line": 120,
+      "description": "fire ammunition from quiver",
+      "key": "f",
+      "aliases": [
+        "Command.FIRE"
+      ],
+      "source_enum_aliases": [
+        "Command.FIRE"
+      ],
+      "same_key_indices": [
+        40
+      ],
+      "category": "combat",
+      "parameters": [
+        "direction_or_target"
+      ],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": true,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 41,
+      "class": "Command",
+      "name": "FORCE",
+      "keycode": 230,
+      "source_line": 121,
+      "description": "force a lock",
+      "key": "META-f",
+      "aliases": [
+        "Command.FORCE"
+      ],
+      "source_enum_aliases": [
+        "Command.FORCE"
+      ],
+      "same_key_indices": [
+        41
+      ],
+      "category": "terrain",
+      "parameters": [
+        "confirmation"
+      ],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": true,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 42,
+      "class": "Command",
+      "name": "GLANCE",
+      "keycode": 59,
+      "source_line": 122,
+      "description": "show what type of thing a map symbol corresponds to",
+      "key": ";",
+      "aliases": [
+        "Command.GLANCE"
+      ],
+      "source_enum_aliases": [
+        "Command.GLANCE"
+      ],
+      "same_key_indices": [
+        42
+      ],
+      "category": "information",
+      "parameters": [
+        "map_cursor"
+      ],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": true,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 43,
+      "class": "Command",
+      "name": "HISTORY",
+      "keycode": 86,
+      "source_line": 123,
+      "description": "show long version and game history",
+      "key": "V",
+      "aliases": [
+        "Command.HISTORY"
+      ],
+      "source_enum_aliases": [
+        "Command.HISTORY"
+      ],
+      "same_key_indices": [
+        43
+      ],
+      "category": "information",
+      "parameters": [],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": true,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 44,
+      "class": "Command",
+      "name": "INVENTORY",
+      "keycode": 105,
+      "source_line": 124,
+      "description": "show your inventory",
+      "key": "i",
+      "aliases": [
+        "Command.INVENTORY"
+      ],
+      "source_enum_aliases": [
+        "Command.INVENTORY"
+      ],
+      "same_key_indices": [
+        44
+      ],
+      "category": "information",
+      "parameters": [],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": true,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 45,
+      "class": "Command",
+      "name": "INVENTTYPE",
+      "keycode": 73,
+      "source_line": 125,
+      "description": "inventory specific item types",
+      "key": "I",
+      "aliases": [
+        "Command.INVENTTYPE"
+      ],
+      "source_enum_aliases": [
+        "Command.INVENTTYPE"
+      ],
+      "same_key_indices": [
+        45
+      ],
+      "category": "information",
+      "parameters": [
+        "class"
+      ],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": true,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 46,
+      "class": "Command",
+      "name": "INVOKE",
+      "keycode": 233,
+      "source_line": 126,
+      "description": "invoke an object's special powers",
+      "key": "META-i",
+      "aliases": [
+        "Command.INVOKE"
+      ],
+      "source_enum_aliases": [
+        "Command.INVOKE"
+      ],
+      "same_key_indices": [
+        46
+      ],
+      "category": "resource_use",
+      "parameters": [
+        "inventory_item",
+        "object_specific"
+      ],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": true,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 47,
+      "class": "Command",
+      "name": "JUMP",
+      "keycode": 234,
+      "source_line": 127,
+      "description": "jump to another location",
+      "key": "META-j",
+      "aliases": [
+        "Command.JUMP"
+      ],
+      "source_enum_aliases": [
+        "Command.JUMP"
+      ],
+      "same_key_indices": [
+        47
+      ],
+      "category": "movement",
+      "parameters": [
+        "map_cursor"
+      ],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": true,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 48,
+      "class": "Command",
+      "name": "KICK",
+      "keycode": 4,
+      "source_line": 128,
+      "description": "kick something",
+      "key": "CTRL-D",
+      "aliases": [
+        "Command.KICK"
+      ],
+      "source_enum_aliases": [
+        "Command.KICK"
+      ],
+      "same_key_indices": [
+        48
+      ],
+      "category": "terrain",
+      "parameters": [
+        "direction"
+      ],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": true,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 49,
+      "class": "Command",
+      "name": "KNOWN",
+      "keycode": 92,
+      "source_line": 129,
+      "description": "show what object types have been discovered",
+      "key": "\\",
+      "aliases": [
+        "Command.KNOWN"
+      ],
+      "source_enum_aliases": [
+        "Command.KNOWN"
+      ],
+      "same_key_indices": [
+        49
+      ],
+      "category": "information",
+      "parameters": [],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": true,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 50,
+      "class": "Command",
+      "name": "KNOWNCLASS",
+      "keycode": 96,
+      "source_line": 130,
+      "description": "show discovered types for one class of objects",
+      "key": "`",
+      "aliases": [
+        "Command.KNOWNCLASS"
+      ],
+      "source_enum_aliases": [
+        "Command.KNOWNCLASS"
+      ],
+      "same_key_indices": [
+        50
+      ],
+      "category": "information",
+      "parameters": [
+        "class"
+      ],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": true,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 51,
+      "class": "Command",
+      "name": "LOOK",
+      "keycode": 58,
+      "source_line": 131,
+      "description": "look at what is here",
+      "key": ":",
+      "aliases": [
+        "Command.LOOK"
+      ],
+      "source_enum_aliases": [
+        "Command.LOOK"
+      ],
+      "same_key_indices": [
+        51
+      ],
+      "category": "information",
+      "parameters": [],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": true,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 52,
+      "class": "Command",
+      "name": "LOOT",
+      "keycode": 236,
+      "source_line": 132,
+      "description": "loot a box on the floor",
+      "key": "META-l",
+      "aliases": [
+        "Command.LOOT"
+      ],
+      "source_enum_aliases": [
+        "Command.LOOT"
+      ],
+      "same_key_indices": [
+        52
+      ],
+      "category": "inventory",
+      "parameters": [
+        "container",
+        "menu",
+        "inventory_items",
+        "count"
+      ],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": true,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 53,
+      "class": "Command",
+      "name": "MONSTER",
+      "keycode": 237,
+      "source_line": 133,
+      "description": "use monster's special ability",
+      "key": "META-m",
+      "aliases": [
+        "Command.MONSTER"
+      ],
+      "source_enum_aliases": [
+        "Command.MONSTER"
+      ],
+      "same_key_indices": [
+        53
+      ],
+      "category": "combat",
+      "parameters": [
+        "form_specific"
+      ],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": true,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 54,
+      "class": "Command",
+      "name": "MOVE",
+      "keycode": 109,
+      "source_line": 134,
+      "description": "Prefix: move without picking up objects/fighting",
+      "key": "m",
+      "aliases": [
+        "Command.MOVE"
+      ],
+      "source_enum_aliases": [
+        "Command.MOVE"
+      ],
+      "same_key_indices": [
+        54
+      ],
+      "category": "movement",
+      "parameters": [
+        "direction"
+      ],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": true,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 55,
+      "class": "Command",
+      "name": "MOVEFAR",
+      "keycode": 77,
+      "source_line": 135,
+      "description": "Prefix: run without picking up objects/fighting",
+      "key": "M",
+      "aliases": [
+        "Command.MOVEFAR"
+      ],
+      "source_enum_aliases": [
+        "Command.MOVEFAR"
+      ],
+      "same_key_indices": [
+        55
+      ],
+      "category": "movement",
+      "parameters": [
+        "direction"
+      ],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": true,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 56,
+      "class": "Command",
+      "name": "OFFER",
+      "keycode": 239,
+      "source_line": 136,
+      "description": "offer a sacrifice to the gods",
+      "key": "META-o",
+      "aliases": [
+        "Command.OFFER"
+      ],
+      "source_enum_aliases": [
+        "Command.OFFER"
+      ],
+      "same_key_indices": [
+        56
+      ],
+      "category": "character",
+      "parameters": [
+        "inventory_or_floor_item"
+      ],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": true,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 57,
+      "class": "Command",
+      "name": "OPEN",
+      "keycode": 111,
+      "source_line": 137,
+      "description": "open a door",
+      "key": "o",
+      "aliases": [
+        "Command.OPEN"
+      ],
+      "source_enum_aliases": [
+        "Command.OPEN"
+      ],
+      "same_key_indices": [
+        57
+      ],
+      "category": "terrain",
+      "parameters": [
+        "direction"
+      ],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": true,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 58,
+      "class": "Command",
+      "name": "OPTIONS",
+      "keycode": 79,
+      "source_line": 138,
+      "description": "show option settings, possibly change them",
+      "key": "O",
+      "aliases": [
+        "Command.OPTIONS"
+      ],
+      "source_enum_aliases": [
+        "Command.OPTIONS"
+      ],
+      "same_key_indices": [
+        58
+      ],
+      "category": "interface",
+      "parameters": [
+        "menu",
+        "option_specific"
+      ],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": true,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 59,
+      "class": "Command",
+      "name": "OVERVIEW",
+      "keycode": 15,
+      "source_line": 139,
+      "description": "show a summary of the explored dungeon",
+      "key": "CTRL-O",
+      "aliases": [
+        "Command.OVERVIEW"
+      ],
+      "source_enum_aliases": [
+        "Command.OVERVIEW",
+        "WizardCommand.WIZWHERE"
+      ],
+      "same_key_indices": [
+        59
+      ],
+      "category": "information",
+      "parameters": [],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": true,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 60,
+      "class": "Command",
+      "name": "PAY",
+      "keycode": 112,
+      "source_line": 140,
+      "description": "pay your shopping bill",
+      "key": "p",
+      "aliases": [
+        "Command.PAY"
+      ],
+      "source_enum_aliases": [
+        "Command.PAY"
+      ],
+      "same_key_indices": [
+        60
+      ],
+      "category": "commerce",
+      "parameters": [
+        "confirmation",
+        "payment_menu"
+      ],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": true,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 61,
+      "class": "Command",
+      "name": "PICKUP",
+      "keycode": 44,
+      "source_line": 141,
+      "description": "pick up things at the current location",
+      "key": ",",
+      "aliases": [
+        "Command.PICKUP"
+      ],
+      "source_enum_aliases": [
+        "Command.PICKUP"
+      ],
+      "same_key_indices": [
+        61
+      ],
+      "category": "inventory",
+      "parameters": [
+        "menu",
+        "count"
+      ],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": true,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 62,
+      "class": "Command",
+      "name": "PRAY",
+      "keycode": 240,
+      "source_line": 142,
+      "description": "pray to the gods for help",
+      "key": "META-p",
+      "aliases": [
+        "Command.PRAY"
+      ],
+      "source_enum_aliases": [
+        "Command.PRAY"
+      ],
+      "same_key_indices": [
+        62
+      ],
+      "category": "character",
+      "parameters": [
+        "confirmation"
+      ],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": true,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 63,
+      "class": "Command",
+      "name": "PUTON",
+      "keycode": 80,
+      "source_line": 143,
+      "description": "put on an accessory (ring, amulet, etc)",
+      "key": "P",
+      "aliases": [
+        "Command.PUTON"
+      ],
+      "source_enum_aliases": [
+        "Command.PUTON"
+      ],
+      "same_key_indices": [
+        63
+      ],
+      "category": "equipment",
+      "parameters": [
+        "inventory_item",
+        "hand"
+      ],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": true,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 64,
+      "class": "Command",
+      "name": "QUAFF",
+      "keycode": 113,
+      "source_line": 144,
+      "description": "quaff (drink) something",
+      "key": "q",
+      "aliases": [
+        "Command.QUAFF"
+      ],
+      "source_enum_aliases": [
+        "Command.QUAFF"
+      ],
+      "same_key_indices": [
+        64
+      ],
+      "category": "resource_use",
+      "parameters": [
+        "inventory_item_or_terrain",
+        "confirmation"
+      ],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": true,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 65,
+      "class": "Command",
+      "name": "QUIT",
+      "keycode": 241,
+      "source_line": 145,
+      "description": "exit without saving current game",
+      "key": "META-q",
+      "aliases": [
+        "Command.QUIT"
+      ],
+      "source_enum_aliases": [
+        "Command.QUIT"
+      ],
+      "same_key_indices": [
+        65
+      ],
+      "category": "interface",
+      "parameters": [
+        "confirmation"
+      ],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": true,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 66,
+      "class": "Command",
+      "name": "QUIVER",
+      "keycode": 81,
+      "source_line": 146,
+      "description": "select ammunition for quiver",
+      "key": "Q",
+      "aliases": [
+        "Command.QUIVER"
+      ],
+      "source_enum_aliases": [
+        "Command.QUIVER"
+      ],
+      "same_key_indices": [
+        66
+      ],
+      "category": "inventory",
+      "parameters": [
+        "inventory_item"
+      ],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": true,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 67,
+      "class": "Command",
+      "name": "READ",
+      "keycode": 114,
+      "source_line": 147,
+      "description": "read a scroll or spellbook",
+      "key": "r",
+      "aliases": [
+        "Command.READ"
+      ],
+      "source_enum_aliases": [
+        "Command.READ"
+      ],
+      "same_key_indices": [
+        67
+      ],
+      "category": "resource_use",
+      "parameters": [
+        "inventory_item",
+        "effect_specific"
+      ],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": true,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 68,
+      "class": "Command",
+      "name": "REDRAW",
+      "keycode": 18,
+      "source_line": 148,
+      "description": "redraw screen",
+      "key": "CTRL-R",
+      "aliases": [
+        "Command.REDRAW"
+      ],
+      "source_enum_aliases": [
+        "Command.REDRAW"
+      ],
+      "same_key_indices": [
+        68
+      ],
+      "category": "interface",
+      "parameters": [],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": true,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 69,
+      "class": "Command",
+      "name": "REMOVE",
+      "keycode": 82,
+      "source_line": 149,
+      "description": "remove an accessory (ring, amulet, etc)",
+      "key": "R",
+      "aliases": [
+        "Command.REMOVE"
+      ],
+      "source_enum_aliases": [
+        "Command.REMOVE"
+      ],
+      "same_key_indices": [
+        69
+      ],
+      "category": "equipment",
+      "parameters": [
+        "inventory_item"
+      ],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": true,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 70,
+      "class": "Command",
+      "name": "RIDE",
+      "keycode": 210,
+      "source_line": 150,
+      "description": "mount or dismount a saddled steed",
+      "key": "META-R",
+      "aliases": [
+        "Command.RIDE"
+      ],
+      "source_enum_aliases": [
+        "Command.RIDE"
+      ],
+      "same_key_indices": [
+        70
+      ],
+      "category": "movement",
+      "parameters": [
+        "direction",
+        "confirmation"
+      ],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": true,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 71,
+      "class": "Command",
+      "name": "RUB",
+      "keycode": 242,
+      "source_line": 151,
+      "description": "rub a lamp or a stone",
+      "key": "META-r",
+      "aliases": [
+        "Command.RUB"
+      ],
+      "source_enum_aliases": [
+        "Command.RUB"
+      ],
+      "same_key_indices": [
+        71
+      ],
+      "category": "resource_use",
+      "parameters": [
+        "inventory_item",
+        "object_specific"
+      ],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": true,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 72,
+      "class": "Command",
+      "name": "RUSH",
+      "keycode": 103,
+      "source_line": 152,
+      "description": "Prefix: rush until something interesting is seen",
+      "key": "g",
+      "aliases": [
+        "Command.RUSH"
+      ],
+      "source_enum_aliases": [
+        "Command.RUSH"
+      ],
+      "same_key_indices": [
+        72
+      ],
+      "category": "movement",
+      "parameters": [
+        "direction"
+      ],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": true,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 73,
+      "class": "Command",
+      "name": "RUSH2",
+      "keycode": 71,
+      "source_line": 153,
+      "description": "Prefix: rush until something interesting is seen",
+      "key": "G",
+      "aliases": [
+        "Command.RUSH2"
+      ],
+      "source_enum_aliases": [
+        "Command.RUSH2"
+      ],
+      "same_key_indices": [
+        73
+      ],
+      "category": "movement",
+      "parameters": [
+        "direction"
+      ],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": true,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 74,
+      "class": "Command",
+      "name": "SAVE",
+      "keycode": 83,
+      "source_line": 154,
+      "description": "save the game and exit",
+      "key": "S",
+      "aliases": [
+        "Command.SAVE"
+      ],
+      "source_enum_aliases": [
+        "Command.SAVE"
+      ],
+      "same_key_indices": [
+        74
+      ],
+      "category": "interface",
+      "parameters": [
+        "confirmation"
+      ],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": true,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 75,
+      "class": "Command",
+      "name": "SEARCH",
+      "keycode": 115,
+      "source_line": 155,
+      "description": "search for traps and secret doors",
+      "key": "s",
+      "aliases": [
+        "Command.SEARCH"
+      ],
+      "source_enum_aliases": [
+        "Command.SEARCH"
+      ],
+      "same_key_indices": [
+        75
+      ],
+      "category": "terrain",
+      "parameters": [],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": true,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 76,
+      "class": "Command",
+      "name": "SEEALL",
+      "keycode": 42,
+      "source_line": 156,
+      "description": "show all equipment in use",
+      "key": "*",
+      "aliases": [
+        "Command.SEEALL"
+      ],
+      "source_enum_aliases": [
+        "Command.SEEALL"
+      ],
+      "same_key_indices": [
+        76
+      ],
+      "category": "information",
+      "parameters": [],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": true,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 77,
+      "class": "Command",
+      "name": "SEEAMULET",
+      "keycode": 34,
+      "source_line": 157,
+      "description": "show the amulet currently worn",
+      "key": "\"",
+      "aliases": [
+        "Command.SEEAMULET",
+        "TextCharacters.QUOTE"
+      ],
+      "source_enum_aliases": [
+        "TextCharacters.QUOTE",
+        "Command.SEEAMULET"
+      ],
+      "same_key_indices": [
+        77,
+        109
+      ],
+      "category": "information",
+      "parameters": [],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": true,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 78,
+      "class": "Command",
+      "name": "SEEARMOR",
+      "keycode": 91,
+      "source_line": 158,
+      "description": "show the armor currently worn",
+      "key": "[",
+      "aliases": [
+        "Command.SEEARMOR"
+      ],
+      "source_enum_aliases": [
+        "Command.SEEARMOR"
+      ],
+      "same_key_indices": [
+        78
+      ],
+      "category": "information",
+      "parameters": [],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": true,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 79,
+      "class": "Command",
+      "name": "SEEGOLD",
+      "keycode": 36,
+      "source_line": 159,
+      "description": "count your gold",
+      "key": "$",
+      "aliases": [
+        "Command.SEEGOLD",
+        "TextCharacters.DOLLAR"
+      ],
+      "source_enum_aliases": [
+        "TextCharacters.DOLLAR",
+        "Command.SEEGOLD"
+      ],
+      "same_key_indices": [
+        79,
+        120
+      ],
+      "category": "information",
+      "parameters": [],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": true,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 80,
+      "class": "Command",
+      "name": "SEERINGS",
+      "keycode": 61,
+      "source_line": 160,
+      "description": "show the ring(s) currently worn",
+      "key": "=",
+      "aliases": [
+        "Command.SEERINGS"
+      ],
+      "source_enum_aliases": [
+        "Command.SEERINGS"
+      ],
+      "same_key_indices": [
+        80
+      ],
+      "category": "information",
+      "parameters": [],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": true,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 81,
+      "class": "Command",
+      "name": "SEESPELLS",
+      "keycode": 43,
+      "source_line": 161,
+      "description": "list and reorder known spells",
+      "key": "+",
+      "aliases": [
+        "Command.SEESPELLS",
+        "TextCharacters.PLUS"
+      ],
+      "source_enum_aliases": [
+        "TextCharacters.PLUS",
+        "Command.SEESPELLS"
+      ],
+      "same_key_indices": [
+        81,
+        105
+      ],
+      "category": "information",
+      "parameters": [
+        "spell_menu"
+      ],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": true,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 82,
+      "class": "Command",
+      "name": "SEETOOLS",
+      "keycode": 40,
+      "source_line": 162,
+      "description": "show the tools currently in use\"",
+      "key": "(",
+      "aliases": [
+        "Command.SEETOOLS"
+      ],
+      "source_enum_aliases": [
+        "Command.SEETOOLS"
+      ],
+      "same_key_indices": [
+        82
+      ],
+      "category": "information",
+      "parameters": [],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": true,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 83,
+      "class": "Command",
+      "name": "SEETRAP",
+      "keycode": 94,
+      "source_line": 163,
+      "description": "show the type of adjacent trap",
+      "key": "^",
+      "aliases": [
+        "Command.SEETRAP"
+      ],
+      "source_enum_aliases": [
+        "Command.SEETRAP"
+      ],
+      "same_key_indices": [
+        83
+      ],
+      "category": "information",
+      "parameters": [
+        "direction"
+      ],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": true,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 84,
+      "class": "Command",
+      "name": "SEEWEAPON",
+      "keycode": 41,
+      "source_line": 164,
+      "description": "show the weapon currently wielded",
+      "key": ")",
+      "aliases": [
+        "Command.SEEWEAPON"
+      ],
+      "source_enum_aliases": [
+        "Command.SEEWEAPON"
+      ],
+      "same_key_indices": [
+        84
+      ],
+      "category": "information",
+      "parameters": [],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": true,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 85,
+      "class": "Command",
+      "name": "SHELL",
+      "keycode": 33,
+      "source_line": 165,
+      "description": "do a shell escape (not enabled in NLE build)",
+      "key": "!",
+      "aliases": [
+        "Command.SHELL"
+      ],
+      "source_enum_aliases": [
+        "Command.SHELL"
+      ],
+      "same_key_indices": [
+        85
+      ],
+      "category": "interface",
+      "parameters": [],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": true,
+      "runtime_note": "disabled in NLE"
+    },
+    {
+      "index": 86,
+      "class": "Command",
+      "name": "SIT",
+      "keycode": 243,
+      "source_line": 166,
+      "description": "sit down",
+      "key": "META-s",
+      "aliases": [
+        "Command.SIT"
+      ],
+      "source_enum_aliases": [
+        "Command.SIT"
+      ],
+      "same_key_indices": [
+        86
+      ],
+      "category": "terrain",
+      "parameters": [],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": true,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 87,
+      "class": "Command",
+      "name": "SWAP",
+      "keycode": 120,
+      "source_line": 167,
+      "description": "swap wielded and secondary weapons",
+      "key": "x",
+      "aliases": [
+        "Command.SWAP"
+      ],
+      "source_enum_aliases": [
+        "Command.SWAP"
+      ],
+      "same_key_indices": [
+        87
+      ],
+      "category": "combat",
+      "parameters": [],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": true,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 88,
+      "class": "Command",
+      "name": "TAKEOFF",
+      "keycode": 84,
+      "source_line": 168,
+      "description": "take off one piece of armor",
+      "key": "T",
+      "aliases": [
+        "Command.TAKEOFF"
+      ],
+      "source_enum_aliases": [
+        "Command.TAKEOFF"
+      ],
+      "same_key_indices": [
+        88
+      ],
+      "category": "equipment",
+      "parameters": [
+        "inventory_item"
+      ],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": true,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 89,
+      "class": "Command",
+      "name": "TAKEOFFALL",
+      "keycode": 65,
+      "source_line": 169,
+      "description": "remove all armor",
+      "key": "A",
+      "aliases": [
+        "Command.TAKEOFFALL"
+      ],
+      "source_enum_aliases": [
+        "Command.TAKEOFFALL"
+      ],
+      "same_key_indices": [
+        89
+      ],
+      "category": "equipment",
+      "parameters": [
+        "menu"
+      ],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": true,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 90,
+      "class": "Command",
+      "name": "TELEPORT",
+      "keycode": 20,
+      "source_line": 170,
+      "description": "teleport around the level",
+      "key": "CTRL-T",
+      "aliases": [
+        "Command.TELEPORT"
+      ],
+      "source_enum_aliases": [
+        "Command.TELEPORT"
+      ],
+      "same_key_indices": [
+        90
+      ],
+      "category": "movement",
+      "parameters": [
+        "confirmation",
+        "map_cursor"
+      ],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": true,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 91,
+      "class": "Command",
+      "name": "THROW",
+      "keycode": 116,
+      "source_line": 171,
+      "description": "throw something",
+      "key": "t",
+      "aliases": [
+        "Command.THROW"
+      ],
+      "source_enum_aliases": [
+        "Command.THROW"
+      ],
+      "same_key_indices": [
+        91
+      ],
+      "category": "combat",
+      "parameters": [
+        "inventory_item",
+        "count",
+        "direction_or_target"
+      ],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": true,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 92,
+      "class": "Command",
+      "name": "TIP",
+      "keycode": 212,
+      "source_line": 172,
+      "description": "empty a container",
+      "key": "META-T",
+      "aliases": [
+        "Command.TIP"
+      ],
+      "source_enum_aliases": [
+        "Command.TIP"
+      ],
+      "same_key_indices": [
+        92
+      ],
+      "category": "inventory",
+      "parameters": [
+        "container",
+        "confirmation"
+      ],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": true,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 93,
+      "class": "Command",
+      "name": "TRAVEL",
+      "keycode": 95,
+      "source_line": 173,
+      "description": "travel to a specific location on the map",
+      "key": "_",
+      "aliases": [
+        "Command.TRAVEL"
+      ],
+      "source_enum_aliases": [
+        "Command.TRAVEL"
+      ],
+      "same_key_indices": [
+        93
+      ],
+      "category": "movement",
+      "parameters": [
+        "map_cursor"
+      ],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": true,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 94,
+      "class": "Command",
+      "name": "TURN",
+      "keycode": 244,
+      "source_line": 174,
+      "description": "turn undead away",
+      "key": "META-t",
+      "aliases": [
+        "Command.TURN"
+      ],
+      "source_enum_aliases": [
+        "Command.TURN"
+      ],
+      "same_key_indices": [
+        94
+      ],
+      "category": "combat",
+      "parameters": [],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": true,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 95,
+      "class": "Command",
+      "name": "TWOWEAPON",
+      "keycode": 88,
+      "source_line": 175,
+      "description": "toggle two-weapon combat",
+      "key": "X",
+      "aliases": [
+        "Command.TWOWEAPON"
+      ],
+      "source_enum_aliases": [
+        "Command.TWOWEAPON"
+      ],
+      "same_key_indices": [
+        95
+      ],
+      "category": "combat",
+      "parameters": [],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": true,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 96,
+      "class": "Command",
+      "name": "UNTRAP",
+      "keycode": 245,
+      "source_line": 176,
+      "description": "untrap something",
+      "key": "META-u",
+      "aliases": [
+        "Command.UNTRAP"
+      ],
+      "source_enum_aliases": [
+        "Command.UNTRAP"
+      ],
+      "same_key_indices": [
+        96
+      ],
+      "category": "terrain",
+      "parameters": [
+        "direction",
+        "confirmation"
+      ],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": true,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 97,
+      "class": "Command",
+      "name": "VERSION",
+      "keycode": 246,
+      "source_line": 177,
+      "description": "list compile time options for this version of NetHack",
+      "key": "META-v",
+      "aliases": [
+        "Command.VERSION"
+      ],
+      "source_enum_aliases": [
+        "Command.VERSION"
+      ],
+      "same_key_indices": [
+        97
+      ],
+      "category": "information",
+      "parameters": [],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": true,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 98,
+      "class": "Command",
+      "name": "VERSIONSHORT",
+      "keycode": 118,
+      "source_line": 178,
+      "description": "show version",
+      "key": "v",
+      "aliases": [
+        "Command.VERSIONSHORT"
+      ],
+      "source_enum_aliases": [
+        "Command.VERSIONSHORT"
+      ],
+      "same_key_indices": [
+        98
+      ],
+      "category": "information",
+      "parameters": [],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": true,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 99,
+      "class": "Command",
+      "name": "WEAR",
+      "keycode": 87,
+      "source_line": 179,
+      "description": "wear a piece of armor",
+      "key": "W",
+      "aliases": [
+        "Command.WEAR"
+      ],
+      "source_enum_aliases": [
+        "Command.WEAR"
+      ],
+      "same_key_indices": [
+        99
+      ],
+      "category": "equipment",
+      "parameters": [
+        "inventory_item"
+      ],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": true,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 100,
+      "class": "Command",
+      "name": "WHATDOES",
+      "keycode": 38,
+      "source_line": 180,
+      "description": "tell what a command does",
+      "key": "&",
+      "aliases": [
+        "Command.WHATDOES"
+      ],
+      "source_enum_aliases": [
+        "Command.WHATDOES"
+      ],
+      "same_key_indices": [
+        100
+      ],
+      "category": "information",
+      "parameters": [
+        "key"
+      ],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": true,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 101,
+      "class": "Command",
+      "name": "WHATIS",
+      "keycode": 47,
+      "source_line": 181,
+      "description": "show what type of thing a symbol corresponds to",
+      "key": "/",
+      "aliases": [
+        "Command.WHATIS"
+      ],
+      "source_enum_aliases": [
+        "Command.WHATIS"
+      ],
+      "same_key_indices": [
+        101
+      ],
+      "category": "information",
+      "parameters": [
+        "map_cursor",
+        "symbol_or_text"
+      ],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": true,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 102,
+      "class": "Command",
+      "name": "WIELD",
+      "keycode": 119,
+      "source_line": 182,
+      "description": "wield (put in use) a weapon",
+      "key": "w",
+      "aliases": [
+        "Command.WIELD"
+      ],
+      "source_enum_aliases": [
+        "Command.WIELD"
+      ],
+      "same_key_indices": [
+        102
+      ],
+      "category": "equipment",
+      "parameters": [
+        "inventory_item"
+      ],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": true,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 103,
+      "class": "Command",
+      "name": "WIPE",
+      "keycode": 247,
+      "source_line": 183,
+      "description": "wipe off your face",
+      "key": "META-w",
+      "aliases": [
+        "Command.WIPE"
+      ],
+      "source_enum_aliases": [
+        "Command.WIPE"
+      ],
+      "same_key_indices": [
+        103
+      ],
+      "category": "resource_use",
+      "parameters": [],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": true,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 104,
+      "class": "Command",
+      "name": "ZAP",
+      "keycode": 122,
+      "source_line": 184,
+      "description": "zap a wand",
+      "key": "z",
+      "aliases": [
+        "Command.ZAP"
+      ],
+      "source_enum_aliases": [
+        "Command.ZAP"
+      ],
+      "same_key_indices": [
+        104
+      ],
+      "category": "combat",
+      "parameters": [
+        "inventory_item",
+        "direction_or_target"
+      ],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": true,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 105,
+      "class": "TextCharacters",
+      "name": "PLUS",
+      "keycode": 43,
+      "source_line": 18,
+      "description": "Also SEESPELLS.",
+      "key": "+",
+      "aliases": [
+        "Command.SEESPELLS",
+        "TextCharacters.PLUS"
+      ],
+      "source_enum_aliases": [
+        "TextCharacters.PLUS",
+        "Command.SEESPELLS"
+      ],
+      "same_key_indices": [
+        81,
+        105
+      ],
+      "category": "prompt_character",
+      "parameters": [],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": false,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 106,
+      "class": "TextCharacters",
+      "name": "MINUS",
+      "keycode": 45,
+      "source_line": 19,
+      "description": "",
+      "key": "-",
+      "aliases": [
+        "TextCharacters.MINUS"
+      ],
+      "source_enum_aliases": [
+        "TextCharacters.MINUS"
+      ],
+      "same_key_indices": [
+        106
+      ],
+      "category": "prompt_character",
+      "parameters": [],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": false,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 107,
+      "class": "TextCharacters",
+      "name": "SPACE",
+      "keycode": 32,
+      "source_line": 20,
+      "description": "",
+      "key": "SPACE",
+      "aliases": [
+        "TextCharacters.SPACE"
+      ],
+      "source_enum_aliases": [
+        "TextCharacters.SPACE"
+      ],
+      "same_key_indices": [
+        107
+      ],
+      "category": "prompt_character",
+      "parameters": [],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": false,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 108,
+      "class": "TextCharacters",
+      "name": "APOS",
+      "keycode": 39,
+      "source_line": 21,
+      "description": "",
+      "key": "'",
+      "aliases": [
+        "TextCharacters.APOS"
+      ],
+      "source_enum_aliases": [
+        "TextCharacters.APOS"
+      ],
+      "same_key_indices": [
+        108
+      ],
+      "category": "prompt_character",
+      "parameters": [],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": false,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 109,
+      "class": "TextCharacters",
+      "name": "QUOTE",
+      "keycode": 34,
+      "source_line": 22,
+      "description": "Also SEEAMULET.",
+      "key": "\"",
+      "aliases": [
+        "Command.SEEAMULET",
+        "TextCharacters.QUOTE"
+      ],
+      "source_enum_aliases": [
+        "TextCharacters.QUOTE",
+        "Command.SEEAMULET"
+      ],
+      "same_key_indices": [
+        77,
+        109
+      ],
+      "category": "prompt_character",
+      "parameters": [],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": false,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 110,
+      "class": "TextCharacters",
+      "name": "NUM_0",
+      "keycode": 48,
+      "source_line": 23,
+      "description": "",
+      "key": "0",
+      "aliases": [
+        "TextCharacters.NUM_0"
+      ],
+      "source_enum_aliases": [
+        "TextCharacters.NUM_0"
+      ],
+      "same_key_indices": [
+        110
+      ],
+      "category": "prompt_character",
+      "parameters": [],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": false,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 111,
+      "class": "TextCharacters",
+      "name": "NUM_1",
+      "keycode": 49,
+      "source_line": 24,
+      "description": "",
+      "key": "1",
+      "aliases": [
+        "TextCharacters.NUM_1"
+      ],
+      "source_enum_aliases": [
+        "TextCharacters.NUM_1"
+      ],
+      "same_key_indices": [
+        111
+      ],
+      "category": "prompt_character",
+      "parameters": [],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": false,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 112,
+      "class": "TextCharacters",
+      "name": "NUM_2",
+      "keycode": 50,
+      "source_line": 25,
+      "description": "",
+      "key": "2",
+      "aliases": [
+        "TextCharacters.NUM_2"
+      ],
+      "source_enum_aliases": [
+        "TextCharacters.NUM_2"
+      ],
+      "same_key_indices": [
+        112
+      ],
+      "category": "prompt_character",
+      "parameters": [],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": false,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 113,
+      "class": "TextCharacters",
+      "name": "NUM_3",
+      "keycode": 51,
+      "source_line": 26,
+      "description": "",
+      "key": "3",
+      "aliases": [
+        "TextCharacters.NUM_3"
+      ],
+      "source_enum_aliases": [
+        "TextCharacters.NUM_3"
+      ],
+      "same_key_indices": [
+        113
+      ],
+      "category": "prompt_character",
+      "parameters": [],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": false,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 114,
+      "class": "TextCharacters",
+      "name": "NUM_4",
+      "keycode": 52,
+      "source_line": 27,
+      "description": "",
+      "key": "4",
+      "aliases": [
+        "TextCharacters.NUM_4"
+      ],
+      "source_enum_aliases": [
+        "TextCharacters.NUM_4"
+      ],
+      "same_key_indices": [
+        114
+      ],
+      "category": "prompt_character",
+      "parameters": [],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": false,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 115,
+      "class": "TextCharacters",
+      "name": "NUM_5",
+      "keycode": 53,
+      "source_line": 28,
+      "description": "",
+      "key": "5",
+      "aliases": [
+        "TextCharacters.NUM_5"
+      ],
+      "source_enum_aliases": [
+        "TextCharacters.NUM_5"
+      ],
+      "same_key_indices": [
+        115
+      ],
+      "category": "prompt_character",
+      "parameters": [],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": false,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 116,
+      "class": "TextCharacters",
+      "name": "NUM_6",
+      "keycode": 54,
+      "source_line": 29,
+      "description": "",
+      "key": "6",
+      "aliases": [
+        "TextCharacters.NUM_6"
+      ],
+      "source_enum_aliases": [
+        "TextCharacters.NUM_6"
+      ],
+      "same_key_indices": [
+        116
+      ],
+      "category": "prompt_character",
+      "parameters": [],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": false,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 117,
+      "class": "TextCharacters",
+      "name": "NUM_7",
+      "keycode": 55,
+      "source_line": 30,
+      "description": "",
+      "key": "7",
+      "aliases": [
+        "TextCharacters.NUM_7"
+      ],
+      "source_enum_aliases": [
+        "TextCharacters.NUM_7"
+      ],
+      "same_key_indices": [
+        117
+      ],
+      "category": "prompt_character",
+      "parameters": [],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": false,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 118,
+      "class": "TextCharacters",
+      "name": "NUM_8",
+      "keycode": 56,
+      "source_line": 31,
+      "description": "",
+      "key": "8",
+      "aliases": [
+        "TextCharacters.NUM_8"
+      ],
+      "source_enum_aliases": [
+        "TextCharacters.NUM_8"
+      ],
+      "same_key_indices": [
+        118
+      ],
+      "category": "prompt_character",
+      "parameters": [],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": false,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 119,
+      "class": "TextCharacters",
+      "name": "NUM_9",
+      "keycode": 57,
+      "source_line": 32,
+      "description": "",
+      "key": "9",
+      "aliases": [
+        "TextCharacters.NUM_9"
+      ],
+      "source_enum_aliases": [
+        "TextCharacters.NUM_9"
+      ],
+      "same_key_indices": [
+        119
+      ],
+      "category": "prompt_character",
+      "parameters": [],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": false,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    },
+    {
+      "index": 120,
+      "class": "TextCharacters",
+      "name": "DOLLAR",
+      "keycode": 36,
+      "source_line": 33,
+      "description": "Also SEEGOLD.",
+      "key": "$",
+      "aliases": [
+        "Command.SEEGOLD",
+        "TextCharacters.DOLLAR"
+      ],
+      "source_enum_aliases": [
+        "TextCharacters.DOLLAR",
+        "Command.SEEGOLD"
+      ],
+      "same_key_indices": [
+        79,
+        120
+      ],
+      "category": "prompt_character",
+      "parameters": [],
+      "parameter_status": "curated_non_exhaustive",
+      "normal_command": false,
+      "runtime_note": "context-dependent key, parse prompts before sending"
+    }
+  ],
+  "excluded_enum_members": [
+    {
+      "class": "UnsafeActions",
+      "name": "HELP",
+      "keycode": 63,
+      "source_line": 95,
+      "description": "give a help message",
+      "key": "?"
+    },
+    {
+      "class": "UnsafeActions",
+      "name": "PREVMSG",
+      "keycode": 16,
+      "source_line": 96,
+      "description": "view recent game messages",
+      "key": "CTRL-P"
+    },
+    {
+      "class": "WizardCommand",
+      "name": "WIZDETECT",
+      "keycode": 5,
+      "source_line": 201,
+      "description": "reveal hidden things within a small radius",
+      "key": "CTRL-E"
+    },
+    {
+      "class": "WizardCommand",
+      "name": "WIZGENESIS",
+      "keycode": 7,
+      "source_line": 202,
+      "description": "create a monster",
+      "key": "CTRL-G"
+    },
+    {
+      "class": "WizardCommand",
+      "name": "WIZIDENTIFY",
+      "keycode": 9,
+      "source_line": 203,
+      "description": "identify all items in inventory",
+      "key": "CTRL-I"
+    },
+    {
+      "class": "WizardCommand",
+      "name": "WIZLEVELPORT",
+      "keycode": 22,
+      "source_line": 205,
+      "description": "teleport to another level",
+      "key": "CTRL-V"
+    },
+    {
+      "class": "WizardCommand",
+      "name": "WIZMAP",
+      "keycode": 6,
+      "source_line": 207,
+      "description": "map the level",
+      "key": "CTRL-F"
+    },
+    {
+      "class": "WizardCommand",
+      "name": "WIZWHERE",
+      "keycode": 15,
+      "source_line": 210,
+      "description": "same as OVERVIEW",
+      "key": "CTRL-O"
+    },
+    {
+      "class": "WizardCommand",
+      "name": "WIZWISH",
+      "keycode": 23,
+      "source_line": 211,
+      "description": "wish for something",
+      "key": "CTRL-W"
+    }
+  ]
+}

@@ -1,0 +1,1764 @@
+{
+  "schema": "nethacker.rules/v1",
+  "as_of": "2026-12-02",
+  "scope": {
+    "action_mapping": "complete for the pinned ACTIONS tuple",
+    "rules": "partial source-reviewed specifications plus an explicit source-module audit backlog",
+    "implemented_rule_engine": false,
+    "formally_verified": false,
+    "rules_are_exhaustive": false
+  },
+  "versions": {
+    "benchmark_commit": "2461075b5b42dcd58da1dc0ebad6f674b50590aa",
+    "benchmark_version": "0.37.9",
+    "nle_version": "1.3.0",
+    "nle_commit": "70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655",
+    "website_game_claim": "3.6.6",
+    "release_source_game_version": "3.6.7",
+    "runtime_image_verified": false,
+    "required_next_check": "Record the official pinned arena image digest and its compiled game version independently.",
+    "native_runtime_verified": true,
+    "native_runtime_version_output": "Unix NetHack Version 3.6.7 - last build Sat Apr 25 17:40:20 2026."
+  },
+  "version_sources": [
+    {
+      "repository": "dunnolab/nethackers",
+      "commit": "2461075b5b42dcd58da1dc0ebad6f674b50590aa",
+      "path": "pyproject.toml",
+      "url": "https://github.com/dunnolab/nethackers/blob/2461075b5b42dcd58da1dc0ebad6f674b50590aa/pyproject.toml"
+    },
+    {
+      "repository": "dunnolab/nethackers",
+      "commit": "2461075b5b42dcd58da1dc0ebad6f674b50590aa",
+      "path": "nle-base/Dockerfile",
+      "url": "https://github.com/dunnolab/nethackers/blob/2461075b5b42dcd58da1dc0ebad6f674b50590aa/nle-base/Dockerfile"
+    },
+    {
+      "repository": "NetHack-LE/nle",
+      "commit": "70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655",
+      "path": "include/patchlevel.h",
+      "url": "https://github.com/NetHack-LE/nle/blob/70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655/include/patchlevel.h",
+      "lines": [
+        6,
+        12
+      ]
+    }
+  ],
+  "benchmark": {
+    "public_identity_count": 73,
+    "role_count": 13,
+    "legal_role_race_alignment_triples": 38,
+    "public_episodes_per_identity": 15,
+    "public_full_grid_episodes": 1095,
+    "private_episodes_per_identity_documented": 15,
+    "private_size_is_hub_config": true,
+    "action_step_limit": 1000000,
+    "unchanged_turn_input_step_limit": 10000,
+    "local_action_timeout_seconds": 120,
+    "local_startup_timeout_seconds": 120,
+    "local_reset_timeout_seconds": 120,
+    "box_wall_limit_seconds_per_wave": 3600,
+    "platform": "linux/amd64",
+    "autopickup_initially_enabled": false,
+    "bones_enabled": false,
+    "wizard_mode": false,
+    "fix_moon_phase": true,
+    "observation_keys": [
+      "glyphs",
+      "chars",
+      "colors",
+      "specials",
+      "blstats",
+      "message",
+      "inv_glyphs",
+      "inv_strs",
+      "inv_letters",
+      "inv_oclasses",
+      "tty_chars",
+      "tty_colors",
+      "tty_cursor",
+      "misc"
+    ],
+    "progression": {
+      "aggregation_per_episode": "maximum lookup value reached over the whole episode",
+      "aggregation_per_identity": "arithmetic mean over its required episodes",
+      "bot_failures_zero_progress": [
+        "invalid_action",
+        "bot_timeout",
+        "bot_error"
+      ],
+      "is_win_rate": false,
+      "achievement_values": {
+        "Dlvl:1": 0.0,
+        "Dlvl:2": 0.015392269075361172,
+        "Dlvl:3": 0.017539535798967013,
+        "Dlvl:4": 0.021221378364235505,
+        "Dlvl:5": 0.026482449457437766,
+        "Dlvl:6": 0.035428686118173014,
+        "Dlvl:7": 0.04846098359243788,
+        "Dlvl:8": 0.0695812141543123,
+        "Dlvl:9": 0.09770935198701912,
+        "Dlvl:10": 0.12558597019922987,
+        "Dlvl:11": 0.1612677822768481,
+        "Dlvl:12": 0.20612854836308672,
+        "Dlvl:13": 0.2566039887664476,
+        "Dlvl:14": 0.29247245425293333,
+        "Dlvl:15": 0.30881240110986263,
+        "Dlvl:16": 0.3249071349317381,
+        "Dlvl:17": 0.34007883702829594,
+        "Dlvl:18": 0.3526455577544006,
+        "Dlvl:19": 0.3654881095022441,
+        "Dlvl:20": 0.37895667923256743,
+        "Dlvl:21": 0.39293747679675045,
+        "Dlvl:22": 0.40832255575976223,
+        "Dlvl:23": 0.4258360748858015,
+        "Dlvl:24": 0.445181408701678,
+        "Dlvl:25": 0.46637631565303056,
+        "Dlvl:26": 0.5067605633802816,
+        "Dlvl:27": 0.5543572044866264,
+        "Dlvl:28": 0.6015648510382184,
+        "Dlvl:29": 0.6465049415992812,
+        "Dlvl:30": 0.6913110342176086,
+        "Dlvl:31": 0.7101094299371864,
+        "Dlvl:32": 0.7176456494828894,
+        "Dlvl:33": 0.7232124894378948,
+        "Dlvl:34": 0.7284405900470092,
+        "Dlvl:35": 0.7327761924174481,
+        "Dlvl:36": 0.7368528917489855,
+        "Dlvl:37": 0.7421458943978863,
+        "Dlvl:38": 0.7471321695760599,
+        "Dlvl:39": 0.753731343283582,
+        "Dlvl:40": 0.7610398408061306,
+        "Dlvl:41": 0.76740810314648,
+        "Dlvl:42": 0.7725338491295938,
+        "Dlvl:43": 0.7771626297577855,
+        "Dlvl:44": 0.7812567949554251,
+        "Dlvl:45": 0.7858986134802957,
+        "Dlvl:46": 0.7890256738822022,
+        "Dlvl:47": 0.7929718875502008,
+        "Dlvl:48": 0.7967408445768355,
+        "Dlvl:49": 0.8018467495718222,
+        "Dlvl:50": 0.8067964442444019,
+        "Astral Plane": 0.8745866562925501,
+        "Home 1": 0.3661126311920611,
+        "Home 2": 0.5461852317697947,
+        "Home 3": 0.5493249297123614,
+        "Home 4": 0.561057980620522,
+        "Home 5": 0.5655729909652877,
+        "Xp:1": 0.0,
+        "Xp:2": 0.01847840456172601,
+        "Xp:3": 0.02081163581974355,
+        "Xp:4": 0.024160136550546978,
+        "Xp:5": 0.029108986017138745,
+        "Xp:6": 0.036887590648350246,
+        "Xp:7": 0.0507583712345433,
+        "Xp:8": 0.07453595273884014,
+        "Xp:9": 0.11704996473565571,
+        "Xp:10": 0.17909953770432294,
+        "Xp:11": 0.25480449090205187,
+        "Xp:12": 0.33264942385807844,
+        "Xp:13": 0.41442590519821954,
+        "Xp:14": 0.49403949403949404,
+        "Xp:15": 0.5778823703813513,
+        "Xp:16": 0.6261221999477034,
+        "Xp:17": 0.656281764586298,
+        "Xp:18": 0.6810218550418937,
+        "Xp:19": 0.7015328516442704,
+        "Xp:20": 0.7174494081710576,
+        "Xp:21": 0.7286977843944303,
+        "Xp:22": 0.7371004909327723,
+        "Xp:23": 0.7443446629532795,
+        "Xp:24": 0.7513449678519879,
+        "Xp:25": 0.7585537128343045,
+        "Xp:26": 0.7642151855635002,
+        "Xp:27": 0.7703376822716808,
+        "Xp:28": 0.7759810263044415,
+        "Xp:29": 0.7783345263660224,
+        "Xp:30": 0.7804561949196475,
+        "You ascend t": 1.0
+      },
+      "source": {
+        "repository": "dunnolab/nethackers",
+        "commit": "2461075b5b42dcd58da1dc0ebad6f674b50590aa",
+        "path": "src/nethackers/arena/progress.py",
+        "url": "https://github.com/dunnolab/nethackers/blob/2461075b5b42dcd58da1dc0ebad6f674b50590aa/src/nethackers/arena/progress.py"
+      }
+    },
+    "seed_protocol": {
+      "public_input": "trajectory IDs 0..14",
+      "derivation": "HMAC-SHA256 with public secret and evaluation_id=local; output slices give core, display, level, bot seeds",
+      "runtime_policy": "Do not infer or inspect private seeds; use observations only",
+      "private_reporting": "aggregates only, verifier-run"
+    },
+    "sources": [
+      {
+        "repository": "dunnolab/nethackers",
+        "commit": "2461075b5b42dcd58da1dc0ebad6f674b50590aa",
+        "path": "docs/harness.md",
+        "url": "https://github.com/dunnolab/nethackers/blob/2461075b5b42dcd58da1dc0ebad6f674b50590aa/docs/harness.md"
+      },
+      {
+        "repository": "dunnolab/nethackers",
+        "commit": "2461075b5b42dcd58da1dc0ebad6f674b50590aa",
+        "path": "docs/verification.md",
+        "url": "https://github.com/dunnolab/nethackers/blob/2461075b5b42dcd58da1dc0ebad6f674b50590aa/docs/verification.md"
+      },
+      {
+        "repository": "dunnolab/nethackers",
+        "commit": "2461075b5b42dcd58da1dc0ebad6f674b50590aa",
+        "path": "src/nethackers/arena/environment.py",
+        "url": "https://github.com/dunnolab/nethackers/blob/2461075b5b42dcd58da1dc0ebad6f674b50590aa/src/nethackers/arena/environment.py"
+      },
+      {
+        "repository": "dunnolab/nethackers",
+        "commit": "2461075b5b42dcd58da1dc0ebad6f674b50590aa",
+        "path": "src/nethackers/hub/objectives.py",
+        "url": "https://github.com/dunnolab/nethackers/blob/2461075b5b42dcd58da1dc0ebad6f674b50590aa/src/nethackers/hub/objectives.py"
+      },
+      {
+        "repository": "dunnolab/nethackers",
+        "commit": "2461075b5b42dcd58da1dc0ebad6f674b50590aa",
+        "path": "src/nethackers/arena/trajectory.py",
+        "url": "https://github.com/dunnolab/nethackers/blob/2461075b5b42dcd58da1dc0ebad6f674b50590aa/src/nethackers/arena/trajectory.py"
+      }
+    ],
+    "identities": [
+      "arc-dwa-law-fem",
+      "arc-dwa-law-mal",
+      "arc-gno-neu-fem",
+      "arc-gno-neu-mal",
+      "arc-hum-law-fem",
+      "arc-hum-law-mal",
+      "arc-hum-neu-fem",
+      "arc-hum-neu-mal",
+      "bar-hum-cha-fem",
+      "bar-hum-cha-mal",
+      "bar-hum-neu-fem",
+      "bar-hum-neu-mal",
+      "bar-orc-cha-fem",
+      "bar-orc-cha-mal",
+      "cav-dwa-law-fem",
+      "cav-dwa-law-mal",
+      "cav-gno-neu-fem",
+      "cav-gno-neu-mal",
+      "cav-hum-law-fem",
+      "cav-hum-law-mal",
+      "cav-hum-neu-fem",
+      "cav-hum-neu-mal",
+      "hea-gno-neu-fem",
+      "hea-gno-neu-mal",
+      "hea-hum-neu-fem",
+      "hea-hum-neu-mal",
+      "kni-hum-law-fem",
+      "kni-hum-law-mal",
+      "mon-hum-cha-fem",
+      "mon-hum-cha-mal",
+      "mon-hum-law-fem",
+      "mon-hum-law-mal",
+      "mon-hum-neu-fem",
+      "mon-hum-neu-mal",
+      "pri-elf-cha-fem",
+      "pri-elf-cha-mal",
+      "pri-hum-cha-fem",
+      "pri-hum-cha-mal",
+      "pri-hum-law-fem",
+      "pri-hum-law-mal",
+      "pri-hum-neu-fem",
+      "pri-hum-neu-mal",
+      "ran-elf-cha-fem",
+      "ran-elf-cha-mal",
+      "ran-gno-neu-fem",
+      "ran-gno-neu-mal",
+      "ran-hum-cha-fem",
+      "ran-hum-cha-mal",
+      "ran-hum-neu-fem",
+      "ran-hum-neu-mal",
+      "ran-orc-cha-fem",
+      "ran-orc-cha-mal",
+      "rog-hum-cha-fem",
+      "rog-hum-cha-mal",
+      "rog-orc-cha-fem",
+      "rog-orc-cha-mal",
+      "sam-hum-law-fem",
+      "sam-hum-law-mal",
+      "tou-hum-neu-fem",
+      "tou-hum-neu-mal",
+      "val-dwa-law-fem",
+      "val-hum-law-fem",
+      "val-hum-neu-fem",
+      "wiz-elf-cha-fem",
+      "wiz-elf-cha-mal",
+      "wiz-gno-neu-fem",
+      "wiz-gno-neu-mal",
+      "wiz-hum-cha-fem",
+      "wiz-hum-cha-mal",
+      "wiz-hum-neu-fem",
+      "wiz-hum-neu-mal",
+      "wiz-orc-cha-fem",
+      "wiz-orc-cha-mal"
+    ]
+  },
+  "branch_ids": {
+    "0": "Dungeons of Doom",
+    "1": "Gehennom",
+    "2": "Gnomish Mines",
+    "3": "Quest",
+    "4": "Sokoban",
+    "5": "Fort Ludios",
+    "6": "Vlad Tower",
+    "7": "Elemental Planes"
+  },
+  "rule_domains": [
+    {
+      "id": "protocol",
+      "name": "Command and prompt protocol",
+      "review_status": "targeted_source_review",
+      "sources": [
+        {
+          "repository": "NetHack-LE/nle",
+          "commit": "70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655",
+          "path": "nle/nethack/actions.py",
+          "url": "https://github.com/NetHack-LE/nle/blob/70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655/nle/nethack/actions.py"
+        },
+        {
+          "repository": "NetHack-LE/nle",
+          "commit": "70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655",
+          "path": "src/cmd.c",
+          "url": "https://github.com/NetHack-LE/nle/blob/70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655/src/cmd.c"
+        },
+        {
+          "repository": "NetHack-LE/nle",
+          "commit": "70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655",
+          "path": "doc/Guidebook.txt",
+          "url": "https://github.com/NetHack-LE/nle/blob/70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655/doc/Guidebook.txt"
+        }
+      ],
+      "requirements": [
+        {
+          "id": "action_index",
+          "requirement": "Return an integer action-table index, not its ASCII or meta keycode.",
+          "test_obligation": "For every catalogue entry, runtime ACTIONS[index] equals keycode.",
+          "visibility": "public",
+          "status": "source_reviewed_specification"
+        },
+        {
+          "id": "prompt_state",
+          "requirement": "Select an item, direction, count, menu item, confirmation or text only after recognizing that prompt.",
+          "test_obligation": "Replay interrupted menus, pagination, cancellation and repeated prompts without a combat command entering a text field.",
+          "visibility": "public",
+          "status": "source_reviewed_specification"
+        },
+        {
+          "id": "transaction",
+          "requirement": "One high-level action can require several input steps and can be interrupted.",
+          "test_obligation": "Abort or replan when observed inventory, location, status or prompt no longer matches the planned continuation.",
+          "visibility": "public",
+          "status": "source_reviewed_specification"
+        },
+        {
+          "id": "no_wizard",
+          "requirement": "Wizard enum names do not belong to the normal action tuple and challenge forces wizard=False.",
+          "test_obligation": "Never offer debug actions in the legal skill library.",
+          "visibility": "public",
+          "status": "source_reviewed_specification"
+        }
+      ]
+    },
+    {
+      "id": "observation",
+      "name": "Partial observation and memory",
+      "review_status": "targeted_source_review",
+      "sources": [
+        {
+          "repository": "NetHack-LE/nle",
+          "commit": "70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655",
+          "path": "nle/env/tasks.py",
+          "url": "https://github.com/NetHack-LE/nle/blob/70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655/nle/env/tasks.py"
+        },
+        {
+          "repository": "NetHack-LE/nle",
+          "commit": "70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655",
+          "path": "nle/nethack/nethack.py",
+          "url": "https://github.com/NetHack-LE/nle/blob/70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655/nle/nethack/nethack.py"
+        },
+        {
+          "repository": "NetHack-LE/nle",
+          "commit": "70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655",
+          "path": "src/cmd.c",
+          "url": "https://github.com/NetHack-LE/nle/blob/70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655/src/cmd.c"
+        }
+      ],
+      "requirements": [
+        {
+          "id": "public_only",
+          "requirement": "Use only the permitted observations and their history at policy runtime.",
+          "test_obligation": "Policy execution neither reads RNG state nor accesses engine-private state.",
+          "visibility": "public",
+          "status": "source_reviewed_specification"
+        },
+        {
+          "id": "beliefs",
+          "requirement": "Preserve uncertainty about unexplored terrain, monster state, object identity, hidden prayer timers and alignment record.",
+          "test_obligation": "Unknown values cannot silently become safe, absent or zero.",
+          "visibility": "public_or_belief",
+          "status": "source_reviewed_specification"
+        },
+        {
+          "id": "level_key",
+          "requirement": "Index persistent maps by dungeon number and level number, not depth alone.",
+          "test_obligation": "Mines, Quest, Sokoban and main-dungeon levels with equal displayed depths remain separate.",
+          "visibility": "public",
+          "status": "source_reviewed_specification"
+        }
+      ]
+    },
+    {
+      "id": "time",
+      "name": "Time, hunger and action economy",
+      "review_status": "targeted_source_review",
+      "sources": [
+        {
+          "repository": "NetHack-LE/nle",
+          "commit": "70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655",
+          "path": "nle/env/tasks.py",
+          "url": "https://github.com/NetHack-LE/nle/blob/70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655/nle/env/tasks.py"
+        },
+        {
+          "repository": "NetHack-LE/nle",
+          "commit": "70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655",
+          "path": "src/eat.c",
+          "url": "https://github.com/NetHack-LE/nle/blob/70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655/src/eat.c"
+        },
+        {
+          "repository": "NetHack-LE/nle",
+          "commit": "70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655",
+          "path": "doc/Guidebook.txt",
+          "url": "https://github.com/NetHack-LE/nle/blob/70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655/doc/Guidebook.txt"
+        }
+      ],
+      "requirements": [
+        {
+          "id": "steps_vs_turns",
+          "requirement": "Input steps and world turns are different units.",
+          "test_obligation": "Menu actions do not consume simulated combat turns unless the engine turn counter advances.",
+          "visibility": "public",
+          "status": "source_reviewed_specification"
+        },
+        {
+          "id": "interrupt",
+          "requirement": "Waiting, repeated movement, reading, eating and equipment changes can expose the hero to events.",
+          "test_obligation": "Interrupt a long action when a new threat or status is observed.",
+          "visibility": "public_or_belief",
+          "status": "source_reviewed_specification"
+        },
+        {
+          "id": "bounded_progress",
+          "requirement": "A search loop that consumes turns can run forever without triggering the no-turn timeout.",
+          "test_obligation": "Track repeated state, repeated routes and milestone stagnation separately from unchanged-turn counters.",
+          "visibility": "public",
+          "status": "source_reviewed_specification"
+        }
+      ]
+    },
+    {
+      "id": "movement",
+      "name": "Navigation and terrain",
+      "review_status": "targeted_source_review",
+      "sources": [
+        {
+          "repository": "NetHack-LE/nle",
+          "commit": "70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655",
+          "path": "src/cmd.c",
+          "url": "https://github.com/NetHack-LE/nle/blob/70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655/src/cmd.c"
+        },
+        {
+          "repository": "NetHack-LE/nle",
+          "commit": "70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655",
+          "path": "src/trap.c",
+          "url": "https://github.com/NetHack-LE/nle/blob/70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655/src/trap.c"
+        },
+        {
+          "repository": "NetHack-LE/nle",
+          "commit": "70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655",
+          "path": "src/teleport.c",
+          "url": "https://github.com/NetHack-LE/nle/blob/70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655/src/teleport.c"
+        },
+        {
+          "repository": "NetHack-LE/nle",
+          "commit": "70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655",
+          "path": "doc/Guidebook.txt",
+          "url": "https://github.com/NetHack-LE/nle/blob/70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655/doc/Guidebook.txt"
+        }
+      ],
+      "requirements": [
+        {
+          "id": "diagonal_door",
+          "requirement": "Open doors cannot be entered diagonally under ordinary movement.",
+          "test_obligation": "Route fixtures distinguish open doors from empty doorways and reject illegal diagonal transitions.",
+          "visibility": "public",
+          "status": "source_reviewed_specification"
+        },
+        {
+          "id": "terrain_hazards",
+          "requirement": "Water, lava, holes, traps, boulders and branch restrictions affect reachability.",
+          "test_obligation": "A route is conditioned on observed terrain and current movement abilities.",
+          "visibility": "public_or_belief",
+          "status": "source_reviewed_specification"
+        },
+        {
+          "id": "unknown_edge",
+          "requirement": "A failed move is evidence that the planned edge was wrong.",
+          "test_obligation": "Update edge state and replan instead of replaying the identical blocked move.",
+          "visibility": "public",
+          "status": "source_reviewed_specification"
+        },
+        {
+          "id": "teleport_not_universal",
+          "requirement": "Teleportation is conditional on level and ability restrictions.",
+          "test_obligation": "Emergency plans include another escape when teleport is restricted or unverified.",
+          "visibility": "public_or_belief",
+          "status": "source_reviewed_specification"
+        }
+      ]
+    },
+    {
+      "id": "combat",
+      "name": "Combat and monster-specific interactions",
+      "review_status": "partial_source_review_and_module_index",
+      "sources": [
+        {
+          "repository": "NetHack-LE/nle",
+          "commit": "70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655",
+          "path": "src/monmove.c",
+          "url": "https://github.com/NetHack-LE/nle/blob/70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655/src/monmove.c"
+        },
+        {
+          "repository": "NetHack-LE/nle",
+          "commit": "70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655",
+          "path": "src/monst.c",
+          "url": "https://github.com/NetHack-LE/nle/blob/70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655/src/monst.c"
+        },
+        {
+          "repository": "NetHack-LE/nle",
+          "commit": "70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655",
+          "path": "src/uhitm.c",
+          "url": "https://github.com/NetHack-LE/nle/blob/70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655/src/uhitm.c"
+        },
+        {
+          "repository": "NetHack-LE/nle",
+          "commit": "70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655",
+          "path": "src/mhitu.c",
+          "url": "https://github.com/NetHack-LE/nle/blob/70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655/src/mhitu.c"
+        },
+        {
+          "repository": "NetHack-LE/nle",
+          "commit": "70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655",
+          "path": "src/dothrow.c",
+          "url": "https://github.com/NetHack-LE/nle/blob/70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655/src/dothrow.c"
+        },
+        {
+          "repository": "NetHack-LE/nle",
+          "commit": "70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655",
+          "path": "src/zap.c",
+          "url": "https://github.com/NetHack-LE/nle/blob/70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655/src/zap.c"
+        }
+      ],
+      "requirements": [
+        {
+          "id": "special_attacks",
+          "requirement": "A monster cannot be reduced to expected physical damage only.",
+          "test_obligation": "Threat fixtures cover petrification, paralysis, theft, engulfing, disease, drowning, gaze and ranged magic.",
+          "visibility": "public_or_belief",
+          "status": "specification_pending_full_engine_audit"
+        },
+        {
+          "id": "turn_schedule",
+          "requirement": "Speed, ranged reach, resistances, position and action duration change the number and severity of incoming attacks.",
+          "test_obligation": "Compare damage bounds over the complete proposed action duration, not a single adjacent melee hit.",
+          "visibility": "public_or_belief",
+          "status": "specification_pending_full_engine_audit"
+        },
+        {
+          "id": "neutrality",
+          "requirement": "Peaceful and tame entities require separate targeting rules.",
+          "test_obligation": "Movement, missiles, beams and area effects do not attack a known friendly target accidentally.",
+          "visibility": "public_or_belief",
+          "status": "specification_pending_full_engine_audit"
+        },
+        {
+          "id": "tactical_exit",
+          "requirement": "A tactical action must preserve a feasible continuation where possible.",
+          "test_obligation": "Combat simulations include retreat routes, consumable use, line of fire and destination hazards.",
+          "visibility": "public_or_belief",
+          "status": "specification_pending_full_engine_audit"
+        }
+      ]
+    },
+    {
+      "id": "elbereth",
+      "name": "Engraving protection",
+      "review_status": "targeted_source_review",
+      "sources": [
+        {
+          "repository": "NetHack-LE/nle",
+          "commit": "70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655",
+          "path": "src/engrave.c",
+          "url": "https://github.com/NetHack-LE/nle/blob/70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655/src/engrave.c"
+        },
+        {
+          "repository": "NetHack-LE/nle",
+          "commit": "70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655",
+          "path": "src/monmove.c",
+          "url": "https://github.com/NetHack-LE/nle/blob/70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655/src/monmove.c"
+        },
+        {
+          "repository": "NetHack-LE/nle",
+          "commit": "70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655",
+          "path": "doc/Guidebook.txt",
+          "url": "https://github.com/NetHack-LE/nle/blob/70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655/doc/Guidebook.txt"
+        }
+      ],
+      "requirements": [
+        {
+          "id": "elbereth_scope",
+          "requirement": "Elbereth protection is conditional on species, senses, occupation, position, engraving state and dungeon branch.",
+          "test_obligation": "Negative fixtures include humans, minotaurs, blind monsters, shopkeepers, Gehennom and elemental planes.",
+          "visibility": "public_or_belief",
+          "status": "source_reviewed_specification"
+        },
+        {
+          "id": "elbereth_not_shield",
+          "requirement": "The engraving is not a universal block on ranged or other threats.",
+          "test_obligation": "Do not count Elbereth as guaranteed survival against attacks outside its verified scope.",
+          "visibility": "public_or_belief",
+          "status": "source_reviewed_specification"
+        },
+        {
+          "id": "elbereth_attack",
+          "requirement": "Attacking while relying on the engraving can destroy the protection.",
+          "test_obligation": "An offensive continuation invalidates the protection assumption before forecasting later turns.",
+          "visibility": "public_or_belief",
+          "status": "source_reviewed_specification"
+        }
+      ]
+    },
+    {
+      "id": "equipment",
+      "name": "Equipment, curses and skills",
+      "review_status": "partial_source_review_and_module_index",
+      "sources": [
+        {
+          "repository": "NetHack-LE/nle",
+          "commit": "70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655",
+          "path": "src/do_wear.c",
+          "url": "https://github.com/NetHack-LE/nle/blob/70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655/src/do_wear.c"
+        },
+        {
+          "repository": "NetHack-LE/nle",
+          "commit": "70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655",
+          "path": "src/wield.c",
+          "url": "https://github.com/NetHack-LE/nle/blob/70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655/src/wield.c"
+        },
+        {
+          "repository": "NetHack-LE/nle",
+          "commit": "70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655",
+          "path": "src/weapon.c",
+          "url": "https://github.com/NetHack-LE/nle/blob/70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655/src/weapon.c"
+        },
+        {
+          "repository": "NetHack-LE/nle",
+          "commit": "70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655",
+          "path": "src/artifact.c",
+          "url": "https://github.com/NetHack-LE/nle/blob/70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655/src/artifact.c"
+        },
+        {
+          "repository": "NetHack-LE/nle",
+          "commit": "70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655",
+          "path": "doc/Guidebook.txt",
+          "url": "https://github.com/NetHack-LE/nle/blob/70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655/doc/Guidebook.txt"
+        }
+      ],
+      "requirements": [
+        {
+          "id": "curse_lock",
+          "requirement": "Cursed equipment can obstruct later equipment changes.",
+          "test_obligation": "Unknown beatitude does not authorize an irreversible equipment swap without a recovery plan.",
+          "visibility": "public_or_belief",
+          "status": "specification_pending_full_engine_audit"
+        },
+        {
+          "id": "effective_equipment",
+          "requirement": "Armor class, resistances, reflection, magic resistance, speed, spell penalties and weapon skills jointly determine equipment value.",
+          "test_obligation": "An equipment score cannot trade away a necessary survival property for a small armor improvement.",
+          "visibility": "public_or_belief",
+          "status": "specification_pending_full_engine_audit"
+        },
+        {
+          "id": "role_policy",
+          "requirement": "Role restrictions and starting skills affect equipment decisions.",
+          "test_obligation": "A role-specific preference is a conditional choice, not an unconditional ban on survivable equipment.",
+          "visibility": "public_or_belief",
+          "status": "specification_pending_full_engine_audit"
+        }
+      ]
+    },
+    {
+      "id": "inventory",
+      "name": "Inventory, capacity and containers",
+      "review_status": "targeted_source_review",
+      "sources": [
+        {
+          "repository": "NetHack-LE/nle",
+          "commit": "70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655",
+          "path": "src/pickup.c",
+          "url": "https://github.com/NetHack-LE/nle/blob/70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655/src/pickup.c"
+        },
+        {
+          "repository": "NetHack-LE/nle",
+          "commit": "70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655",
+          "path": "src/apply.c",
+          "url": "https://github.com/NetHack-LE/nle/blob/70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655/src/apply.c"
+        },
+        {
+          "repository": "NetHack-LE/nle",
+          "commit": "70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655",
+          "path": "doc/Guidebook.txt",
+          "url": "https://github.com/NetHack-LE/nle/blob/70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655/doc/Guidebook.txt"
+        }
+      ],
+      "requirements": [
+        {
+          "id": "bag_explosion",
+          "requirement": "Magic bags and charged cancellation or bag-of-tricks contents can trigger destructive bag interactions, including nested contents.",
+          "test_obligation": "Reject dangerous and unclassified contents when inserting into a bag of holding.",
+          "visibility": "public_or_belief",
+          "status": "source_reviewed_specification"
+        },
+        {
+          "id": "emergency_access",
+          "requirement": "Useful inventory must remain accessible within its tactical deadline.",
+          "test_obligation": "A cure or escape stored behind extra menu steps is costed by its complete access sequence.",
+          "visibility": "public_or_belief",
+          "status": "source_reviewed_specification"
+        },
+        {
+          "id": "capacity",
+          "requirement": "Encumbrance and item count constrain carrying and movement.",
+          "test_obligation": "Pickup planning recalculates capacity, speed and emergency availability before accepting an item.",
+          "visibility": "public_or_belief",
+          "status": "source_reviewed_specification"
+        },
+        {
+          "id": "invocation_access",
+          "requirement": "Invocation tools and the Amulet have special container rules.",
+          "test_obligation": "Do not assume generic bag handling applies to ritual artifacts.",
+          "visibility": "public_or_belief",
+          "status": "source_reviewed_specification"
+        }
+      ]
+    },
+    {
+      "id": "identification",
+      "name": "Item identification and information value",
+      "review_status": "module_index_requires_full_audit",
+      "sources": [
+        {
+          "repository": "NetHack-LE/nle",
+          "commit": "70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655",
+          "path": "src/objects.c",
+          "url": "https://github.com/NetHack-LE/nle/blob/70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655/src/objects.c"
+        },
+        {
+          "repository": "NetHack-LE/nle",
+          "commit": "70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655",
+          "path": "src/o_init.c",
+          "url": "https://github.com/NetHack-LE/nle/blob/70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655/src/o_init.c"
+        },
+        {
+          "repository": "NetHack-LE/nle",
+          "commit": "70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655",
+          "path": "src/objnam.c",
+          "url": "https://github.com/NetHack-LE/nle/blob/70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655/src/objnam.c"
+        },
+        {
+          "repository": "NetHack-LE/nle",
+          "commit": "70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655",
+          "path": "src/shk.c",
+          "url": "https://github.com/NetHack-LE/nle/blob/70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655/src/shk.c"
+        },
+        {
+          "repository": "NetHack-LE/nle",
+          "commit": "70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655",
+          "path": "doc/Guidebook.txt",
+          "url": "https://github.com/NetHack-LE/nle/blob/70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655/doc/Guidebook.txt"
+        }
+      ],
+      "requirements": [
+        {
+          "id": "random_appearance",
+          "requirement": "An item appearance is not a fixed identity across games.",
+          "test_obligation": "Start identity beliefs afresh each episode and update them only from observed identification evidence.",
+          "visibility": "public_or_belief",
+          "status": "specification_pending_full_engine_audit"
+        },
+        {
+          "id": "buc_separate",
+          "requirement": "Identity, blessed/uncursed/cursed status, enchantment and charges are different unknowns.",
+          "test_obligation": "Recognizing an object class does not mark its charge count or beatitude as known.",
+          "visibility": "public_or_belief",
+          "status": "specification_pending_full_engine_audit"
+        },
+        {
+          "id": "safe_experiment",
+          "requirement": "Identification actions can consume resources or have harmful effects.",
+          "test_obligation": "Value-of-information policies account for the downside of the actual experiment.",
+          "visibility": "public_or_belief",
+          "status": "specification_pending_full_engine_audit"
+        }
+      ]
+    },
+    {
+      "id": "food",
+      "name": "Food, corpses and nutrition",
+      "review_status": "targeted_source_review",
+      "sources": [
+        {
+          "repository": "NetHack-LE/nle",
+          "commit": "70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655",
+          "path": "src/eat.c",
+          "url": "https://github.com/NetHack-LE/nle/blob/70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655/src/eat.c"
+        },
+        {
+          "repository": "NetHack-LE/nle",
+          "commit": "70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655",
+          "path": "src/pickup.c",
+          "url": "https://github.com/NetHack-LE/nle/blob/70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655/src/pickup.c"
+        },
+        {
+          "repository": "NetHack-LE/nle",
+          "commit": "70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655",
+          "path": "src/timeout.c",
+          "url": "https://github.com/NetHack-LE/nle/blob/70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655/src/timeout.c"
+        },
+        {
+          "repository": "NetHack-LE/nle",
+          "commit": "70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655",
+          "path": "doc/Guidebook.txt",
+          "url": "https://github.com/NetHack-LE/nle/blob/70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655/doc/Guidebook.txt"
+        }
+      ],
+      "requirements": [
+        {
+          "id": "corpse_safety",
+          "requirement": "Corpse safety depends on species, age, status, resistances and handling.",
+          "test_obligation": "Cover poison, acid, petrification, sickness, slime, Rider revival and cannibalism with separate fixtures.",
+          "visibility": "public_or_belief",
+          "status": "source_reviewed_specification"
+        },
+        {
+          "id": "choking",
+          "requirement": "Eating while satiated can kill the hero by choking.",
+          "test_obligation": "Do not treat nutrition as monotonically beneficial.",
+          "visibility": "public_or_belief",
+          "status": "source_reviewed_specification"
+        },
+        {
+          "id": "corpse_touch",
+          "requirement": "Touching a petrifying corpse is itself hazardous without suitable protection.",
+          "test_obligation": "Pickup, wielding, looting and blind contact receive guards, not only eating.",
+          "visibility": "public_or_belief",
+          "status": "source_reviewed_specification"
+        },
+        {
+          "id": "food_budget",
+          "requirement": "Exploration and recovery consume nutrition.",
+          "test_obligation": "A plan reserves enough nutrition for its route and expected recovery or can acquire more.",
+          "visibility": "public_or_belief",
+          "status": "source_reviewed_specification"
+        }
+      ]
+    },
+    {
+      "id": "status",
+      "name": "Urgent statuses and cures",
+      "review_status": "partial_source_review_and_module_index",
+      "sources": [
+        {
+          "repository": "NetHack-LE/nle",
+          "commit": "70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655",
+          "path": "src/eat.c",
+          "url": "https://github.com/NetHack-LE/nle/blob/70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655/src/eat.c"
+        },
+        {
+          "repository": "NetHack-LE/nle",
+          "commit": "70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655",
+          "path": "src/pray.c",
+          "url": "https://github.com/NetHack-LE/nle/blob/70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655/src/pray.c"
+        },
+        {
+          "repository": "NetHack-LE/nle",
+          "commit": "70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655",
+          "path": "src/timeout.c",
+          "url": "https://github.com/NetHack-LE/nle/blob/70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655/src/timeout.c"
+        },
+        {
+          "repository": "NetHack-LE/nle",
+          "commit": "70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655",
+          "path": "src/potion.c",
+          "url": "https://github.com/NetHack-LE/nle/blob/70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655/src/potion.c"
+        },
+        {
+          "repository": "NetHack-LE/nle",
+          "commit": "70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655",
+          "path": "src/trap.c",
+          "url": "https://github.com/NetHack-LE/nle/blob/70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655/src/trap.c"
+        }
+      ],
+      "requirements": [
+        {
+          "id": "deadline",
+          "requirement": "Lethal delayed statuses need a deadline-aware response.",
+          "test_obligation": "Use a condition-specific cure before the remaining deadline, including all prompt steps.",
+          "visibility": "public_or_belief",
+          "status": "specification_pending_full_engine_audit"
+        },
+        {
+          "id": "cure_specificity",
+          "requirement": "A healing item is not automatically a cure for petrification, slime, sickness, strangulation or paralysis.",
+          "test_obligation": "Every status maps to source-backed cures with conditions and reachable inventory items.",
+          "visibility": "public_or_belief",
+          "status": "specification_pending_full_engine_audit"
+        },
+        {
+          "id": "changing_form",
+          "requirement": "Polymorph, blindness, confusion, stun and levitation change action preconditions.",
+          "test_obligation": "Invalidate skills whose preconditions no longer hold when a status changes.",
+          "visibility": "public_or_belief",
+          "status": "specification_pending_full_engine_audit"
+        }
+      ]
+    },
+    {
+      "id": "religion",
+      "name": "Prayer, altars, alignment and luck",
+      "review_status": "targeted_source_review",
+      "sources": [
+        {
+          "repository": "NetHack-LE/nle",
+          "commit": "70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655",
+          "path": "src/pray.c",
+          "url": "https://github.com/NetHack-LE/nle/blob/70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655/src/pray.c"
+        },
+        {
+          "repository": "NetHack-LE/nle",
+          "commit": "70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655",
+          "path": "src/quest.c",
+          "url": "https://github.com/NetHack-LE/nle/blob/70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655/src/quest.c"
+        },
+        {
+          "repository": "NetHack-LE/nle",
+          "commit": "70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655",
+          "path": "include/quest.h",
+          "url": "https://github.com/NetHack-LE/nle/blob/70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655/include/quest.h"
+        }
+      ],
+      "requirements": [
+        {
+          "id": "prayer_timer",
+          "requirement": "Safe prayer depends on cooldown, luck, anger, alignment, trouble, form and altar.",
+          "test_obligation": "Represent cooldown conservatively from known events and never infer readiness from HP alone.",
+          "visibility": "public_or_belief",
+          "status": "source_reviewed_specification"
+        },
+        {
+          "id": "prayer_hell",
+          "requirement": "Ordinary prayer rescue is not available in Gehennom.",
+          "test_obligation": "Gehennom emergency policies exclude a normal divine-rescue assumption.",
+          "visibility": "public_or_belief",
+          "status": "source_reviewed_specification"
+        },
+        {
+          "id": "conversion",
+          "requirement": "Permanent alignment conversion can make the conventional Quest path inaccessible.",
+          "test_obligation": "Do not convert before collecting mandatory Quest resources without a verified alternative.",
+          "visibility": "public_or_belief",
+          "status": "source_reviewed_specification"
+        },
+        {
+          "id": "offering_identity",
+          "requirement": "Sacrifice effects depend on offered corpse, altar alignment and player state.",
+          "test_obligation": "Handle unicorn, same-race and former-pet offerings explicitly.",
+          "visibility": "public_or_belief",
+          "status": "source_reviewed_specification"
+        }
+      ]
+    },
+    {
+      "id": "shops",
+      "name": "Shops and services",
+      "review_status": "module_index_requires_full_audit",
+      "sources": [
+        {
+          "repository": "NetHack-LE/nle",
+          "commit": "70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655",
+          "path": "src/shk.c",
+          "url": "https://github.com/NetHack-LE/nle/blob/70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655/src/shk.c"
+        },
+        {
+          "repository": "NetHack-LE/nle",
+          "commit": "70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655",
+          "path": "src/priest.c",
+          "url": "https://github.com/NetHack-LE/nle/blob/70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655/src/priest.c"
+        },
+        {
+          "repository": "NetHack-LE/nle",
+          "commit": "70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655",
+          "path": "src/sounds.c",
+          "url": "https://github.com/NetHack-LE/nle/blob/70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655/src/sounds.c"
+        }
+      ],
+      "requirements": [
+        {
+          "id": "shop_ownership",
+          "requirement": "Unpaid ownership and shop boundaries matter independently of item usefulness.",
+          "test_obligation": "Track charges and debts through pickup, consumption, damage, containers, and exiting the shop.",
+          "visibility": "public_or_belief",
+          "status": "specification_pending_full_engine_audit"
+        },
+        {
+          "id": "shopping",
+          "requirement": "Purchases and services can fill missing capabilities.",
+          "test_obligation": "Compare buy, leave, acquire elsewhere and safe identification actions with an explicit gold reserve.",
+          "visibility": "public_or_belief",
+          "status": "specification_pending_full_engine_audit"
+        }
+      ]
+    },
+    {
+      "id": "pets",
+      "name": "Pets and social interactions",
+      "review_status": "module_index_requires_full_audit",
+      "sources": [
+        {
+          "repository": "NetHack-LE/nle",
+          "commit": "70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655",
+          "path": "src/dog.c",
+          "url": "https://github.com/NetHack-LE/nle/blob/70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655/src/dog.c"
+        },
+        {
+          "repository": "NetHack-LE/nle",
+          "commit": "70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655",
+          "path": "src/dogmove.c",
+          "url": "https://github.com/NetHack-LE/nle/blob/70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655/src/dogmove.c"
+        },
+        {
+          "repository": "NetHack-LE/nle",
+          "commit": "70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655",
+          "path": "src/steed.c",
+          "url": "https://github.com/NetHack-LE/nle/blob/70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655/src/steed.c"
+        },
+        {
+          "repository": "NetHack-LE/nle",
+          "commit": "70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655",
+          "path": "src/sounds.c",
+          "url": "https://github.com/NetHack-LE/nle/blob/70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655/src/sounds.c"
+        }
+      ],
+      "requirements": [
+        {
+          "id": "pet_state",
+          "requirement": "A pet is an autonomous resource with location, hunger and survival constraints.",
+          "test_obligation": "Track pet disappearance and avoid depending on a pet that cannot reach the target.",
+          "visibility": "public_or_belief",
+          "status": "specification_pending_full_engine_audit"
+        },
+        {
+          "id": "mount_state",
+          "requirement": "Riding changes movement and equipment constraints.",
+          "test_obligation": "Mount/dismount and polymorph fixtures preserve a correct movement model.",
+          "visibility": "public_or_belief",
+          "status": "specification_pending_full_engine_audit"
+        }
+      ]
+    },
+    {
+      "id": "magic",
+      "name": "Spells, wands, scrolls and wishes",
+      "review_status": "partial_source_review_and_module_index",
+      "sources": [
+        {
+          "repository": "NetHack-LE/nle",
+          "commit": "70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655",
+          "path": "src/spell.c",
+          "url": "https://github.com/NetHack-LE/nle/blob/70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655/src/spell.c"
+        },
+        {
+          "repository": "NetHack-LE/nle",
+          "commit": "70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655",
+          "path": "src/zap.c",
+          "url": "https://github.com/NetHack-LE/nle/blob/70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655/src/zap.c"
+        },
+        {
+          "repository": "NetHack-LE/nle",
+          "commit": "70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655",
+          "path": "src/read.c",
+          "url": "https://github.com/NetHack-LE/nle/blob/70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655/src/read.c"
+        },
+        {
+          "repository": "NetHack-LE/nle",
+          "commit": "70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655",
+          "path": "src/potion.c",
+          "url": "https://github.com/NetHack-LE/nle/blob/70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655/src/potion.c"
+        },
+        {
+          "repository": "NetHack-LE/nle",
+          "commit": "70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655",
+          "path": "src/objnam.c",
+          "url": "https://github.com/NetHack-LE/nle/blob/70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655/src/objnam.c"
+        }
+      ],
+      "requirements": [
+        {
+          "id": "spell_resources",
+          "requirement": "Spell reliability, energy, hunger and equipment constraints affect feasibility.",
+          "test_obligation": "A spell option has a conservative success bound and a fallback on failure.",
+          "visibility": "public_or_belief",
+          "status": "specification_pending_full_engine_audit"
+        },
+        {
+          "id": "ray_geometry",
+          "requirement": "Ray and missile paths can hit allies, bounce or harm the caster.",
+          "test_obligation": "Ray planning checks full geometry and resistances.",
+          "visibility": "public_or_belief",
+          "status": "specification_pending_full_engine_audit"
+        },
+        {
+          "id": "wish_capability",
+          "requirement": "A wish should fill the highest-value missing capability subject to legal wish rules.",
+          "test_obligation": "Evaluate candidate wishes against current equipment, resistances, role, remaining route and emergency inventory.",
+          "visibility": "public_or_belief",
+          "status": "specification_pending_full_engine_audit"
+        },
+        {
+          "id": "genocide_scope",
+          "requirement": "Genocide is affected by target, beatitude and player identity.",
+          "test_obligation": "Never allow a target that kills the hero or removes a necessary resource without explicit analysis.",
+          "visibility": "public_or_belief",
+          "status": "specification_pending_full_engine_audit"
+        }
+      ]
+    },
+    {
+      "id": "branches",
+      "name": "Branch recognition and optional objectives",
+      "review_status": "partial_source_review_and_module_index",
+      "sources": [
+        {
+          "repository": "NetHack-LE/nle",
+          "commit": "70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655",
+          "path": "dat/dungeon.def",
+          "url": "https://github.com/NetHack-LE/nle/blob/70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655/dat/dungeon.def"
+        },
+        {
+          "repository": "NetHack-LE/nle",
+          "commit": "70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655",
+          "path": "src/dungeon.c",
+          "url": "https://github.com/NetHack-LE/nle/blob/70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655/src/dungeon.c"
+        },
+        {
+          "repository": "NetHack-LE/nle",
+          "commit": "70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655",
+          "path": "src/do.c",
+          "url": "https://github.com/NetHack-LE/nle/blob/70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655/src/do.c"
+        }
+      ],
+      "requirements": [
+        {
+          "id": "branch_graph",
+          "requirement": "Maintain inter-level connections and branch identity, including portals and one-way transitions.",
+          "test_obligation": "Returning from Mines, Sokoban, Quest and Vlad Tower reconnects to the correct parent level.",
+          "visibility": "public_or_belief",
+          "status": "specification_pending_full_engine_audit"
+        },
+        {
+          "id": "optional_resources",
+          "requirement": "Mines, Sokoban and Castle are resource opportunities rather than universally mandatory steps.",
+          "test_obligation": "A capable hero can skip optional branches and a weak hero can seek a missing capability.",
+          "visibility": "public_or_belief",
+          "status": "specification_pending_full_engine_audit"
+        },
+        {
+          "id": "sokoban",
+          "requirement": "Boulder moves can create irreversible deadlocks and branch-specific penalties.",
+          "test_obligation": "Solve from the observed board and revalidate after monsters, missing boulders or other disturbances.",
+          "visibility": "public_or_belief",
+          "status": "specification_pending_full_engine_audit"
+        }
+      ]
+    },
+    {
+      "id": "quest",
+      "name": "Role Quest",
+      "review_status": "targeted_source_review",
+      "sources": [
+        {
+          "repository": "NetHack-LE/nle",
+          "commit": "70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655",
+          "path": "src/quest.c",
+          "url": "https://github.com/NetHack-LE/nle/blob/70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655/src/quest.c"
+        },
+        {
+          "repository": "NetHack-LE/nle",
+          "commit": "70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655",
+          "path": "include/quest.h",
+          "url": "https://github.com/NetHack-LE/nle/blob/70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655/include/quest.h"
+        },
+        {
+          "repository": "NetHack-LE/nle",
+          "commit": "70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655",
+          "path": "src/role.c",
+          "url": "https://github.com/NetHack-LE/nle/blob/70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655/src/role.c"
+        },
+        {
+          "repository": "NetHack-LE/nle",
+          "commit": "70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655",
+          "path": "dat/dungeon.def",
+          "url": "https://github.com/NetHack-LE/nle/blob/70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655/dat/dungeon.def"
+        }
+      ],
+      "requirements": [
+        {
+          "id": "quest_level",
+          "requirement": "The conventional Quest admission check requires experience level at least 14.",
+          "test_obligation": "XP13 is rejected and XP14 is eligible only when remaining conditions also hold.",
+          "visibility": "public",
+          "status": "source_reviewed_specification"
+        },
+        {
+          "id": "quest_alignment",
+          "requirement": "Quest purity requires alignment record at least 20 and current and underlying alignment matching the original alignment.",
+          "test_obligation": "Known conversion blocks admission. An uncertain record triggers evidence gathering rather than a false guarantee.",
+          "visibility": "public_or_belief",
+          "status": "source_reviewed_specification"
+        },
+        {
+          "id": "quest_permission",
+          "requirement": "XP14 alone does not grant permission to descend. The leader state and purity check matter.",
+          "test_obligation": "Require observed quest acceptance before executing the descent plan.",
+          "visibility": "public_or_belief",
+          "status": "source_reviewed_specification"
+        },
+        {
+          "id": "quest_resources",
+          "requirement": "Collect the Bell of Opening and account for the quest artifact after defeating or bypassing the nemesis.",
+          "test_obligation": "A completed quest skill verifies actual possession and item identity.",
+          "visibility": "public_or_belief",
+          "status": "source_reviewed_specification"
+        }
+      ]
+    },
+    {
+      "id": "midgame",
+      "name": "Medusa and Castle capabilities",
+      "review_status": "module_index_requires_full_audit",
+      "sources": [
+        {
+          "repository": "NetHack-LE/nle",
+          "commit": "70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655",
+          "path": "dat/dungeon.def",
+          "url": "https://github.com/NetHack-LE/nle/blob/70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655/dat/dungeon.def"
+        },
+        {
+          "repository": "NetHack-LE/nle",
+          "commit": "70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655",
+          "path": "src/monst.c",
+          "url": "https://github.com/NetHack-LE/nle/blob/70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655/src/monst.c"
+        },
+        {
+          "repository": "NetHack-LE/nle",
+          "commit": "70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655",
+          "path": "src/mhitu.c",
+          "url": "https://github.com/NetHack-LE/nle/blob/70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655/src/mhitu.c"
+        },
+        {
+          "repository": "NetHack-LE/nle",
+          "commit": "70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655",
+          "path": "src/dbridge.c",
+          "url": "https://github.com/NetHack-LE/nle/blob/70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655/src/dbridge.c"
+        },
+        {
+          "repository": "NetHack-LE/nle",
+          "commit": "70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655",
+          "path": "dat/castle.des",
+          "url": "https://github.com/NetHack-LE/nle/blob/70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655/dat/castle.des"
+        }
+      ],
+      "requirements": [
+        {
+          "id": "medusa",
+          "requirement": "A Medusa plan must account for water, gaze, reflection and blindness interactions.",
+          "test_obligation": "Entering a Medusa encounter requires a tested protection/avoidance plan and a route back.",
+          "visibility": "public_or_belief",
+          "status": "specification_pending_full_engine_audit"
+        },
+        {
+          "id": "drawbridge",
+          "requirement": "Castle drawbridge interactions can be lethal.",
+          "test_obligation": "Opening, closing and destroying a bridge are separate actions with position guards.",
+          "visibility": "public_or_belief",
+          "status": "specification_pending_full_engine_audit"
+        },
+        {
+          "id": "castle_resource",
+          "requirement": "Castle resources are valuable only after the bot can reach and use them safely.",
+          "test_obligation": "Do not optimize the milestone while ignoring the ensuing resource and survival requirements.",
+          "visibility": "public_or_belief",
+          "status": "specification_pending_full_engine_audit"
+        }
+      ]
+    },
+    {
+      "id": "gehennom",
+      "name": "Gehennom and Wizard pressure",
+      "review_status": "targeted_source_review",
+      "sources": [
+        {
+          "repository": "NetHack-LE/nle",
+          "commit": "70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655",
+          "path": "src/wizard.c",
+          "url": "https://github.com/NetHack-LE/nle/blob/70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655/src/wizard.c"
+        },
+        {
+          "repository": "NetHack-LE/nle",
+          "commit": "70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655",
+          "path": "dat/dungeon.def",
+          "url": "https://github.com/NetHack-LE/nle/blob/70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655/dat/dungeon.def"
+        },
+        {
+          "repository": "NetHack-LE/nle",
+          "commit": "70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655",
+          "path": "src/monmove.c",
+          "url": "https://github.com/NetHack-LE/nle/blob/70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655/src/monmove.c"
+        },
+        {
+          "repository": "NetHack-LE/nle",
+          "commit": "70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655",
+          "path": "src/pray.c",
+          "url": "https://github.com/NetHack-LE/nle/blob/70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655/src/pray.c"
+        }
+      ],
+      "requirements": [
+        {
+          "id": "late_defenses",
+          "requirement": "Late-game plans cannot rely on Elbereth or normal prayer rescue in Gehennom.",
+          "test_obligation": "Test all retreat and recovery options under those restrictions.",
+          "visibility": "public_or_belief",
+          "status": "source_reviewed_specification"
+        },
+        {
+          "id": "wizard_pressure",
+          "requirement": "Killing the Wizard or completing invocation initiates persistent interference.",
+          "test_obligation": "Delay triggering pressure until route and consumables are prepared when feasible.",
+          "visibility": "public_or_belief",
+          "status": "source_reviewed_specification"
+        },
+        {
+          "id": "ritual_sources",
+          "requirement": "The conventional route retrieves the Candelabrum from Vlad and the Book from the Wizard.",
+          "test_obligation": "Verify both items and their accessible state before committing to invocation.",
+          "visibility": "public_or_belief",
+          "status": "source_reviewed_specification"
+        }
+      ]
+    },
+    {
+      "id": "invocation",
+      "name": "Invocation ritual",
+      "review_status": "targeted_source_review",
+      "sources": [
+        {
+          "repository": "NetHack-LE/nle",
+          "commit": "70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655",
+          "path": "src/spell.c",
+          "url": "https://github.com/NetHack-LE/nle/blob/70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655/src/spell.c"
+        },
+        {
+          "repository": "NetHack-LE/nle",
+          "commit": "70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655",
+          "path": "src/apply.c",
+          "url": "https://github.com/NetHack-LE/nle/blob/70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655/src/apply.c"
+        }
+      ],
+      "requirements": [
+        {
+          "id": "invocation_position",
+          "requirement": "Read the Book at the invocation square and not on stairs.",
+          "test_obligation": "Wrong-coordinate and ordinary-stair fixtures cannot pass the ritual precondition.",
+          "visibility": "public_or_belief",
+          "status": "source_reviewed_specification"
+        },
+        {
+          "id": "invocation_items",
+          "requirement": "The Book must not be cursed. The Candelabrum must have seven candles, be lit, and not be cursed.",
+          "test_obligation": "Reject six candles, unlit candles and known-cursed artifacts.",
+          "visibility": "public_or_belief",
+          "status": "source_reviewed_specification"
+        },
+        {
+          "id": "invocation_bell",
+          "requirement": "The Bell must be noncursed and rung fewer than five moves before reading the Book.",
+          "test_obligation": "Boundary fixture accepts elapsed 4 and rejects elapsed 5, while accounting for intervening world turns.",
+          "visibility": "public_or_belief",
+          "status": "source_reviewed_specification"
+        },
+        {
+          "id": "invocation_effect",
+          "requirement": "Successful invocation creates the Sanctum route and initiates Wizard-style pressure.",
+          "test_obligation": "Verify observed terrain/event changes instead of treating command completion as success.",
+          "visibility": "public_or_belief",
+          "status": "source_reviewed_specification"
+        }
+      ]
+    },
+    {
+      "id": "amulet",
+      "name": "Sanctum and return route",
+      "review_status": "partial_source_review_and_module_index",
+      "sources": [
+        {
+          "repository": "NetHack-LE/nle",
+          "commit": "70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655",
+          "path": "src/wizard.c",
+          "url": "https://github.com/NetHack-LE/nle/blob/70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655/src/wizard.c"
+        },
+        {
+          "repository": "NetHack-LE/nle",
+          "commit": "70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655",
+          "path": "src/do.c",
+          "url": "https://github.com/NetHack-LE/nle/blob/70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655/src/do.c"
+        },
+        {
+          "repository": "NetHack-LE/nle",
+          "commit": "70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655",
+          "path": "src/teleport.c",
+          "url": "https://github.com/NetHack-LE/nle/blob/70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655/src/teleport.c"
+        },
+        {
+          "repository": "NetHack-LE/nle",
+          "commit": "70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655",
+          "path": "src/pray.c",
+          "url": "https://github.com/NetHack-LE/nle/blob/70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655/src/pray.c"
+        }
+      ],
+      "requirements": [
+        {
+          "id": "real_amulet",
+          "requirement": "Possession of the real Amulet, rather than a fake, is required.",
+          "test_obligation": "Distinguish observed item identity and confirm acquisition before starting the final return.",
+          "visibility": "public_or_belief",
+          "status": "specification_pending_full_engine_audit"
+        },
+        {
+          "id": "return_constraints",
+          "requirement": "Carrying the Amulet changes movement, magic and monster pressures.",
+          "test_obligation": "Re-evaluate pre-Amulet routes and resources rather than replaying them unchanged.",
+          "visibility": "public_or_belief",
+          "status": "specification_pending_full_engine_audit"
+        }
+      ]
+    },
+    {
+      "id": "planes",
+      "name": "Elemental planes and ascension",
+      "review_status": "targeted_source_review",
+      "sources": [
+        {
+          "repository": "NetHack-LE/nle",
+          "commit": "70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655",
+          "path": "dat/dungeon.def",
+          "url": "https://github.com/NetHack-LE/nle/blob/70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655/dat/dungeon.def"
+        },
+        {
+          "repository": "NetHack-LE/nle",
+          "commit": "70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655",
+          "path": "src/pray.c",
+          "url": "https://github.com/NetHack-LE/nle/blob/70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655/src/pray.c"
+        },
+        {
+          "repository": "NetHack-LE/nle",
+          "commit": "70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655",
+          "path": "src/end.c",
+          "url": "https://github.com/NetHack-LE/nle/blob/70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655/src/end.c"
+        },
+        {
+          "repository": "NetHack-LE/nle",
+          "commit": "70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655",
+          "path": "src/trap.c",
+          "url": "https://github.com/NetHack-LE/nle/blob/70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655/src/trap.c"
+        }
+      ],
+      "requirements": [
+        {
+          "id": "plane_route",
+          "requirement": "The conventional endgame route crosses Earth, Air, Fire and Water before Astral.",
+          "test_obligation": "Identify the current plane and locate its actual exit rather than applying main-dungeon stair logic.",
+          "visibility": "public_or_belief",
+          "status": "source_reviewed_specification"
+        },
+        {
+          "id": "astral_offering",
+          "requirement": "Offer the real Amulet at the high altar matching the current alignment to ascend.",
+          "test_obligation": "Wrong-alignment high altar is not an ascension. Ordinary altar and fake Amulet are not accepted.",
+          "visibility": "public_or_belief",
+          "status": "source_reviewed_specification"
+        },
+        {
+          "id": "authoritative_win",
+          "requirement": "A message substring or reaching Astral is not sufficient proof of winning.",
+          "test_obligation": "Use authoritative terminal ascension status and keep progression separate from wins.",
+          "visibility": "public",
+          "status": "source_reviewed_specification"
+        }
+      ]
+    }
+  ],
+  "ascension_dependencies": {
+    "scope": "conventional route and capability dependencies, not a proof of necessity or sufficiency for every legal world",
+    "nodes": [
+      {
+        "id": "observe",
+        "label": "Stable prompt and belief-state tracking",
+        "requires": [],
+        "optional": false,
+        "guards": []
+      },
+      {
+        "id": "survive",
+        "label": "Sustainable survival and emergency response",
+        "requires": [
+          "observe"
+        ],
+        "optional": false,
+        "guards": []
+      },
+      {
+        "id": "mines",
+        "label": "Optional Mines equipment and services",
+        "requires": [
+          "survive"
+        ],
+        "optional": true,
+        "guards": []
+      },
+      {
+        "id": "sokoban",
+        "label": "Optional Sokoban reward",
+        "requires": [
+          "survive"
+        ],
+        "optional": true,
+        "guards": [
+          "sokoban"
+        ]
+      },
+      {
+        "id": "capabilities",
+        "label": "Acquire required travel and defense capabilities",
+        "requires": [
+          "survive"
+        ],
+        "optional": false,
+        "guards": []
+      },
+      {
+        "id": "quest_access",
+        "label": "Eligible and accepted by the Quest leader",
+        "requires": [
+          "survive"
+        ],
+        "optional": false,
+        "guards": [
+          "quest_level",
+          "quest_alignment",
+          "quest_permission"
+        ]
+      },
+      {
+        "id": "bell",
+        "label": "Obtain the Bell of Opening",
+        "requires": [
+          "quest_access"
+        ],
+        "optional": false,
+        "guards": []
+      },
+      {
+        "id": "castle",
+        "label": "Optional Castle resource acquisition",
+        "requires": [
+          "capabilities"
+        ],
+        "optional": true,
+        "guards": [
+          "drawbridge"
+        ]
+      },
+      {
+        "id": "gehennom_access",
+        "label": "Reach and survive Gehennom",
+        "requires": [
+          "capabilities"
+        ],
+        "optional": false,
+        "guards": [
+          "late_defenses"
+        ]
+      },
+      {
+        "id": "candelabrum",
+        "label": "Obtain and prepare Candelabrum with seven candles",
+        "requires": [
+          "gehennom_access"
+        ],
+        "optional": false,
+        "guards": []
+      },
+      {
+        "id": "book",
+        "label": "Obtain the Book of the Dead",
+        "requires": [
+          "gehennom_access"
+        ],
+        "optional": false,
+        "guards": []
+      },
+      {
+        "id": "invocation_square",
+        "label": "Locate the invocation square",
+        "requires": [
+          "gehennom_access"
+        ],
+        "optional": false,
+        "guards": []
+      },
+      {
+        "id": "invocation",
+        "label": "Perform the ritual",
+        "requires": [
+          "bell",
+          "candelabrum",
+          "book",
+          "invocation_square"
+        ],
+        "optional": false,
+        "guards": [
+          "invocation_position",
+          "invocation_items",
+          "invocation_bell"
+        ]
+      },
+      {
+        "id": "amulet",
+        "label": "Obtain the real Amulet from the Sanctum",
+        "requires": [
+          "invocation"
+        ],
+        "optional": false,
+        "guards": [
+          "real_amulet"
+        ]
+      },
+      {
+        "id": "return",
+        "label": "Return to the surface carrying the Amulet",
+        "requires": [
+          "amulet"
+        ],
+        "optional": false,
+        "guards": [
+          "return_constraints"
+        ]
+      },
+      {
+        "id": "earth",
+        "label": "Cross Earth",
+        "requires": [
+          "return"
+        ],
+        "optional": false,
+        "guards": []
+      },
+      {
+        "id": "air",
+        "label": "Cross Air",
+        "requires": [
+          "earth"
+        ],
+        "optional": false,
+        "guards": []
+      },
+      {
+        "id": "fire",
+        "label": "Cross Fire",
+        "requires": [
+          "air"
+        ],
+        "optional": false,
+        "guards": []
+      },
+      {
+        "id": "water",
+        "label": "Cross Water",
+        "requires": [
+          "fire"
+        ],
+        "optional": false,
+        "guards": []
+      },
+      {
+        "id": "astral",
+        "label": "Reach and navigate Astral",
+        "requires": [
+          "water"
+        ],
+        "optional": false,
+        "guards": []
+      },
+      {
+        "id": "ascend",
+        "label": "Offer the real Amulet at the matching high altar",
+        "requires": [
+          "astral"
+        ],
+        "optional": false,
+        "guards": [
+          "astral_offering",
+          "authoritative_win"
+        ]
+      }
+    ]
+  },
+  "evaluation_requirements": [
+    "Freeze candidate commit, NLE source version and arena image digest before comparison.",
+    "Run all 15 public episodes for every reported identity with the official scoring path.",
+    "Pair candidate and baseline on identical local development seeds, then validate on a disjoint local seed set that is never selected on.",
+    "Reserve the official private verifier as an external generalization test.",
+    "Report identity-macro mean progression, ascension rate, failures, coverage and uncertainty separately.",
+    "Report role aggregates as equal-weight identity means and document a different weighting if used.",
+    "Never call 60% progression a 60% ascension rate.",
+    "Use the full 73-identity grid to claim overall performance or leadership across all identities."
+  ],
+  "local_skill_validation": {
+    "invocation": {
+      "fixture": "tools/ritual_scenario.py",
+      "test": "tests/test_invocation_nle.py",
+      "result": "knowledge/ritual_scenario_result.json",
+      "dev_wizard_setup": true,
+      "normal_controller_uses_debug_actions": false,
+      "public_observations_only": true,
+      "controller_input_steps": 14,
+      "stairwell_confirmed": true,
+      "benchmark_evaluation": false
+    }
+  }
+}

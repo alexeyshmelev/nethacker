@@ -1,0 +1,102 @@
+{
+  "schema": "nethacker.dev-cure-evidence/v1",
+  "benchmark_evaluation": false,
+  "cases": [
+    {
+      "schema": "nethacker.dev-cure/v1",
+      "dev_wizard_fixture": true,
+      "benchmark_evaluation": false,
+      "seed": 1001,
+      "nle_version": "1.3.0",
+      "version": "Unix NetHack Version 3.6.7 - last build Sat Apr 25 17:40:20 2026.",
+      "potion": "healing",
+      "beatitude": "blessed",
+      "observed_description": "a blessed potion of healing",
+      "observed_appearance": "sky blue",
+      "setup_steps": 48,
+      "normal_action_keycodes": [
+        113,
+        110
+      ],
+      "hp_before": 12,
+      "max_hp_before": 12,
+      "conditions_before": 16,
+      "conditions_after": 0,
+      "game_turns_for_cure": 1,
+      "item_selected": true,
+      "sickness_cleared": true
+    },
+    {
+      "schema": "nethacker.dev-cure/v1",
+      "dev_wizard_fixture": true,
+      "benchmark_evaluation": false,
+      "seed": 1001,
+      "nle_version": "1.3.0",
+      "version": "Unix NetHack Version 3.6.7 - last build Sat Apr 25 17:40:20 2026.",
+      "potion": "extra healing",
+      "beatitude": "uncursed",
+      "observed_description": "an uncursed potion of extra healing",
+      "observed_appearance": "pink",
+      "setup_steps": 55,
+      "normal_action_keycodes": [
+        113,
+        110
+      ],
+      "hp_before": 12,
+      "max_hp_before": 12,
+      "conditions_before": 16,
+      "conditions_after": 0,
+      "game_turns_for_cure": 1,
+      "item_selected": true,
+      "sickness_cleared": true
+    },
+    {
+      "schema": "nethacker.dev-cure/v1",
+      "dev_wizard_fixture": true,
+      "benchmark_evaluation": false,
+      "seed": 1001,
+      "nle_version": "1.3.0",
+      "version": "Unix NetHack Version 3.6.7 - last build Sat Apr 25 17:40:20 2026.",
+      "potion": "full healing",
+      "beatitude": "uncursed",
+      "observed_description": "an uncursed potion of full healing",
+      "observed_appearance": "brilliant blue",
+      "setup_steps": 54,
+      "normal_action_keycodes": [
+        113,
+        110
+      ],
+      "hp_before": 12,
+      "max_hp_before": 12,
+      "conditions_before": 16,
+      "conditions_after": 0,
+      "game_turns_for_cure": 1,
+      "item_selected": true,
+      "sickness_cleared": true
+    },
+    {
+      "schema": "nethacker.dev-cure/v1",
+      "dev_wizard_fixture": true,
+      "benchmark_evaluation": false,
+      "seed": 1002,
+      "nle_version": "1.3.0",
+      "version": "Unix NetHack Version 3.6.7 - last build Sat Apr 25 17:40:20 2026.",
+      "potion": "extra healing",
+      "beatitude": "uncursed",
+      "observed_description": "an uncursed potion of extra healing",
+      "observed_appearance": "fizzy",
+      "setup_steps": 55,
+      "normal_action_keycodes": [
+        113,
+        111
+      ],
+      "hp_before": 12,
+      "max_hp_before": 12,
+      "conditions_before": 8,
+      "conditions_after": 0,
+      "game_turns_for_cure": 1,
+      "item_selected": true,
+      "sickness_cleared": true
+    }
+  ]
+}

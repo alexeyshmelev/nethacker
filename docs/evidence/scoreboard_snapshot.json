@@ -1,0 +1,529 @@
+{
+  "schema": "nethacker.scoreboard-snapshot/v1",
+  "user_date": "2026-12-02 Europe/Amsterdam",
+  "arena_major": 2,
+  "measurement": "mean BALROG-style progression, not win rate",
+  "aggregation": "Generalist is the mean of per-identity means over covered identities. Rank sorts coverage descending, then mean descending. Elite unions select a different best program for each identity, so are not scores of one submitted policy.",
+  "raw_episode_count_caveat": "The advertised canonical panel has 15 seeds per identity. Board coverage indicates at least one atom per identity, not a row-by-row proof of 15 private episodes. Private raw episode results were not exported in this audit.",
+  "verified_generalist_rows": 2186,
+  "verified_full_identity_coverage_rows": 1877,
+  "verified_generalist_top10": [
+    {
+      "rank": 1,
+      "program_id": "prog_dc3496e2fe23baba36cd5e8521eb4f66",
+      "reference": {
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "commit": "50cd6ea157b202b5f1d34cd13d1a583dc2e48013"
+      },
+      "registered_at": "2026-10-26T23:49:49.765871+00:00",
+      "owner": "daglar-dragomirov",
+      "coverage": 73,
+      "identities_total": 73,
+      "mean_progression": 0.3306066531565483,
+      "median_progression": 0.3348739683255921,
+      "ascensions": 0,
+      "deepest": "Dlvl:49"
+    },
+    {
+      "rank": 2,
+      "program_id": "prog_b93af3b3dc4ce400c359c454fdf4986e",
+      "reference": {
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "commit": "a368786dc2650f8cd878b1226ac5815e719f164d"
+      },
+      "registered_at": "2026-10-08T00:52:02.941798+00:00",
+      "owner": "daglar-dragomirov",
+      "coverage": 73,
+      "identities_total": 73,
+      "mean_progression": 0.3289208408538975,
+      "median_progression": 0.3348739683255921,
+      "ascensions": 0,
+      "deepest": "Dlvl:49"
+    },
+    {
+      "rank": 3,
+      "program_id": "prog_e1f6b7dc7dbb6ed9785bf3963322d1e8",
+      "reference": {
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "commit": "95ca5641b1c7daf8641aa105adeb342863296f61"
+      },
+      "registered_at": "2026-10-08T00:29:24.201801+00:00",
+      "owner": "daglar-dragomirov",
+      "coverage": 73,
+      "identities_total": 73,
+      "mean_progression": 0.3284971293498142,
+      "median_progression": 0.3348739683255921,
+      "ascensions": 0,
+      "deepest": "Dlvl:49"
+    },
+    {
+      "rank": 4,
+      "program_id": "prog_681a78b180bfed1a010023767edabce7",
+      "reference": {
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "commit": "e4e57a410e41e2e3e41c1000e2da68a84e30de40"
+      },
+      "registered_at": "2026-10-25T16:51:38.678071+00:00",
+      "owner": "daglar-dragomirov",
+      "coverage": 73,
+      "identities_total": 73,
+      "mean_progression": 0.3283248473625757,
+      "median_progression": 0.33520592869067045,
+      "ascensions": 0,
+      "deepest": "Dlvl:49"
+    },
+    {
+      "rank": 5,
+      "program_id": "prog_4acfbc2034e91cedcb2fca0f4777a60f",
+      "reference": {
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "commit": "d8c09e181e8cbd8081ebfe19facf64403f85ae71"
+      },
+      "registered_at": "2026-10-08T02:33:22.460618+00:00",
+      "owner": "daglar-dragomirov",
+      "coverage": 73,
+      "identities_total": 73,
+      "mean_progression": 0.32773238592445064,
+      "median_progression": 0.3348739683255921,
+      "ascensions": 0,
+      "deepest": "Dlvl:49"
+    },
+    {
+      "rank": 6,
+      "program_id": "prog_e8ce09de8f523302fdb9271e7d919448",
+      "reference": {
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "commit": "73f0e2234f52ac9f4e0514e759fba6d80fd17b15"
+      },
+      "registered_at": "2026-10-08T00:48:05.631709+00:00",
+      "owner": "daglar-dragomirov",
+      "coverage": 73,
+      "identities_total": 73,
+      "mean_progression": 0.32747442892089673,
+      "median_progression": 0.3349266701725434,
+      "ascensions": 0,
+      "deepest": "Dlvl:49"
+    },
+    {
+      "rank": 7,
+      "program_id": "prog_21e0ed83b079f632269675261a4c14fc",
+      "reference": {
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "commit": "7121c15c40895de9559936c4c98bd1e7685b15c1"
+      },
+      "registered_at": "2026-10-08T00:32:23.578915+00:00",
+      "owner": "daglar-dragomirov",
+      "coverage": 73,
+      "identities_total": 73,
+      "mean_progression": 0.32735890318484456,
+      "median_progression": 0.3349266701725434,
+      "ascensions": 0,
+      "deepest": "Dlvl:49"
+    },
+    {
+      "rank": 8,
+      "program_id": "prog_fd6fc1818b7912e530262c817a445ad1",
+      "reference": {
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "commit": "aef85a68c139c42db7af1db886d3bae0f8ddd08e"
+      },
+      "registered_at": "2026-10-07T21:29:35.175463+00:00",
+      "owner": "daglar-dragomirov",
+      "coverage": 73,
+      "identities_total": 73,
+      "mean_progression": 0.3272889654629584,
+      "median_progression": 0.3349266701725434,
+      "ascensions": 0,
+      "deepest": "Dlvl:49"
+    },
+    {
+      "rank": 9,
+      "program_id": "prog_dce2abc61d693028d75bb46ab9aee0b5",
+      "reference": {
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "commit": "0fb5d2562377cd6ba9a1d9aaacee4b73bd8c26a2"
+      },
+      "registered_at": "2026-10-07T12:15:44.574646+00:00",
+      "owner": "daglar-dragomirov",
+      "coverage": 73,
+      "identities_total": 73,
+      "mean_progression": 0.32722193231370167,
+      "median_progression": 0.3349266701725434,
+      "ascensions": 0,
+      "deepest": "Dlvl:49"
+    },
+    {
+      "rank": 10,
+      "program_id": "prog_98b5a16f94309d8043c54bfba40414b8",
+      "reference": {
+        "repo": "github.com/daglar-dragomirov/nethacker",
+        "commit": "091223d8953e783c998ab11c8f148be162555766"
+      },
+      "registered_at": "2026-10-07T10:49:14.015427+00:00",
+      "owner": "daglar-dragomirov",
+      "coverage": 73,
+      "identities_total": 73,
+      "mean_progression": 0.3271641952167295,
+      "median_progression": 0.3346333468529545,
+      "ascensions": 0,
+      "deepest": "Dlvl:49"
+    }
+  ],
+  "user_verified_rows": [
+    {
+      "rank": 118,
+      "program_id": "prog_77447f35420dabf7de6f00b76ffedefa",
+      "reference": {
+        "repo": "github.com/alexeyshmelev/nethacker",
+        "commit": "cc37d9c58cb322ddca05844331a5d01a02e97db3"
+      },
+      "registered_at": "2026-10-02T14:26:25.992717+00:00",
+      "owner": "alexeyshmelev",
+      "coverage": 73,
+      "identities_total": 73,
+      "mean_progression": 0.29999625020535015,
+      "median_progression": 0.3070811406694618,
+      "ascensions": 0,
+      "deepest": "Dlvl:47"
+    },
+    {
+      "rank": 753,
+      "program_id": "prog_e25f76f06409deea4986749eb3313431",
+      "reference": {
+        "repo": "github.com/alexeyshmelev/nethacker",
+        "commit": "be8a22e4178093a705ade9ebdc6380acdcdc589a"
+      },
+      "registered_at": "2026-09-30T21:18:18.420953+00:00",
+      "owner": "alexeyshmelev",
+      "coverage": 73,
+      "identities_total": 73,
+      "mean_progression": 0.2863638759018256,
+      "median_progression": 0.2956335241692768,
+      "ascensions": 0,
+      "deepest": "Dlvl:45"
+    },
+    {
+      "rank": 815,
+      "program_id": "prog_44f826234d72d0e913aae518bf757635",
+      "reference": {
+        "repo": "github.com/alexeyshmelev/nethacker",
+        "commit": "1fc7508ac9c304d027bde9bd9a59c44ce3dc4826"
+      },
+      "registered_at": "2026-09-30T16:36:25.392825+00:00",
+      "owner": "alexeyshmelev",
+      "coverage": 73,
+      "identities_total": 73,
+      "mean_progression": 0.2691828941715268,
+      "median_progression": 0.2886439958159875,
+      "ascensions": 0,
+      "deepest": "Dlvl:47"
+    },
+    {
+      "rank": 816,
+      "program_id": "prog_985b175cae53779f710062106600e319",
+      "reference": {
+        "repo": "github.com/alexeyshmelev/nethacker",
+        "commit": "ee0071e684c6d3ed1fbe64999ead239aacfe89fc"
+      },
+      "registered_at": "2026-09-30T03:11:55.043011+00:00",
+      "owner": "alexeyshmelev",
+      "coverage": 73,
+      "identities_total": 73,
+      "mean_progression": 0.26843434096339813,
+      "median_progression": 0.2846005084622993,
+      "ascensions": 0,
+      "deepest": "Dlvl:47"
+    },
+    {
+      "rank": 818,
+      "program_id": "prog_77455e96f68882c6c9d4a8ac50a02aff",
+      "reference": {
+        "repo": "github.com/alexeyshmelev/nethacker",
+        "commit": "23475e5f6f3223b69c9f946893e699ef9bb7031b"
+      },
+      "registered_at": "2026-10-01T03:01:39.021059+00:00",
+      "owner": "alexeyshmelev",
+      "coverage": 73,
+      "identities_total": 73,
+      "mean_progression": 0.26818639339800676,
+      "median_progression": 0.27262668131758444,
+      "ascensions": 0,
+      "deepest": "Dlvl:45"
+    },
+    {
+      "rank": 827,
+      "program_id": "prog_7a51fb10f011bd647d2ad51e54a9c2fc",
+      "reference": {
+        "repo": "github.com/alexeyshmelev/nethacker",
+        "commit": "40d8b01b8a48a6bf7cdeb1f601141b90757828a0"
+      },
+      "registered_at": "2026-09-30T21:12:16.020392+00:00",
+      "owner": "alexeyshmelev",
+      "coverage": 73,
+      "identities_total": 73,
+      "mean_progression": 0.2661190347848818,
+      "median_progression": 0.27262668131758444,
+      "ascensions": 0,
+      "deepest": "Dlvl:45"
+    },
+    {
+      "rank": 839,
+      "program_id": "prog_79c40f7673f831928af6c0553bfec4a4",
+      "reference": {
+        "repo": "github.com/alexeyshmelev/nethacker",
+        "commit": "bd7e2c1a98bdfe34ace3b268ec8cb978a1253db3"
+      },
+      "registered_at": "2026-09-29T02:23:38.456503+00:00",
+      "owner": "alexeyshmelev",
+      "coverage": 73,
+      "identities_total": 73,
+      "mean_progression": 0.2620223073874174,
+      "median_progression": 0.2977352629887752,
+      "ascensions": 0,
+      "deepest": "Dlvl:29"
+    },
+    {
+      "rank": 863,
+      "program_id": "prog_6db0342b5fce38454b7408c61191917f",
+      "reference": {
+        "repo": "github.com/alexeyshmelev/nethacker",
+        "commit": "92f6ee81161258c0e216351c43e5e240a34f8c22"
+      },
+      "registered_at": "2026-09-28T06:22:08.830870+00:00",
+      "owner": "alexeyshmelev",
+      "coverage": 73,
+      "identities_total": 73,
+      "mean_progression": 0.26000130415692163,
+      "median_progression": 0.28900944440474713,
+      "ascensions": 0,
+      "deepest": "Dlvl:29"
+    },
+    {
+      "rank": 869,
+      "program_id": "prog_5088ac9a49a38bbe34818f244a85aded",
+      "reference": {
+        "repo": "github.com/alexeyshmelev/nethacker",
+        "commit": "43141c2eaac53525276efbba6b4e4084ff25bbec"
+      },
+      "registered_at": "2026-09-29T00:36:56.500898+00:00",
+      "owner": "alexeyshmelev",
+      "coverage": 73,
+      "identities_total": 73,
+      "mean_progression": 0.25875710566313465,
+      "median_progression": 0.2892575096714977,
+      "ascensions": 0,
+      "deepest": "Dlvl:29"
+    },
+    {
+      "rank": 875,
+      "program_id": "prog_43d5241b4304dd53ece8a64edcda9175",
+      "reference": {
+        "repo": "github.com/alexeyshmelev/nethacker",
+        "commit": "c04a1e376419f237a0a0acbbeb81a4f788716ed3"
+      },
+      "registered_at": "2026-09-28T11:09:16.716701+00:00",
+      "owner": "alexeyshmelev",
+      "coverage": 73,
+      "identities_total": 73,
+      "mean_progression": 0.25805366728088347,
+      "median_progression": 0.2977352629887752,
+      "ascensions": 0,
+      "deepest": "Dlvl:29"
+    },
+    {
+      "rank": 876,
+      "program_id": "prog_eeef5705dccbfa53a583cc6bf0c75442",
+      "reference": {
+        "repo": "github.com/alexeyshmelev/nethacker",
+        "commit": "523cba00e810d5fa5881c2186bdb95e4ce751252"
+      },
+      "registered_at": "2026-09-30T02:03:31.829131+00:00",
+      "owner": "alexeyshmelev",
+      "coverage": 73,
+      "identities_total": 73,
+      "mean_progression": 0.2561237627563529,
+      "median_progression": 0.26434987583805375,
+      "ascensions": 0,
+      "deepest": "Dlvl:29"
+    },
+    {
+      "rank": 877,
+      "program_id": "prog_ae053ca704ff30a3a294c44af79e3be3",
+      "reference": {
+        "repo": "github.com/alexeyshmelev/nethacker",
+        "commit": "f0538925245a8d31e0841342f3b45d016737a74c"
+      },
+      "registered_at": "2026-09-28T21:42:06.342385+00:00",
+      "owner": "alexeyshmelev",
+      "coverage": 73,
+      "identities_total": 73,
+      "mean_progression": 0.2558460672670718,
+      "median_progression": 0.2619572188728619,
+      "ascensions": 0,
+      "deepest": "Dlvl:29"
+    },
+    {
+      "rank": 888,
+      "program_id": "prog_e60cc49970c18b58195e1f1a591f72e1",
+      "reference": {
+        "repo": "github.com/alexeyshmelev/nethacker",
+        "commit": "5f00e1f2824e31b706a051b3947256f7142fb8b1"
+      },
+      "registered_at": "2026-09-28T01:25:27.998212+00:00",
+      "owner": "alexeyshmelev",
+      "coverage": 73,
+      "identities_total": 73,
+      "mean_progression": 0.2540524101589182,
+      "median_progression": 0.27262668131758444,
+      "ascensions": 0,
+      "deepest": "Dlvl:29"
+    },
+    {
+      "rank": 974,
+      "program_id": "prog_429cf0108271bbbf70c773697cb2e681",
+      "reference": {
+        "repo": "github.com/alexeyshmelev/nethacker",
+        "commit": "283f192d4ae6557722e5912082284798c70bd513"
+      },
+      "registered_at": "2026-09-27T23:23:11.403260+00:00",
+      "owner": "alexeyshmelev",
+      "coverage": 73,
+      "identities_total": 73,
+      "mean_progression": 0.2363582538969396,
+      "median_progression": 0.2239495575092952,
+      "ascensions": 0,
+      "deepest": "Dlvl:29"
+    }
+  ],
+  "public_same_program_summaries": {
+    "generalist_50cd": {
+      "coverage": 73,
+      "mean_progression": 0.3312166584117268,
+      "source_generated_at": "2026-12-01T23:39:38.592304+00:00"
+    },
+    "user_cc37": {
+      "coverage": 73,
+      "mean_progression": 0.3280882852542397,
+      "source_generated_at": "2026-12-01T23:39:37.614196+00:00"
+    },
+    "user_f053": {
+      "coverage": 73,
+      "mean_progression": 0.2958249564618325,
+      "source_generated_at": "2026-12-01T23:29:14.927809+00:00"
+    }
+  },
+  "public_identity_union_mean": 0.6009511911428648,
+  "verified_identity_union_mean": 0.4229646927596511,
+  "role_union_means": {
+    "arc": {
+      "identities": 8,
+      "public_union_mean": 0.5528244407893296,
+      "verified_union_mean": 0.4741210312453946
+    },
+    "bar": {
+      "identities": 6,
+      "public_union_mean": 0.6323905265132398,
+      "verified_union_mean": 0.4976585137806609
+    },
+    "cav": {
+      "identities": 8,
+      "public_union_mean": 0.5498469781357107,
+      "verified_union_mean": 0.4444545912227328
+    },
+    "hea": {
+      "identities": 4,
+      "public_union_mean": 0.5828014711494893,
+      "verified_union_mean": 0.2779719574303598
+    },
+    "kni": {
+      "identities": 2,
+      "public_union_mean": 0.6536764570437332,
+      "verified_union_mean": 0.4236292332979893
+    },
+    "mon": {
+      "identities": 6,
+      "public_union_mean": 0.623153509932615,
+      "verified_union_mean": 0.48281793901992154
+    },
+    "pri": {
+      "identities": 8,
+      "public_union_mean": 0.644448426511188,
+      "verified_union_mean": 0.4202396030597144
+    },
+    "ran": {
+      "identities": 10,
+      "public_union_mean": 0.588985162608501,
+      "verified_union_mean": 0.42414766970884005
+    },
+    "rog": {
+      "identities": 4,
+      "public_union_mean": 0.6741216173194406,
+      "verified_union_mean": 0.3376652339688496
+    },
+    "sam": {
+      "identities": 2,
+      "public_union_mean": 0.5935887173116755,
+      "verified_union_mean": 0.44535721306328063
+    },
+    "tou": {
+      "identities": 2,
+      "public_union_mean": 0.6203615376575974,
+      "verified_union_mean": 0.3188673877362862
+    },
+    "val": {
+      "identities": 3,
+      "public_union_mean": 0.5810684399757599,
+      "verified_union_mean": 0.5026899971653984
+    },
+    "wiz": {
+      "identities": 10,
+      "public_union_mean": 0.5963211247350153,
+      "verified_union_mean": 0.36952389280517567
+    }
+  },
+  "verified_board_ascensions_sum": 0,
+  "source_snapshots": {
+    "board_verified.json": {
+      "url": "https://nethackers.dunnolab.ai/board?scope=generalist&tier=verified",
+      "source_generated_at": "2026-12-01T23:33:47.927432+00:00",
+      "snapshot_written_at_utc": "2026-12-01T23:33:48.776615+00:00",
+      "sha256": "5f473b2fd36203188c5967dc9ea94232ab0c6d56dd08e4ffc76f7356f40164cb"
+    },
+    "elites_public.json": {
+      "url": "https://nethackers.dunnolab.ai/elites?scope=generalist&tier=self-reported",
+      "source_generated_at": "2026-12-01T23:27:14.564918+00:00",
+      "snapshot_written_at_utc": "2026-12-01T23:27:15.309122+00:00",
+      "sha256": "2f218951997e6743bb2f86913a8869f1e00b2ac6c2194db36c056f77003d6b99"
+    },
+    "elites_verified.json": {
+      "url": "https://nethackers.dunnolab.ai/elites?scope=generalist&tier=verified",
+      "source_generated_at": "2026-12-01T23:27:23.247910+00:00",
+      "snapshot_written_at_utc": "2026-12-01T23:27:23.972690+00:00",
+      "sha256": "db5dec09b3ecc98902931b71ce5b3fcaa07c701e4541f5728b70b6f4e0687721"
+    },
+    "generalist_50cd_identities.json": {
+      "url": "https://nethackers.dunnolab.ai/programs/prog_dc3496e2fe23baba36cd5e8521eb4f66/identities",
+      "source_generated_at": "2026-12-01T23:39:38.592304+00:00",
+      "snapshot_written_at_utc": "2026-12-01T23:39:38.751815+00:00",
+      "sha256": "05a62a38b1bdad15c217df89ca7eea7bb1e3474ef76e8e2c88029b8dd36c7b0c"
+    },
+    "user_cc37_identities.json": {
+      "url": "https://nethackers.dunnolab.ai/programs/prog_77447f35420dabf7de6f00b76ffedefa/identities",
+      "source_generated_at": "2026-12-01T23:39:37.614196+00:00",
+      "snapshot_written_at_utc": "2026-12-01T23:39:37.743350+00:00",
+      "sha256": "9262a97e33c72026762cb3e1b5b159c6c8e5e39612a3d8e780f6fd2861fe930a"
+    },
+    "user_f053_identities.json": {
+      "url": "https://nethackers.dunnolab.ai/programs/prog_ae053ca704ff30a3a294c44af79e3be3/identities",
+      "source_generated_at": "2026-12-01T23:29:14.927809+00:00",
+      "snapshot_written_at_utc": "2026-12-01T23:29:15.256012+00:00",
+      "sha256": "0201a3919c1afb2395a88b2140ade16b899849cd866a007dda3e6073bab4d1e7"
+    }
+  },
+  "interpretation_limits": [
+    "Live values can change.",
+    "Public and verified elite unions may select different programs, so their difference is not a paired generalization estimate.",
+    "A ranking or mean progression is not an ascension probability.",
+    "Public-seed router61fc explicitly memorizes initial-observation fingerprints, so its score does not establish unseen-seed performance."
+  ]
+}

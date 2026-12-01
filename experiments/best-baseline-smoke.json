@@ -1,0 +1,230 @@
+{
+  "solution_id": "runtime-tree-sha256:19717e8b1df0a47029518d977540eb0d4f279c91029a1012f2fe2f62ee9f2ead",
+  "panel": {
+    "name": "four-engine-contract-smoke-v1",
+    "purpose": "smoke",
+    "seed_namespace": "hmac:efa1f375d76194fa51a3556a97e641e61685f914d446979da50a551a4333ffd7:foundation-contract-smoke-v1",
+    "identities": [
+      "hea-gno-neu-fem",
+      "hea-hum-neu-fem",
+      "sam-hum-law-fem",
+      "val-dwa-law-fem"
+    ],
+    "trajectory_ids": [
+      0,
+      1
+    ],
+    "runtime": {
+      "action_table_sha256": "9e5031276845abab53e2a09bda83d563f94098028b2776ef9c19e1fbf2bc38e9",
+      "action_timeout_seconds": 120.0,
+      "blas_threads": 1,
+      "evaluator_image": "native-not-official:libnethack-sha256:becf6478c75e40cf9488d6127892951f28ef8736b7b71ce22c37af006b280027",
+      "harness_commit": "2461075b5b42dcd58da1dc0ebad6f674b50590aa",
+      "max_parallel_evals": 4,
+      "max_steps": 6000,
+      "nethack_version": "3.6.7",
+      "nle_binaries": {
+        "_pyconverter.cpython-311-x86_64-linux-gnu.so": "eba6d79fc9b8554995044e60a0d1494119c638df64cc2fa5aae531fefd920183",
+        "_pynethack.cpython-311-x86_64-linux-gnu.so": "acbfd5f9d60625a8296139b0d23118e8df5d516937835f9848df1df3435338f2",
+        "libnethack.so": "becf6478c75e40cf9488d6127892951f28ef8736b7b71ce22c37af006b280027"
+      },
+      "nle_version": "1.3.0",
+      "no_progress_timeout": 10000,
+      "official_leaderboard_result": false,
+      "packages": {
+        "gymnasium": "1.2.0",
+        "llvmlite": "0.48.0",
+        "nethackers": "0.37.9",
+        "nle": "1.3.0",
+        "nltk": "3.10.2",
+        "numba": "0.66.0",
+        "numpy": "2.4.6",
+        "opencv-python-headless": "4.14.0.94",
+        "scipy": "1.17.1",
+        "toolz": "1.1.0"
+      },
+      "platform": "linux/x86_64",
+      "python_version": "3.11.18",
+      "pythonhashseed": "0",
+      "upstream_lock_sha256": "d99216fc5e2977b8c424b9175736916dd456a3b7cc6143130ad93c751e9dd5e6"
+    }
+  },
+  "results": [
+    {
+      "trajectory_id": 0,
+      "status": "completed",
+      "progress": 0.036887590648350246,
+      "ascended": false,
+      "steps": 6000,
+      "turns": 4713,
+      "max_depth": 4,
+      "end_status": "-1",
+      "error": null,
+      "wall_seconds": 15.323987,
+      "character": "hea-gno-neu-fem",
+      "milestone": "Xp:6",
+      "cause_of_death": null
+    },
+    {
+      "trajectory_id": 1,
+      "status": "completed",
+      "progress": 0.02081163581974355,
+      "ascended": false,
+      "steps": 3397,
+      "turns": 2442,
+      "max_depth": 3,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 11.978981,
+      "character": "hea-gno-neu-fem",
+      "milestone": "Xp:3",
+      "cause_of_death": "killed by a large mimic"
+    },
+    {
+      "trajectory_id": 0,
+      "status": "completed",
+      "progress": 0.029108986017138745,
+      "ascended": false,
+      "steps": 6000,
+      "turns": 5208,
+      "max_depth": 4,
+      "end_status": "-1",
+      "error": null,
+      "wall_seconds": 16.681852,
+      "character": "hea-hum-neu-fem",
+      "milestone": "Xp:5",
+      "cause_of_death": null
+    },
+    {
+      "trajectory_id": 1,
+      "status": "completed",
+      "progress": 0.1612677822768481,
+      "ascended": false,
+      "steps": 5093,
+      "turns": 4288,
+      "max_depth": 11,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 14.329556,
+      "character": "hea-hum-neu-fem",
+      "milestone": "Dlvl:11",
+      "cause_of_death": "killed by an invisible Green-elf"
+    },
+    {
+      "trajectory_id": 0,
+      "status": "completed",
+      "progress": 0.024160136550546978,
+      "ascended": false,
+      "steps": 6000,
+      "turns": 4855,
+      "max_depth": 1,
+      "end_status": "-1",
+      "error": null,
+      "wall_seconds": 13.687528,
+      "character": "sam-hum-law-fem",
+      "milestone": "Xp:4",
+      "cause_of_death": null
+    },
+    {
+      "trajectory_id": 1,
+      "status": "completed",
+      "progress": 0.02081163581974355,
+      "ascended": false,
+      "steps": 3441,
+      "turns": 2963,
+      "max_depth": 1,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 8.259213,
+      "character": "sam-hum-law-fem",
+      "milestone": "Xp:3",
+      "cause_of_death": "killed by a gecko"
+    },
+    {
+      "trajectory_id": 0,
+      "status": "completed",
+      "progress": 0.029108986017138745,
+      "ascended": false,
+      "steps": 6000,
+      "turns": 5044,
+      "max_depth": 2,
+      "end_status": "-1",
+      "error": null,
+      "wall_seconds": 14.598846,
+      "character": "val-dwa-law-fem",
+      "milestone": "Xp:5",
+      "cause_of_death": null
+    },
+    {
+      "trajectory_id": 1,
+      "status": "completed",
+      "progress": 0.024160136550546978,
+      "ascended": false,
+      "steps": 6000,
+      "turns": 4873,
+      "max_depth": 1,
+      "end_status": "-1",
+      "error": null,
+      "wall_seconds": 13.039231,
+      "character": "val-dwa-law-fem",
+      "milestone": "Xp:4",
+      "cause_of_death": null
+    }
+  ],
+  "summary": {
+    "solution_id": "runtime-tree-sha256:19717e8b1df0a47029518d977540eb0d4f279c91029a1012f2fe2f62ee9f2ead",
+    "kind": "executed",
+    "panel": "four-engine-contract-smoke-v1",
+    "purpose": "smoke",
+    "runtime_fingerprint": "a8e8429fc0e981e7a1706e5ae28918de71ffce6e7b7bb22dba8cf50cc69b18f1",
+    "identities": 4,
+    "dungeons": 2,
+    "episodes": 8,
+    "macro_mean_progress": 0.04328961121250711,
+    "macro_ascension_rate": 0.0,
+    "ascensions": 0,
+    "status_counts": {
+      "completed": 8
+    },
+    "normalized_bot_failure_rows": 0,
+    "eligible_for_comparison": true,
+    "by_identity": {
+      "hea-gno-neu-fem": {
+        "episodes": 2,
+        "mean_progress": 0.028849613234046896,
+        "ascensions": 0,
+        "ascension_rate": 0.0,
+        "status_counts": {
+          "completed": 2
+        }
+      },
+      "hea-hum-neu-fem": {
+        "episodes": 2,
+        "mean_progress": 0.09518838414699342,
+        "ascensions": 0,
+        "ascension_rate": 0.0,
+        "status_counts": {
+          "completed": 2
+        }
+      },
+      "sam-hum-law-fem": {
+        "episodes": 2,
+        "mean_progress": 0.022485886185145264,
+        "ascensions": 0,
+        "ascension_rate": 0.0,
+        "status_counts": {
+          "completed": 2
+        }
+      },
+      "val-dwa-law-fem": {
+        "episodes": 2,
+        "mean_progress": 0.02663456128384286,
+        "ascensions": 0,
+        "ascension_rate": 0.0,
+        "status_counts": {
+          "completed": 2
+        }
+      }
+    }
+  }
+}

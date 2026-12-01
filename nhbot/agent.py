@@ -6,6 +6,7 @@ from collections import namedtuple, Counter, defaultdict
 from functools import partial
 
 import nle.nethack as nh
+from nethacker_core.observations import map_cursor
 import nltk
 import numpy as np
 from nle.nethack import actions as A
@@ -449,7 +450,7 @@ class Agent:
         self._hb_actions[getattr(action, 'name', str(action))] += 1
         self.score += reward
 
-        self.cursor_pos = (observation['tty_cursor'][0] - 1, observation['tty_cursor'][1])
+        self.cursor_pos = map_cursor(observation['tty_cursor'])
 
         if hasattr(self, 'blstats'):
             for item in flatten_items(self.inventory.items):
@@ -3163,16 +3164,28 @@ class Agent:
     @utils.debug_log('emergency_strategy')
     @Strategy.wrap
     def emergency_strategy(self):
+        # Sickness can be fatal at full HP. Use a source-backed item cure
+        # before spending prayer, with BUC proven by observed inventory text.
+        from nethacker_core.cures import choose_sickness_cure, quaff_sickness_cure
+        sickness_cure = choose_sickness_cure(self, nh)
+        if sickness_cure is not None:
+            yield True
+            self.log('EMERGENCY sickness: drinking a known curative potion')
+            quaff_sickness_cure(self, sickness_cure, A.Command.QUAFF)
+            return
         # a cockatrice's touch or hiss starts delayed stoning: a few turns to eat a lizard
         # or acidic corpse, and prayer fixes it as major trouble even outside the safe window
         if self.character.prop.stoned:
-            for item in flatten_items(self.inventory.items):
+            # smart=False can eat only directly carried items, not bag contents.
+            for item in self.inventory.items:
                 if item.is_corpse() and item.monster_id in \
                         [MON.from_name(n) - nh.GLYPH_MON_OFF for n in ['lizard', 'acid blob']]:
                     yield True
                     self.inventory.eat(item, smart=False)
                     return
-            if self.last_prayer_turn is None or self.blstats.time - self.last_prayer_turn > 5:
+            # pray.c prayer_done(): the god cannot help in Gehennom.
+            if self.current_level().dungeon_number != 1 and (
+                    self.last_prayer_turn is None or self.blstats.time - self.last_prayer_turn > 5):
                 yield True
                 self.pray()
                 return

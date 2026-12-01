@@ -5,6 +5,7 @@ from collections import namedtuple, Counter, defaultdict
 from functools import partial
 
 import nle.nethack as nh
+from nethacker_core.observations import map_cursor
 import nltk
 import numpy as np
 from nle.nethack import actions as A
@@ -426,7 +427,7 @@ class Agent:
         self._hb_actions[getattr(action, 'name', str(action))] += 1
         self.score += reward
 
-        self.cursor_pos = (observation['tty_cursor'][0] - 1, observation['tty_cursor'][1])
+        self.cursor_pos = map_cursor(observation['tty_cursor'])
 
         if hasattr(self, 'blstats'):
             for item in flatten_items(self.inventory.items):
@@ -2806,6 +2807,15 @@ class Agent:
     @utils.debug_log('emergency_strategy')
     @Strategy.wrap
     def emergency_strategy(self):
+        # Sickness can be fatal at full HP. Use a source-backed item cure
+        # before spending prayer, with BUC proven by observed inventory text.
+        from nethacker_core.cures import choose_sickness_cure, quaff_sickness_cure
+        sickness_cure = choose_sickness_cure(self, nh)
+        if sickness_cure is not None:
+            yield True
+            self.log('EMERGENCY sickness: drinking a known curative potion')
+            quaff_sickness_cure(self, sickness_cure, A.Command.QUAFF)
+            return
         # Astra's health-first rule: heal before the next adjacent attack can
         # cross the old one-third-HP threshold. Potions are reliable in armor.
         if self.character.role == Character.HEALER and not self.character.prop.polymorph and \

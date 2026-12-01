@@ -1,0 +1,247 @@
+{
+  "schema": "nethacker.validation/v1",
+  "as_of": "2026-12-02 Europe/Amsterdam",
+  "baseline_commit": "cc37d9c58cb322ddca05844331a5d01a02e97db3",
+  "tests": {
+    "total": 103,
+    "unit_and_catalogue": 100,
+    "real_engine_test_methods": 3,
+    "real_engine_scenarios": 5,
+    "failed": 0,
+    "skipped": 0
+  },
+  "suite_counts": {
+    "observations_protocol": 13,
+    "invocation_unit": 10,
+    "planning": 23,
+    "evaluation": 26,
+    "cures_unit": 22,
+    "knowledge": 6,
+    "invocation_engine": 1,
+    "cures_engine": 2
+  },
+  "scope": "Native integration and prepared engine fixtures. Not an official benchmark or superhuman result.",
+  "baseline_summary": {
+    "solution_id": "runtime-tree-sha256:19717e8b1df0a47029518d977540eb0d4f279c91029a1012f2fe2f62ee9f2ead",
+    "kind": "executed",
+    "panel": "four-engine-contract-smoke-v1",
+    "purpose": "smoke",
+    "runtime_fingerprint": "a8e8429fc0e981e7a1706e5ae28918de71ffce6e7b7bb22dba8cf50cc69b18f1",
+    "identities": 4,
+    "dungeons": 2,
+    "episodes": 8,
+    "macro_mean_progress": 0.04328961121250711,
+    "macro_ascension_rate": 0.0,
+    "ascensions": 0,
+    "status_counts": {
+      "completed": 8
+    },
+    "normalized_bot_failure_rows": 0,
+    "eligible_for_comparison": true,
+    "by_identity": {
+      "hea-gno-neu-fem": {
+        "episodes": 2,
+        "mean_progress": 0.028849613234046896,
+        "ascensions": 0,
+        "ascension_rate": 0.0,
+        "status_counts": {
+          "completed": 2
+        }
+      },
+      "hea-hum-neu-fem": {
+        "episodes": 2,
+        "mean_progress": 0.09518838414699342,
+        "ascensions": 0,
+        "ascension_rate": 0.0,
+        "status_counts": {
+          "completed": 2
+        }
+      },
+      "sam-hum-law-fem": {
+        "episodes": 2,
+        "mean_progress": 0.022485886185145264,
+        "ascensions": 0,
+        "ascension_rate": 0.0,
+        "status_counts": {
+          "completed": 2
+        }
+      },
+      "val-dwa-law-fem": {
+        "episodes": 2,
+        "mean_progress": 0.02663456128384286,
+        "ascensions": 0,
+        "ascension_rate": 0.0,
+        "status_counts": {
+          "completed": 2
+        }
+      }
+    }
+  },
+  "candidate_summary": {
+    "solution_id": "runtime-tree-sha256:fabb456e92afe8240778da28ec89a4c003c0512c154eb120208309078f459da0",
+    "kind": "executed",
+    "panel": "four-engine-contract-smoke-v1",
+    "purpose": "smoke",
+    "runtime_fingerprint": "a8e8429fc0e981e7a1706e5ae28918de71ffce6e7b7bb22dba8cf50cc69b18f1",
+    "identities": 4,
+    "dungeons": 2,
+    "episodes": 8,
+    "macro_mean_progress": 0.04328961121250711,
+    "macro_ascension_rate": 0.0,
+    "ascensions": 0,
+    "status_counts": {
+      "completed": 8
+    },
+    "normalized_bot_failure_rows": 0,
+    "eligible_for_comparison": true,
+    "by_identity": {
+      "hea-gno-neu-fem": {
+        "episodes": 2,
+        "mean_progress": 0.028849613234046896,
+        "ascensions": 0,
+        "ascension_rate": 0.0,
+        "status_counts": {
+          "completed": 2
+        }
+      },
+      "hea-hum-neu-fem": {
+        "episodes": 2,
+        "mean_progress": 0.09518838414699342,
+        "ascensions": 0,
+        "ascension_rate": 0.0,
+        "status_counts": {
+          "completed": 2
+        }
+      },
+      "sam-hum-law-fem": {
+        "episodes": 2,
+        "mean_progress": 0.022485886185145264,
+        "ascensions": 0,
+        "ascension_rate": 0.0,
+        "status_counts": {
+          "completed": 2
+        }
+      },
+      "val-dwa-law-fem": {
+        "episodes": 2,
+        "mean_progress": 0.02663456128384286,
+        "ascensions": 0,
+        "ascension_rate": 0.0,
+        "status_counts": {
+          "completed": 2
+        }
+      }
+    }
+  },
+  "paired_episode_checks": [
+    {
+      "identity": "hea-gno-neu-fem",
+      "trajectory_id": 0,
+      "fields_compared": [
+        "progress",
+        "steps",
+        "turns",
+        "status",
+        "ascended"
+      ],
+      "all_equal": true
+    },
+    {
+      "identity": "hea-gno-neu-fem",
+      "trajectory_id": 1,
+      "fields_compared": [
+        "progress",
+        "steps",
+        "turns",
+        "status",
+        "ascended"
+      ],
+      "all_equal": true
+    },
+    {
+      "identity": "hea-hum-neu-fem",
+      "trajectory_id": 0,
+      "fields_compared": [
+        "progress",
+        "steps",
+        "turns",
+        "status",
+        "ascended"
+      ],
+      "all_equal": true
+    },
+    {
+      "identity": "hea-hum-neu-fem",
+      "trajectory_id": 1,
+      "fields_compared": [
+        "progress",
+        "steps",
+        "turns",
+        "status",
+        "ascended"
+      ],
+      "all_equal": true
+    },
+    {
+      "identity": "sam-hum-law-fem",
+      "trajectory_id": 0,
+      "fields_compared": [
+        "progress",
+        "steps",
+        "turns",
+        "status",
+        "ascended"
+      ],
+      "all_equal": true
+    },
+    {
+      "identity": "sam-hum-law-fem",
+      "trajectory_id": 1,
+      "fields_compared": [
+        "progress",
+        "steps",
+        "turns",
+        "status",
+        "ascended"
+      ],
+      "all_equal": true
+    },
+    {
+      "identity": "val-dwa-law-fem",
+      "trajectory_id": 0,
+      "fields_compared": [
+        "progress",
+        "steps",
+        "turns",
+        "status",
+        "ascended"
+      ],
+      "all_equal": true
+    },
+    {
+      "identity": "val-dwa-law-fem",
+      "trajectory_id": 1,
+      "fields_compared": [
+        "progress",
+        "steps",
+        "turns",
+        "status",
+        "ascended"
+      ],
+      "all_equal": true
+    }
+  ],
+  "baseline_total_steps": 41931,
+  "candidate_total_steps": 41931,
+  "baseline_total_turns": 34386,
+  "candidate_total_turns": 34386,
+  "promotion_claim": "No measured score gain. No all-identity noninferiority or rank claim.",
+  "limitations": [
+    "Four identities and two development dungeons only",
+    "6000 input-step cap",
+    "No official arena container execution",
+    "Wizard mode only arranges mechanic fixtures",
+    "Invocation not integrated into full-game policy",
+    "No full-game ascensions in this validation"
+  ]
+}

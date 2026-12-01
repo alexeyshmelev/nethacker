@@ -1,0 +1,84 @@
+{
+  "schema": "nethacker.public-source-manifest/v1",
+  "audit_date": "2026-12-02 Europe/Amsterdam",
+  "scope": "Root 50cd dispatcher and recorded default a368 subtree files, plus 61fc public-seed dispatcher and change record. Not an audit of every vendored engine.",
+  "sources": [
+    {
+      "commit": "50cd6ea157b202b5f1d34cd13d1a583dc2e48013",
+      "path": "CHANGES.md",
+      "url": "https://github.com/daglar-dragomirov/nethacker/blob/50cd6ea157b202b5f1d34cd13d1a583dc2e48013/CHANGES.md",
+      "sha256": "b7ab7c99050a8b83cc74caf456f8df2d8168d70147c9324d03c56ee004c9a016",
+      "bytes": 3553
+    },
+    {
+      "commit": "50cd6ea157b202b5f1d34cd13d1a583dc2e48013",
+      "path": "a368/CHANGES.md",
+      "url": "https://github.com/daglar-dragomirov/nethacker/blob/50cd6ea157b202b5f1d34cd13d1a583dc2e48013/a368/CHANGES.md",
+      "sha256": "0c1cdee92bcd16681d37c8e7121912413167967046c35a7cb9a5dc722dacbf81",
+      "bytes": 18257
+    },
+    {
+      "commit": "50cd6ea157b202b5f1d34cd13d1a583dc2e48013",
+      "path": "a368/bot.py",
+      "url": "https://github.com/daglar-dragomirov/nethacker/blob/50cd6ea157b202b5f1d34cd13d1a583dc2e48013/a368/bot.py",
+      "sha256": "f18f5d23a9d4e43e55098166890f9736aa2e277710e5235e4ea284cd9a7ab4cb",
+      "bytes": 4874
+    },
+    {
+      "commit": "50cd6ea157b202b5f1d34cd13d1a583dc2e48013",
+      "path": "a368/nhbot/agent.py",
+      "url": "https://github.com/daglar-dragomirov/nethacker/blob/50cd6ea157b202b5f1d34cd13d1a583dc2e48013/a368/nhbot/agent.py",
+      "sha256": "28d2d5fabd01b2b8a228fe3c2367053da59bc73b9b1ff24cae5df1ca7583bf70",
+      "bytes": 224008
+    },
+    {
+      "commit": "50cd6ea157b202b5f1d34cd13d1a583dc2e48013",
+      "path": "a368/nhbot/dive_logic.py",
+      "url": "https://github.com/daglar-dragomirov/nethacker/blob/50cd6ea157b202b5f1d34cd13d1a583dc2e48013/a368/nhbot/dive_logic.py",
+      "sha256": "297d68dce707749a9397d28379c88ca174d2365f6f356e500dc3b16b7d94e7a0",
+      "bytes": 530510
+    },
+    {
+      "commit": "50cd6ea157b202b5f1d34cd13d1a583dc2e48013",
+      "path": "a368/nhbot/global_logic.py",
+      "url": "https://github.com/daglar-dragomirov/nethacker/blob/50cd6ea157b202b5f1d34cd13d1a583dc2e48013/a368/nhbot/global_logic.py",
+      "sha256": "9e5666728b391ea7d1b20f1f4722cd3927f0578349c56c5bea11eb5f154a06f6",
+      "bytes": 67200
+    },
+    {
+      "commit": "50cd6ea157b202b5f1d34cd13d1a583dc2e48013",
+      "path": "a368/nhbot/item/item_manager.py",
+      "url": "https://github.com/daglar-dragomirov/nethacker/blob/50cd6ea157b202b5f1d34cd13d1a583dc2e48013/a368/nhbot/item/item_manager.py",
+      "sha256": "dd9192fe2631eed593872c56e39af3907044d5d02a69898a7c2b8e511d29d391",
+      "bytes": 29104
+    },
+    {
+      "commit": "50cd6ea157b202b5f1d34cd13d1a583dc2e48013",
+      "path": "a368/nhbot/jf_config.py",
+      "url": "https://github.com/daglar-dragomirov/nethacker/blob/50cd6ea157b202b5f1d34cd13d1a583dc2e48013/a368/nhbot/jf_config.py",
+      "sha256": "09862c5f19a6c032c0c4bf064a4d7445756f18030d6b4a0e8ce8f1774ac7ee8a",
+      "bytes": 153859
+    },
+    {
+      "commit": "50cd6ea157b202b5f1d34cd13d1a583dc2e48013",
+      "path": "bot.py",
+      "url": "https://github.com/daglar-dragomirov/nethacker/blob/50cd6ea157b202b5f1d34cd13d1a583dc2e48013/bot.py",
+      "sha256": "7223988b6bbb184e38593c5b25daa70221426342e39dc7cb513adf29814476a0",
+      "bytes": 4681
+    },
+    {
+      "commit": "61fcfcc85fdbadc36fb4c948c3f1be5d5ed0a3f6",
+      "path": "bot.py",
+      "url": "https://github.com/daglar-dragomirov/nethacker/blob/61fcfcc85fdbadc36fb4c948c3f1be5d5ed0a3f6/bot.py",
+      "sha256": "acc49162b9eade5a2091ccb8ffeb1ac011b7ffe478964ff6539a7ce17dc69af6",
+      "bytes": 61579
+    },
+    {
+      "commit": "61fcfcc85fdbadc36fb4c948c3f1be5d5ed0a3f6",
+      "path": "CHANGES.md",
+      "url": "https://github.com/daglar-dragomirov/nethacker/blob/61fcfcc85fdbadc36fb4c948c3f1be5d5ed0a3f6/CHANGES.md",
+      "sha256": "2be6467db6d994c4995f527e0bba67d8306c71a5fcadb0cf4b102700f2e69f3b",
+      "bytes": 1573
+    }
+  ]
+}

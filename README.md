@@ -1,6 +1,49 @@
-# nethack
+# nethacker: ascension foundation
 
-A NetHack 3.6.6 bot for [NetHackers](https://nethackers.dunnolab.ai/).
+A NetHack bot for [NetHackers](https://nethackers.dunnolab.ai/), with a source-pinned
+rule catalogue, guarded skill execution and reproducible evaluation tools.
+
+This development branch starts from `cc37d9c58cb322ddca05844331a5d01a02e97db3`,
+the strongest historical submission found in this repository on the verified
+board snapshot of 2 December 2026. Its published mean progression is 29.9996%.
+The contemporary leader is 33.0607%. These percentages are progression, not
+ascension rates. This branch has not been officially evaluated and does not
+claim an improved leaderboard score or a complete winning policy.
+
+The inspected harness pins NLE 1.3.0. Its release source and our native runtime
+report NetHack 3.6.7, although the website describes 3.6.6. Formal comparisons
+must record the actual official arena image and game version.
+
+## Start here
+
+- [Research, critical flaws and development roadmap](docs/research-and-roadmap-2026-12-02.md)
+- [Exact action catalogue](knowledge/actions.md) and [machine-readable rules](knowledge/rules.json)
+- [Prior repository audit](docs/prior-repository-audit.md) and [public solution audit](docs/public-solutions-research.md)
+- [Live scoreboard snapshot and provenance](docs/evidence/scoreboard_snapshot.json)
+- [Validation and reproduction](docs/validation.md)
+- [Strict evaluation API](evaluation/README.md)
+
+## Implemented in this branch
+
+The inherited bot now checks known sickness-curing potions even at full HP,
+uses guarded potion prompts, and avoids unsigned cursor underflow in all six
+vendored engines. The main engine also avoids relying on prayer in Gehennom
+for petrification and does not pass a bag-contained corpse to a direct-only
+eating operation.
+
+`nethacker_core/` adds public-observation parsing, explicit unknown curse status,
+bounded inventory transactions, a tested Invocation controller, and a strategic
+planner that requires observed effects. The Invocation skill has completed the
+ritual in a real NLE development fixture. It is **not yet connected to an
+end-to-end ascension policy**. The planner deliberately reports missing
+executors for acquisition, Quest, Sanctum, return and plane objectives.
+
+`knowledge/` covers every permitted action index and records 72 testable rule
+requirements across 22 domains. This is a partial rules specification, not a
+complete formal model of NetHack. `evaluation/` rejects incomplete paired
+panels and mismatched runtimes and keeps ascension separate from progression.
+
+## Inherited architecture
 
 The repository root is the solution: `bot.py` exposes `make_agent()` (the hub's verifier scores the repo root).
 
