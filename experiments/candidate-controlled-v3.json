@@ -1,0 +1,3019 @@
+{
+  "solution_id": "runtime-tree-sha256:88acbe572f34d2ad582da57a5d6353fd3a4a04acdc04821dd8aae9f858c0e292",
+  "panel": {
+    "name": "all-identities-controlled-validation-v3",
+    "purpose": "validation",
+    "seed_namespace": "hmac:efa1f375d76194fa51a3556a97e641e61685f914d446979da50a551a4333ffd7:ascension-foundation-controlled-validation-v3",
+    "identities": [
+      "arc-dwa-law-fem",
+      "arc-dwa-law-mal",
+      "arc-gno-neu-fem",
+      "arc-gno-neu-mal",
+      "arc-hum-law-fem",
+      "arc-hum-law-mal",
+      "arc-hum-neu-fem",
+      "arc-hum-neu-mal",
+      "bar-hum-cha-fem",
+      "bar-hum-cha-mal",
+      "bar-hum-neu-fem",
+      "bar-hum-neu-mal",
+      "bar-orc-cha-fem",
+      "bar-orc-cha-mal",
+      "cav-dwa-law-fem",
+      "cav-dwa-law-mal",
+      "cav-gno-neu-fem",
+      "cav-gno-neu-mal",
+      "cav-hum-law-fem",
+      "cav-hum-law-mal",
+      "cav-hum-neu-fem",
+      "cav-hum-neu-mal",
+      "hea-gno-neu-fem",
+      "hea-gno-neu-mal",
+      "hea-hum-neu-fem",
+      "hea-hum-neu-mal",
+      "kni-hum-law-fem",
+      "kni-hum-law-mal",
+      "mon-hum-cha-fem",
+      "mon-hum-cha-mal",
+      "mon-hum-law-fem",
+      "mon-hum-law-mal",
+      "mon-hum-neu-fem",
+      "mon-hum-neu-mal",
+      "pri-elf-cha-fem",
+      "pri-elf-cha-mal",
+      "pri-hum-cha-fem",
+      "pri-hum-cha-mal",
+      "pri-hum-law-fem",
+      "pri-hum-law-mal",
+      "pri-hum-neu-fem",
+      "pri-hum-neu-mal",
+      "ran-elf-cha-fem",
+      "ran-elf-cha-mal",
+      "ran-gno-neu-fem",
+      "ran-gno-neu-mal",
+      "ran-hum-cha-fem",
+      "ran-hum-cha-mal",
+      "ran-hum-neu-fem",
+      "ran-hum-neu-mal",
+      "ran-orc-cha-fem",
+      "ran-orc-cha-mal",
+      "rog-hum-cha-fem",
+      "rog-hum-cha-mal",
+      "rog-orc-cha-fem",
+      "rog-orc-cha-mal",
+      "sam-hum-law-fem",
+      "sam-hum-law-mal",
+      "tou-hum-neu-fem",
+      "tou-hum-neu-mal",
+      "val-dwa-law-fem",
+      "val-hum-law-fem",
+      "val-hum-neu-fem",
+      "wiz-elf-cha-fem",
+      "wiz-elf-cha-mal",
+      "wiz-gno-neu-fem",
+      "wiz-gno-neu-mal",
+      "wiz-hum-cha-fem",
+      "wiz-hum-cha-mal",
+      "wiz-hum-neu-fem",
+      "wiz-hum-neu-mal",
+      "wiz-orc-cha-fem",
+      "wiz-orc-cha-mal"
+    ],
+    "trajectory_ids": [
+      0,
+      1
+    ],
+    "runtime": {
+      "action_table_sha256": "9e5031276845abab53e2a09bda83d563f94098028b2776ef9c19e1fbf2bc38e9",
+      "action_timeout_seconds": 120.0,
+      "behavior_environment": {
+        "JF_CFG": null,
+        "JF_ROLE_CFG": null,
+        "JF_SCENARIO": null,
+        "LC_ALL": "C.UTF-8",
+        "NHBOT_NO_SPECIALISTS": null,
+        "NHBOT_ROUTE": null,
+        "NUMBA_CPU_FEATURES": null,
+        "NUMBA_CPU_NAME": null,
+        "NUMBA_DISABLE_JIT": null,
+        "TZ": null,
+        "diagnostic_logging": false
+      },
+      "blas_threads": 1,
+      "clock": {
+        "epoch": 1700000000,
+        "mode": "fixed-raw-c-time",
+        "monotonic_clock": "unchanged",
+        "official_arena_protocol": false,
+        "shim_binary_sha256": "e9b3903ce2b6cecca4ef6ce6a5e4f815915336e9aeddfd892307e73cf6f5d053",
+        "shim_source_sha256": "e0180bdfc7ce4019e35b44f85ec457246b3f9909f4eba286e6ddd22830b51106"
+      },
+      "effective_worker_count": 6,
+      "evaluator_image": "native-not-official:libnethack-sha256:becf6478c75e40cf9488d6127892951f28ef8736b7b71ce22c37af006b280027",
+      "harness_commit": "2461075b5b42dcd58da1dc0ebad6f674b50590aa",
+      "max_parallel_evals": 6,
+      "max_steps": 100000,
+      "nethack_version": "3.6.7",
+      "nhdat_sha256": "3647741836ad48e3348017eb359c4403255a8ba41100700d07c5cadf9500200c",
+      "nle_binaries": {
+        "_pyconverter.cpython-311-x86_64-linux-gnu.so": "eba6d79fc9b8554995044e60a0d1494119c638df64cc2fa5aae531fefd920183",
+        "_pynethack.cpython-311-x86_64-linux-gnu.so": "acbfd5f9d60625a8296139b0d23118e8df5d516937835f9848df1df3435338f2",
+        "libnethack.so": "becf6478c75e40cf9488d6127892951f28ef8736b7b71ce22c37af006b280027"
+      },
+      "nle_python_source_sha256": "408dbff8d045b59da2558fb463482720c24c39d136723a1d650735d2ca5757a2",
+      "nle_version": "1.3.0",
+      "no_progress_timeout": 10000,
+      "official_leaderboard_result": false,
+      "packages": {
+        "gymnasium": "1.2.0",
+        "llvmlite": "0.48.0",
+        "nethackers": "0.37.9",
+        "nle": "1.3.0",
+        "nltk": "3.10.2",
+        "numba": "0.66.0",
+        "numpy": "2.4.6",
+        "opencv-python-headless": "4.14.0.94",
+        "scipy": "1.17.1",
+        "toolz": "1.1.0"
+      },
+      "platform": "linux/x86_64",
+      "python_version": "3.11.18",
+      "pythonhashseed": "0",
+      "upstream_lock_sha256": "d99216fc5e2977b8c424b9175736916dd456a3b7cc6143130ad93c751e9dd5e6",
+      "worker_start_method": "fork"
+    }
+  },
+  "execution_context": {
+    "numba_cache_directory": "/workspace/scratch/40c6ef8628ab/numba-cache",
+    "runner_sha256": "1ae898ef2392023b692e06894a0a9d32fdcc9fdc0b030a1c4dd0189f15ce91ac"
+  },
+  "results": [
+    {
+      "trajectory_id": 0,
+      "status": "completed",
+      "progress": 0.39293747679675045,
+      "ascended": false,
+      "steps": 15724,
+      "turns": 6672,
+      "max_depth": 21,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 40.551556,
+      "character": "arc-dwa-law-fem",
+      "milestone": "Dlvl:21",
+      "cause_of_death": "drowned in deep water"
+    },
+    {
+      "trajectory_id": 1,
+      "status": "completed",
+      "progress": 0.5067605633802816,
+      "ascended": false,
+      "steps": 8270,
+      "turns": 5209,
+      "max_depth": 26,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 27.203232,
+      "character": "arc-dwa-law-fem",
+      "milestone": "Dlvl:26",
+      "cause_of_death": "killed by an Elvenking"
+    },
+    {
+      "trajectory_id": 0,
+      "status": "completed",
+      "progress": 0.39293747679675045,
+      "ascended": false,
+      "steps": 15724,
+      "turns": 6672,
+      "max_depth": 21,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 35.840003,
+      "character": "arc-dwa-law-mal",
+      "milestone": "Dlvl:21",
+      "cause_of_death": "drowned in deep water"
+    },
+    {
+      "trajectory_id": 1,
+      "status": "completed",
+      "progress": 0.5067605633802816,
+      "ascended": false,
+      "steps": 8270,
+      "turns": 5209,
+      "max_depth": 26,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 23.426442,
+      "character": "arc-dwa-law-mal",
+      "milestone": "Dlvl:26",
+      "cause_of_death": "killed by an Elvenking"
+    },
+    {
+      "trajectory_id": 0,
+      "status": "completed",
+      "progress": 0.39293747679675045,
+      "ascended": false,
+      "steps": 10765,
+      "turns": 6367,
+      "max_depth": 21,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 47.46066,
+      "character": "arc-gno-neu-fem",
+      "milestone": "Dlvl:21",
+      "cause_of_death": "killed by a pit viper"
+    },
+    {
+      "trajectory_id": 1,
+      "status": "completed",
+      "progress": 0.6465049415992812,
+      "ascended": false,
+      "steps": 10218,
+      "turns": 7248,
+      "max_depth": 29,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 27.061653,
+      "character": "arc-gno-neu-fem",
+      "milestone": "Dlvl:29",
+      "cause_of_death": "killed by a giant spider"
+    },
+    {
+      "trajectory_id": 0,
+      "status": "completed",
+      "progress": 0.39293747679675045,
+      "ascended": false,
+      "steps": 10765,
+      "turns": 6367,
+      "max_depth": 21,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 28.980332,
+      "character": "arc-gno-neu-mal",
+      "milestone": "Dlvl:21",
+      "cause_of_death": "killed by a pit viper"
+    },
+    {
+      "trajectory_id": 1,
+      "status": "completed",
+      "progress": 0.6465049415992812,
+      "ascended": false,
+      "steps": 10218,
+      "turns": 7248,
+      "max_depth": 29,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 42.675155,
+      "character": "arc-gno-neu-mal",
+      "milestone": "Dlvl:29",
+      "cause_of_death": "killed by a giant spider"
+    },
+    {
+      "trajectory_id": 0,
+      "status": "completed",
+      "progress": 0.46637631565303056,
+      "ascended": false,
+      "steps": 9488,
+      "turns": 5808,
+      "max_depth": 25,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 29.834695,
+      "character": "arc-hum-law-fem",
+      "milestone": "Dlvl:25",
+      "cause_of_death": "killed by an invisible master lich"
+    },
+    {
+      "trajectory_id": 1,
+      "status": "completed",
+      "progress": 0.46637631565303056,
+      "ascended": false,
+      "steps": 7502,
+      "turns": 4145,
+      "max_depth": 25,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 28.278845,
+      "character": "arc-hum-law-fem",
+      "milestone": "Dlvl:25",
+      "cause_of_death": "killed by a lieutenant"
+    },
+    {
+      "trajectory_id": 0,
+      "status": "completed",
+      "progress": 0.46637631565303056,
+      "ascended": false,
+      "steps": 9488,
+      "turns": 5808,
+      "max_depth": 25,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 30.323536,
+      "character": "arc-hum-law-mal",
+      "milestone": "Dlvl:25",
+      "cause_of_death": "killed by an invisible master lich"
+    },
+    {
+      "trajectory_id": 1,
+      "status": "completed",
+      "progress": 0.46637631565303056,
+      "ascended": false,
+      "steps": 7502,
+      "turns": 4145,
+      "max_depth": 25,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 28.41806,
+      "character": "arc-hum-law-mal",
+      "milestone": "Dlvl:25",
+      "cause_of_death": "killed by a lieutenant"
+    },
+    {
+      "trajectory_id": 0,
+      "status": "completed",
+      "progress": 0.46637631565303056,
+      "ascended": false,
+      "steps": 11908,
+      "turns": 6644,
+      "max_depth": 25,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 29.790437,
+      "character": "arc-hum-neu-fem",
+      "milestone": "Dlvl:25",
+      "cause_of_death": "killed by a minotaur"
+    },
+    {
+      "trajectory_id": 1,
+      "status": "completed",
+      "progress": 0.20612854836308672,
+      "ascended": false,
+      "steps": 9844,
+      "turns": 5998,
+      "max_depth": 12,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 35.747797,
+      "character": "arc-hum-neu-fem",
+      "milestone": "Dlvl:12",
+      "cause_of_death": "killed by a tengu"
+    },
+    {
+      "trajectory_id": 0,
+      "status": "completed",
+      "progress": 0.46637631565303056,
+      "ascended": false,
+      "steps": 11908,
+      "turns": 6644,
+      "max_depth": 25,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 23.612086,
+      "character": "arc-hum-neu-mal",
+      "milestone": "Dlvl:25",
+      "cause_of_death": "killed by a minotaur"
+    },
+    {
+      "trajectory_id": 1,
+      "status": "completed",
+      "progress": 0.20612854836308672,
+      "ascended": false,
+      "steps": 9844,
+      "turns": 5998,
+      "max_depth": 12,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 44.688393,
+      "character": "arc-hum-neu-mal",
+      "milestone": "Dlvl:12",
+      "cause_of_death": "killed by a tengu"
+    },
+    {
+      "trajectory_id": 0,
+      "status": "completed",
+      "progress": 0.5067605633802816,
+      "ascended": false,
+      "steps": 12423,
+      "turns": 9414,
+      "max_depth": 26,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 45.651511,
+      "character": "bar-hum-cha-fem",
+      "milestone": "Dlvl:26",
+      "cause_of_death": "killed by a couatl"
+    },
+    {
+      "trajectory_id": 1,
+      "status": "completed",
+      "progress": 0.6465049415992812,
+      "ascended": false,
+      "steps": 19240,
+      "turns": 16710,
+      "max_depth": 29,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 75.227425,
+      "character": "bar-hum-cha-fem",
+      "milestone": "Dlvl:29",
+      "cause_of_death": "killed by a hill giant"
+    },
+    {
+      "trajectory_id": 0,
+      "status": "completed",
+      "progress": 0.5067605633802816,
+      "ascended": false,
+      "steps": 12423,
+      "turns": 9414,
+      "max_depth": 26,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 62.794283,
+      "character": "bar-hum-cha-mal",
+      "milestone": "Dlvl:26",
+      "cause_of_death": "killed by a couatl"
+    },
+    {
+      "trajectory_id": 1,
+      "status": "completed",
+      "progress": 0.6465049415992812,
+      "ascended": false,
+      "steps": 19240,
+      "turns": 16710,
+      "max_depth": 29,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 44.989727,
+      "character": "bar-hum-cha-mal",
+      "milestone": "Dlvl:29",
+      "cause_of_death": "killed by a hill giant"
+    },
+    {
+      "trajectory_id": 0,
+      "status": "completed",
+      "progress": 0.5067605633802816,
+      "ascended": false,
+      "steps": 65220,
+      "turns": 38577,
+      "max_depth": 26,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 141.081714,
+      "character": "bar-hum-neu-fem",
+      "milestone": "Dlvl:26",
+      "cause_of_death": "killed by a zruty"
+    },
+    {
+      "trajectory_id": 1,
+      "status": "completed",
+      "progress": 0.07453595273884014,
+      "ascended": false,
+      "steps": 17907,
+      "turns": 13055,
+      "max_depth": 5,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 52.35394,
+      "character": "bar-hum-neu-fem",
+      "milestone": "Xp:8",
+      "cause_of_death": "killed by a bolt of cold"
+    },
+    {
+      "trajectory_id": 0,
+      "status": "completed",
+      "progress": 0.5067605633802816,
+      "ascended": false,
+      "steps": 65220,
+      "turns": 38577,
+      "max_depth": 26,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 159.582294,
+      "character": "bar-hum-neu-mal",
+      "milestone": "Dlvl:26",
+      "cause_of_death": "killed by a zruty"
+    },
+    {
+      "trajectory_id": 1,
+      "status": "completed",
+      "progress": 0.07453595273884014,
+      "ascended": false,
+      "steps": 17907,
+      "turns": 13055,
+      "max_depth": 5,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 40.935146,
+      "character": "bar-hum-neu-mal",
+      "milestone": "Xp:8",
+      "cause_of_death": "killed by a bolt of cold"
+    },
+    {
+      "trajectory_id": 0,
+      "status": "completed",
+      "progress": 0.5067605633802816,
+      "ascended": false,
+      "steps": 19761,
+      "turns": 15070,
+      "max_depth": 26,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 67.782516,
+      "character": "bar-orc-cha-fem",
+      "milestone": "Dlvl:26",
+      "cause_of_death": "killed by a raven"
+    },
+    {
+      "trajectory_id": 1,
+      "status": "completed",
+      "progress": 0.6015648510382184,
+      "ascended": false,
+      "steps": 14508,
+      "turns": 11534,
+      "max_depth": 28,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 53.227339,
+      "character": "bar-orc-cha-fem",
+      "milestone": "Dlvl:28",
+      "cause_of_death": "squished under a boulder"
+    },
+    {
+      "trajectory_id": 0,
+      "status": "completed",
+      "progress": 0.5067605633802816,
+      "ascended": false,
+      "steps": 19761,
+      "turns": 15070,
+      "max_depth": 26,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 72.270551,
+      "character": "bar-orc-cha-mal",
+      "milestone": "Dlvl:26",
+      "cause_of_death": "killed by a raven"
+    },
+    {
+      "trajectory_id": 1,
+      "status": "completed",
+      "progress": 0.6015648510382184,
+      "ascended": false,
+      "steps": 14508,
+      "turns": 11534,
+      "max_depth": 28,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 76.767345,
+      "character": "bar-orc-cha-mal",
+      "milestone": "Dlvl:28",
+      "cause_of_death": "squished under a boulder"
+    },
+    {
+      "trajectory_id": 0,
+      "status": "completed",
+      "progress": 0.6465049415992812,
+      "ascended": false,
+      "steps": 26113,
+      "turns": 16270,
+      "max_depth": 29,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 59.660232,
+      "character": "cav-dwa-law-fem",
+      "milestone": "Dlvl:29",
+      "cause_of_death": "killed by a minotaur"
+    },
+    {
+      "trajectory_id": 1,
+      "status": "completed",
+      "progress": 0.036887590648350246,
+      "ascended": false,
+      "steps": 14725,
+      "turns": 12061,
+      "max_depth": 6,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 36.89709,
+      "character": "cav-dwa-law-fem",
+      "milestone": "Xp:6",
+      "cause_of_death": "killed by a hill orc"
+    },
+    {
+      "trajectory_id": 0,
+      "status": "completed",
+      "progress": 0.6465049415992812,
+      "ascended": false,
+      "steps": 26113,
+      "turns": 16270,
+      "max_depth": 29,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 85.337992,
+      "character": "cav-dwa-law-mal",
+      "milestone": "Dlvl:29",
+      "cause_of_death": "killed by a minotaur"
+    },
+    {
+      "trajectory_id": 1,
+      "status": "completed",
+      "progress": 0.036887590648350246,
+      "ascended": false,
+      "steps": 14725,
+      "turns": 12061,
+      "max_depth": 6,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 69.065684,
+      "character": "cav-dwa-law-mal",
+      "milestone": "Xp:6",
+      "cause_of_death": "killed by a hill orc"
+    },
+    {
+      "trajectory_id": 0,
+      "status": "completed",
+      "progress": 0.37895667923256743,
+      "ascended": false,
+      "steps": 14241,
+      "turns": 11178,
+      "max_depth": 20,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 56.531124,
+      "character": "cav-gno-neu-fem",
+      "milestone": "Dlvl:20",
+      "cause_of_death": "killed by an ogre king"
+    },
+    {
+      "trajectory_id": 1,
+      "status": "completed",
+      "progress": 0.036887590648350246,
+      "ascended": false,
+      "steps": 10723,
+      "turns": 9769,
+      "max_depth": 3,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 53.71025,
+      "character": "cav-gno-neu-fem",
+      "milestone": "Xp:6",
+      "cause_of_death": "killed by a rothe"
+    },
+    {
+      "trajectory_id": 0,
+      "status": "completed",
+      "progress": 0.37895667923256743,
+      "ascended": false,
+      "steps": 14241,
+      "turns": 11178,
+      "max_depth": 20,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 37.143641,
+      "character": "cav-gno-neu-mal",
+      "milestone": "Dlvl:20",
+      "cause_of_death": "killed by an ogre king"
+    },
+    {
+      "trajectory_id": 1,
+      "status": "completed",
+      "progress": 0.036887590648350246,
+      "ascended": false,
+      "steps": 10723,
+      "turns": 9769,
+      "max_depth": 3,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 26.521526,
+      "character": "cav-gno-neu-mal",
+      "milestone": "Xp:6",
+      "cause_of_death": "killed by a rothe"
+    },
+    {
+      "trajectory_id": 0,
+      "status": "completed",
+      "progress": 0.036887590648350246,
+      "ascended": false,
+      "steps": 7468,
+      "turns": 6258,
+      "max_depth": 3,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 24.558255,
+      "character": "cav-hum-law-fem",
+      "milestone": "Xp:6",
+      "cause_of_death": "killed by a hallucinogen-distorted hill orc"
+    },
+    {
+      "trajectory_id": 1,
+      "status": "completed",
+      "progress": 0.445181408701678,
+      "ascended": false,
+      "steps": 14882,
+      "turns": 11965,
+      "max_depth": 24,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 31.497009,
+      "character": "cav-hum-law-fem",
+      "milestone": "Dlvl:24",
+      "cause_of_death": "killed by a giant mimic"
+    },
+    {
+      "trajectory_id": 0,
+      "status": "completed",
+      "progress": 0.036887590648350246,
+      "ascended": false,
+      "steps": 7468,
+      "turns": 6258,
+      "max_depth": 3,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 27.706024,
+      "character": "cav-hum-law-mal",
+      "milestone": "Xp:6",
+      "cause_of_death": "killed by a hallucinogen-distorted hill orc"
+    },
+    {
+      "trajectory_id": 1,
+      "status": "completed",
+      "progress": 0.445181408701678,
+      "ascended": false,
+      "steps": 14882,
+      "turns": 11965,
+      "max_depth": 24,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 54.777471,
+      "character": "cav-hum-law-mal",
+      "milestone": "Dlvl:24",
+      "cause_of_death": "killed by a giant mimic"
+    },
+    {
+      "trajectory_id": 0,
+      "status": "completed",
+      "progress": 0.4258360748858015,
+      "ascended": false,
+      "steps": 18112,
+      "turns": 15236,
+      "max_depth": 23,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 73.807511,
+      "character": "cav-hum-neu-fem",
+      "milestone": "Dlvl:23",
+      "cause_of_death": "killed by an elf-lord"
+    },
+    {
+      "trajectory_id": 1,
+      "status": "completed",
+      "progress": 0.445181408701678,
+      "ascended": false,
+      "steps": 18973,
+      "turns": 13687,
+      "max_depth": 24,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 75.600717,
+      "character": "cav-hum-neu-fem",
+      "milestone": "Dlvl:24",
+      "cause_of_death": "killed by a nurse"
+    },
+    {
+      "trajectory_id": 0,
+      "status": "completed",
+      "progress": 0.4258360748858015,
+      "ascended": false,
+      "steps": 18112,
+      "turns": 15236,
+      "max_depth": 23,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 44.456081,
+      "character": "cav-hum-neu-mal",
+      "milestone": "Dlvl:23",
+      "cause_of_death": "killed by an elf-lord"
+    },
+    {
+      "trajectory_id": 1,
+      "status": "completed",
+      "progress": 0.445181408701678,
+      "ascended": false,
+      "steps": 18973,
+      "turns": 13687,
+      "max_depth": 24,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 62.545983,
+      "character": "cav-hum-neu-mal",
+      "milestone": "Dlvl:24",
+      "cause_of_death": "killed by a nurse"
+    },
+    {
+      "trajectory_id": 0,
+      "status": "completed",
+      "progress": 0.029108986017138745,
+      "ascended": false,
+      "steps": 6336,
+      "turns": 4309,
+      "max_depth": 5,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 17.610969,
+      "character": "hea-gno-neu-fem",
+      "milestone": "Xp:5",
+      "cause_of_death": "killed by an Uruk-hai"
+    },
+    {
+      "trajectory_id": 1,
+      "status": "completed",
+      "progress": 0.6465049415992812,
+      "ascended": false,
+      "steps": 9299,
+      "turns": 6430,
+      "max_depth": 29,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 16.271639,
+      "character": "hea-gno-neu-fem",
+      "milestone": "Dlvl:29",
+      "cause_of_death": "killed by a minotaur"
+    },
+    {
+      "trajectory_id": 0,
+      "status": "completed",
+      "progress": 0.029108986017138745,
+      "ascended": false,
+      "steps": 6336,
+      "turns": 4309,
+      "max_depth": 5,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 30.179079,
+      "character": "hea-gno-neu-mal",
+      "milestone": "Xp:5",
+      "cause_of_death": "killed by an Uruk-hai"
+    },
+    {
+      "trajectory_id": 1,
+      "status": "completed",
+      "progress": 0.6465049415992812,
+      "ascended": false,
+      "steps": 9299,
+      "turns": 6430,
+      "max_depth": 29,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 37.061865,
+      "character": "hea-gno-neu-mal",
+      "milestone": "Dlvl:29",
+      "cause_of_death": "killed by a minotaur"
+    },
+    {
+      "trajectory_id": 0,
+      "status": "completed",
+      "progress": 0.39293747679675045,
+      "ascended": false,
+      "steps": 9039,
+      "turns": 6806,
+      "max_depth": 21,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 35.429933,
+      "character": "hea-hum-neu-fem",
+      "milestone": "Dlvl:21",
+      "cause_of_death": "killed by an Aleax"
+    },
+    {
+      "trajectory_id": 1,
+      "status": "completed",
+      "progress": 0.34007883702829594,
+      "ascended": false,
+      "steps": 6049,
+      "turns": 4708,
+      "max_depth": 17,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 28.589965,
+      "character": "hea-hum-neu-fem",
+      "milestone": "Dlvl:17",
+      "cause_of_death": "killed by a Grey-elf"
+    },
+    {
+      "trajectory_id": 0,
+      "status": "completed",
+      "progress": 0.39293747679675045,
+      "ascended": false,
+      "steps": 9039,
+      "turns": 6806,
+      "max_depth": 21,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 32.160981,
+      "character": "hea-hum-neu-mal",
+      "milestone": "Dlvl:21",
+      "cause_of_death": "killed by an Aleax"
+    },
+    {
+      "trajectory_id": 1,
+      "status": "completed",
+      "progress": 0.34007883702829594,
+      "ascended": false,
+      "steps": 6049,
+      "turns": 4708,
+      "max_depth": 17,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 15.569608,
+      "character": "hea-hum-neu-mal",
+      "milestone": "Dlvl:17",
+      "cause_of_death": "killed by a Grey-elf"
+    },
+    {
+      "trajectory_id": 0,
+      "status": "completed",
+      "progress": 0.6465049415992812,
+      "ascended": false,
+      "steps": 42482,
+      "turns": 26104,
+      "max_depth": 29,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 176.460577,
+      "character": "kni-hum-law-fem",
+      "milestone": "Dlvl:29",
+      "cause_of_death": "died of starvation"
+    },
+    {
+      "trajectory_id": 1,
+      "status": "completed",
+      "progress": 0.024160136550546978,
+      "ascended": false,
+      "steps": 10801,
+      "turns": 6260,
+      "max_depth": 2,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 47.902963,
+      "character": "kni-hum-law-fem",
+      "milestone": "Xp:4",
+      "cause_of_death": "killed by a bat"
+    },
+    {
+      "trajectory_id": 0,
+      "status": "completed",
+      "progress": 0.6465049415992812,
+      "ascended": false,
+      "steps": 42482,
+      "turns": 26104,
+      "max_depth": 29,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 92.659105,
+      "character": "kni-hum-law-mal",
+      "milestone": "Dlvl:29",
+      "cause_of_death": "died of starvation"
+    },
+    {
+      "trajectory_id": 1,
+      "status": "completed",
+      "progress": 0.024160136550546978,
+      "ascended": false,
+      "steps": 10801,
+      "turns": 6260,
+      "max_depth": 2,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 37.72679,
+      "character": "kni-hum-law-mal",
+      "milestone": "Xp:4",
+      "cause_of_death": "killed by a bat"
+    },
+    {
+      "trajectory_id": 0,
+      "status": "completed",
+      "progress": 0.3661126311920611,
+      "ascended": false,
+      "steps": 38511,
+      "turns": 22612,
+      "max_depth": 15,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 166.101796,
+      "character": "mon-hum-cha-fem",
+      "milestone": "Home 1",
+      "cause_of_death": "killed by an earth elemental"
+    },
+    {
+      "trajectory_id": 1,
+      "status": "completed",
+      "progress": 0.6465049415992812,
+      "ascended": false,
+      "steps": 13833,
+      "turns": 9839,
+      "max_depth": 29,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 67.020162,
+      "character": "mon-hum-cha-fem",
+      "milestone": "Dlvl:29",
+      "cause_of_death": "killed by a plains centaur"
+    },
+    {
+      "trajectory_id": 0,
+      "status": "completed",
+      "progress": 0.6465049415992812,
+      "ascended": false,
+      "steps": 30209,
+      "turns": 17738,
+      "max_depth": 29,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 79.326182,
+      "character": "mon-hum-cha-mal",
+      "milestone": "Dlvl:29",
+      "cause_of_death": "squished under a boulder"
+    },
+    {
+      "trajectory_id": 1,
+      "status": "completed",
+      "progress": 0.6465049415992812,
+      "ascended": false,
+      "steps": 13833,
+      "turns": 9839,
+      "max_depth": 29,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 43.738154,
+      "character": "mon-hum-cha-mal",
+      "milestone": "Dlvl:29",
+      "cause_of_death": "killed by a plains centaur"
+    },
+    {
+      "trajectory_id": 0,
+      "status": "completed",
+      "progress": 0.34007883702829594,
+      "ascended": false,
+      "steps": 13532,
+      "turns": 8251,
+      "max_depth": 17,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 42.4146,
+      "character": "mon-hum-law-fem",
+      "milestone": "Dlvl:17",
+      "cause_of_death": "killed by a lieutenant"
+    },
+    {
+      "trajectory_id": 1,
+      "status": "completed",
+      "progress": 0.6465049415992812,
+      "ascended": false,
+      "steps": 23317,
+      "turns": 16186,
+      "max_depth": 29,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 127.398051,
+      "character": "mon-hum-law-fem",
+      "milestone": "Dlvl:29",
+      "cause_of_death": "killed by a xorn"
+    },
+    {
+      "trajectory_id": 0,
+      "status": "completed",
+      "progress": 0.34007883702829594,
+      "ascended": false,
+      "steps": 13532,
+      "turns": 8251,
+      "max_depth": 17,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 74.826197,
+      "character": "mon-hum-law-mal",
+      "milestone": "Dlvl:17",
+      "cause_of_death": "killed by a lieutenant"
+    },
+    {
+      "trajectory_id": 1,
+      "status": "completed",
+      "progress": 0.6465049415992812,
+      "ascended": false,
+      "steps": 23317,
+      "turns": 16186,
+      "max_depth": 29,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 93.614048,
+      "character": "mon-hum-law-mal",
+      "milestone": "Dlvl:29",
+      "cause_of_death": "killed by a xorn"
+    },
+    {
+      "trajectory_id": 0,
+      "status": "completed",
+      "progress": 0.029108986017138745,
+      "ascended": false,
+      "steps": 7245,
+      "turns": 4856,
+      "max_depth": 3,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 38.403244,
+      "character": "mon-hum-neu-fem",
+      "milestone": "Xp:5",
+      "cause_of_death": "killed by a pony"
+    },
+    {
+      "trajectory_id": 1,
+      "status": "completed",
+      "progress": 0.07453595273884014,
+      "ascended": false,
+      "steps": 35132,
+      "turns": 14428,
+      "max_depth": 4,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 117.264341,
+      "character": "mon-hum-neu-fem",
+      "milestone": "Xp:8",
+      "cause_of_death": "killed by a rope golem"
+    },
+    {
+      "trajectory_id": 0,
+      "status": "completed",
+      "progress": 0.029108986017138745,
+      "ascended": false,
+      "steps": 7245,
+      "turns": 4856,
+      "max_depth": 3,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 36.54556,
+      "character": "mon-hum-neu-mal",
+      "milestone": "Xp:5",
+      "cause_of_death": "killed by a pony"
+    },
+    {
+      "trajectory_id": 1,
+      "status": "completed",
+      "progress": 0.07453595273884014,
+      "ascended": false,
+      "steps": 35132,
+      "turns": 14428,
+      "max_depth": 4,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 118.70933,
+      "character": "mon-hum-neu-mal",
+      "milestone": "Xp:8",
+      "cause_of_death": "killed by a rope golem"
+    },
+    {
+      "trajectory_id": 0,
+      "status": "completed",
+      "progress": 0.07453595273884014,
+      "ascended": false,
+      "steps": 50066,
+      "turns": 19298,
+      "max_depth": 2,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 160.87589,
+      "character": "pri-elf-cha-fem",
+      "milestone": "Xp:8",
+      "cause_of_death": "poisoned by a killer bee"
+    },
+    {
+      "trajectory_id": 1,
+      "status": "completed",
+      "progress": 0.6465049415992812,
+      "ascended": false,
+      "steps": 26712,
+      "turns": 18868,
+      "max_depth": 29,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 110.452727,
+      "character": "pri-elf-cha-fem",
+      "milestone": "Dlvl:29",
+      "cause_of_death": "killed by a purple worm"
+    },
+    {
+      "trajectory_id": 0,
+      "status": "completed",
+      "progress": 0.46637631565303056,
+      "ascended": false,
+      "steps": 39632,
+      "turns": 22008,
+      "max_depth": 25,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 119.31993,
+      "character": "pri-elf-cha-mal",
+      "milestone": "Dlvl:25",
+      "cause_of_death": "killed by a lieutenant"
+    },
+    {
+      "trajectory_id": 1,
+      "status": "completed",
+      "progress": 0.6465049415992812,
+      "ascended": false,
+      "steps": 26712,
+      "turns": 18868,
+      "max_depth": 29,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 113.541134,
+      "character": "pri-elf-cha-mal",
+      "milestone": "Dlvl:29",
+      "cause_of_death": "killed by a purple worm"
+    },
+    {
+      "trajectory_id": 0,
+      "status": "completed",
+      "progress": 0.46637631565303056,
+      "ascended": false,
+      "steps": 44936,
+      "turns": 35002,
+      "max_depth": 25,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 99.302856,
+      "character": "pri-hum-cha-fem",
+      "milestone": "Dlvl:25",
+      "cause_of_death": "died of starvation"
+    },
+    {
+      "trajectory_id": 1,
+      "status": "completed",
+      "progress": 0.3249071349317381,
+      "ascended": false,
+      "steps": 6442,
+      "turns": 5978,
+      "max_depth": 16,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 25.1226,
+      "character": "pri-hum-cha-fem",
+      "milestone": "Dlvl:16",
+      "cause_of_death": "killed by a rabid rat"
+    },
+    {
+      "trajectory_id": 0,
+      "status": "completed",
+      "progress": 0.46637631565303056,
+      "ascended": false,
+      "steps": 44936,
+      "turns": 35002,
+      "max_depth": 25,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 122.339963,
+      "character": "pri-hum-cha-mal",
+      "milestone": "Dlvl:25",
+      "cause_of_death": "died of starvation"
+    },
+    {
+      "trajectory_id": 1,
+      "status": "completed",
+      "progress": 0.3249071349317381,
+      "ascended": false,
+      "steps": 6442,
+      "turns": 5978,
+      "max_depth": 16,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 30.859296,
+      "character": "pri-hum-cha-mal",
+      "milestone": "Dlvl:16",
+      "cause_of_death": "killed by a rabid rat"
+    },
+    {
+      "trajectory_id": 0,
+      "status": "completed",
+      "progress": 0.46637631565303056,
+      "ascended": false,
+      "steps": 49076,
+      "turns": 34494,
+      "max_depth": 25,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 185.046016,
+      "character": "pri-hum-law-fem",
+      "milestone": "Dlvl:25",
+      "cause_of_death": "killed by a minotaur"
+    },
+    {
+      "trajectory_id": 1,
+      "status": "completed",
+      "progress": 0.6465049415992812,
+      "ascended": false,
+      "steps": 28394,
+      "turns": 21050,
+      "max_depth": 29,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 107.418161,
+      "character": "pri-hum-law-fem",
+      "milestone": "Dlvl:29",
+      "cause_of_death": "killed by a snake"
+    },
+    {
+      "trajectory_id": 0,
+      "status": "completed",
+      "progress": 0.46637631565303056,
+      "ascended": false,
+      "steps": 49076,
+      "turns": 34494,
+      "max_depth": 25,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 103.143631,
+      "character": "pri-hum-law-mal",
+      "milestone": "Dlvl:25",
+      "cause_of_death": "killed by a minotaur"
+    },
+    {
+      "trajectory_id": 1,
+      "status": "completed",
+      "progress": 0.6465049415992812,
+      "ascended": false,
+      "steps": 28394,
+      "turns": 21050,
+      "max_depth": 29,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 93.936618,
+      "character": "pri-hum-law-mal",
+      "milestone": "Dlvl:29",
+      "cause_of_death": "killed by a snake"
+    },
+    {
+      "trajectory_id": 0,
+      "status": "completed",
+      "progress": 0.46637631565303056,
+      "ascended": false,
+      "steps": 23482,
+      "turns": 19143,
+      "max_depth": 25,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 54.274691,
+      "character": "pri-hum-neu-fem",
+      "milestone": "Dlvl:25",
+      "cause_of_death": "killed by a minotaur"
+    },
+    {
+      "trajectory_id": 1,
+      "status": "completed",
+      "progress": 0.5067605633802816,
+      "ascended": false,
+      "steps": 34124,
+      "turns": 25049,
+      "max_depth": 26,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 131.819137,
+      "character": "pri-hum-neu-fem",
+      "milestone": "Dlvl:26",
+      "cause_of_death": "drowned in a pool of water by a python"
+    },
+    {
+      "trajectory_id": 0,
+      "status": "completed",
+      "progress": 0.46637631565303056,
+      "ascended": false,
+      "steps": 23482,
+      "turns": 19143,
+      "max_depth": 25,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 73.399956,
+      "character": "pri-hum-neu-mal",
+      "milestone": "Dlvl:25",
+      "cause_of_death": "killed by a minotaur"
+    },
+    {
+      "trajectory_id": 1,
+      "status": "completed",
+      "progress": 0.5067605633802816,
+      "ascended": false,
+      "steps": 34124,
+      "turns": 25049,
+      "max_depth": 26,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 66.18556,
+      "character": "pri-hum-neu-mal",
+      "milestone": "Dlvl:26",
+      "cause_of_death": "drowned in a pool of water by a python"
+    },
+    {
+      "trajectory_id": 0,
+      "status": "completed",
+      "progress": 0.3654881095022441,
+      "ascended": false,
+      "steps": 16744,
+      "turns": 13280,
+      "max_depth": 19,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 57.937674,
+      "character": "ran-elf-cha-fem",
+      "milestone": "Dlvl:19",
+      "cause_of_death": "killed by a lieutenant"
+    },
+    {
+      "trajectory_id": 1,
+      "status": "completed",
+      "progress": 0.6015648510382184,
+      "ascended": false,
+      "steps": 12839,
+      "turns": 10503,
+      "max_depth": 28,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 47.438965,
+      "character": "ran-elf-cha-fem",
+      "milestone": "Dlvl:28",
+      "cause_of_death": "killed by an Aleax"
+    },
+    {
+      "trajectory_id": 0,
+      "status": "completed",
+      "progress": 0.3654881095022441,
+      "ascended": false,
+      "steps": 16744,
+      "turns": 13280,
+      "max_depth": 19,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 38.3116,
+      "character": "ran-elf-cha-mal",
+      "milestone": "Dlvl:19",
+      "cause_of_death": "killed by a lieutenant"
+    },
+    {
+      "trajectory_id": 1,
+      "status": "completed",
+      "progress": 0.6015648510382184,
+      "ascended": false,
+      "steps": 12839,
+      "turns": 10503,
+      "max_depth": 28,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 35.480158,
+      "character": "ran-elf-cha-mal",
+      "milestone": "Dlvl:28",
+      "cause_of_death": "killed by an Aleax"
+    },
+    {
+      "trajectory_id": 0,
+      "status": "completed",
+      "progress": 0.029108986017138745,
+      "ascended": false,
+      "steps": 9997,
+      "turns": 7785,
+      "max_depth": 3,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 22.759113,
+      "character": "ran-gno-neu-fem",
+      "milestone": "Xp:5",
+      "cause_of_death": "killed by a purple worm"
+    },
+    {
+      "trajectory_id": 1,
+      "status": "completed",
+      "progress": 0.07453595273884014,
+      "ascended": false,
+      "steps": 19753,
+      "turns": 15094,
+      "max_depth": 4,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 53.862613,
+      "character": "ran-gno-neu-fem",
+      "milestone": "Xp:8",
+      "cause_of_death": "killed by a soldier ant"
+    },
+    {
+      "trajectory_id": 0,
+      "status": "completed",
+      "progress": 0.029108986017138745,
+      "ascended": false,
+      "steps": 9997,
+      "turns": 7785,
+      "max_depth": 3,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 48.124372,
+      "character": "ran-gno-neu-mal",
+      "milestone": "Xp:5",
+      "cause_of_death": "killed by a purple worm"
+    },
+    {
+      "trajectory_id": 1,
+      "status": "completed",
+      "progress": 0.6465049415992812,
+      "ascended": false,
+      "steps": 24332,
+      "turns": 18520,
+      "max_depth": 29,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 57.619035,
+      "character": "ran-gno-neu-mal",
+      "milestone": "Dlvl:29",
+      "cause_of_death": "killed by an invisible master lich"
+    },
+    {
+      "trajectory_id": 0,
+      "status": "completed",
+      "progress": 0.5067605633802816,
+      "ascended": false,
+      "steps": 13665,
+      "turns": 11850,
+      "max_depth": 26,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 31.506765,
+      "character": "ran-hum-cha-fem",
+      "milestone": "Dlvl:26",
+      "cause_of_death": "killed by a snake"
+    },
+    {
+      "trajectory_id": 1,
+      "status": "completed",
+      "progress": 0.029108986017138745,
+      "ascended": false,
+      "steps": 7942,
+      "turns": 7518,
+      "max_depth": 3,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 24.430376,
+      "character": "ran-hum-cha-fem",
+      "milestone": "Xp:5",
+      "cause_of_death": "killed by a little dog"
+    },
+    {
+      "trajectory_id": 0,
+      "status": "completed",
+      "progress": 0.5067605633802816,
+      "ascended": false,
+      "steps": 13665,
+      "turns": 11850,
+      "max_depth": 26,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 39.965677,
+      "character": "ran-hum-cha-mal",
+      "milestone": "Dlvl:26",
+      "cause_of_death": "killed by a snake"
+    },
+    {
+      "trajectory_id": 1,
+      "status": "completed",
+      "progress": 0.029108986017138745,
+      "ascended": false,
+      "steps": 7942,
+      "turns": 7518,
+      "max_depth": 3,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 28.189845,
+      "character": "ran-hum-cha-mal",
+      "milestone": "Xp:5",
+      "cause_of_death": "killed by a little dog"
+    },
+    {
+      "trajectory_id": 0,
+      "status": "completed",
+      "progress": 0.40832255575976223,
+      "ascended": false,
+      "steps": 15370,
+      "turns": 13293,
+      "max_depth": 22,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 43.181362,
+      "character": "ran-hum-neu-fem",
+      "milestone": "Dlvl:22",
+      "cause_of_death": "killed by an Elvenking"
+    },
+    {
+      "trajectory_id": 1,
+      "status": "completed",
+      "progress": 0.029108986017138745,
+      "ascended": false,
+      "steps": 12618,
+      "turns": 10037,
+      "max_depth": 2,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 35.818497,
+      "character": "ran-hum-neu-fem",
+      "milestone": "Xp:5",
+      "cause_of_death": "killed by a jackal"
+    },
+    {
+      "trajectory_id": 0,
+      "status": "completed",
+      "progress": 0.40832255575976223,
+      "ascended": false,
+      "steps": 15370,
+      "turns": 13293,
+      "max_depth": 22,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 46.749795,
+      "character": "ran-hum-neu-mal",
+      "milestone": "Dlvl:22",
+      "cause_of_death": "killed by an Elvenking"
+    },
+    {
+      "trajectory_id": 1,
+      "status": "completed",
+      "progress": 0.029108986017138745,
+      "ascended": false,
+      "steps": 12618,
+      "turns": 10037,
+      "max_depth": 2,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 31.093185,
+      "character": "ran-hum-neu-mal",
+      "milestone": "Xp:5",
+      "cause_of_death": "killed by a jackal"
+    },
+    {
+      "trajectory_id": 0,
+      "status": "completed",
+      "progress": 0.6465049415992812,
+      "ascended": false,
+      "steps": 13547,
+      "turns": 10746,
+      "max_depth": 29,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 36.837177,
+      "character": "ran-orc-cha-fem",
+      "milestone": "Dlvl:29",
+      "cause_of_death": "killed by a minotaur"
+    },
+    {
+      "trajectory_id": 1,
+      "status": "completed",
+      "progress": 0.6015648510382184,
+      "ascended": false,
+      "steps": 19327,
+      "turns": 15651,
+      "max_depth": 28,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 49.179865,
+      "character": "ran-orc-cha-fem",
+      "milestone": "Dlvl:28",
+      "cause_of_death": "killed by an air elemental"
+    },
+    {
+      "trajectory_id": 0,
+      "status": "completed",
+      "progress": 0.6465049415992812,
+      "ascended": false,
+      "steps": 13547,
+      "turns": 10746,
+      "max_depth": 29,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 35.637391,
+      "character": "ran-orc-cha-mal",
+      "milestone": "Dlvl:29",
+      "cause_of_death": "killed by a minotaur"
+    },
+    {
+      "trajectory_id": 1,
+      "status": "completed",
+      "progress": 0.6015648510382184,
+      "ascended": false,
+      "steps": 19327,
+      "turns": 15651,
+      "max_depth": 28,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 46.775743,
+      "character": "ran-orc-cha-mal",
+      "milestone": "Dlvl:28",
+      "cause_of_death": "killed by an air elemental"
+    },
+    {
+      "trajectory_id": 0,
+      "status": "completed",
+      "progress": 0.029108986017138745,
+      "ascended": false,
+      "steps": 14326,
+      "turns": 10443,
+      "max_depth": 5,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 30.767862,
+      "character": "rog-hum-cha-fem",
+      "milestone": "Xp:5",
+      "cause_of_death": "killed by a killer bee"
+    },
+    {
+      "trajectory_id": 1,
+      "status": "completed",
+      "progress": 0.6015648510382184,
+      "ascended": false,
+      "steps": 24388,
+      "turns": 17652,
+      "max_depth": 28,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 50.720286,
+      "character": "rog-hum-cha-fem",
+      "milestone": "Dlvl:28",
+      "cause_of_death": "drowned in deep water"
+    },
+    {
+      "trajectory_id": 0,
+      "status": "completed",
+      "progress": 0.029108986017138745,
+      "ascended": false,
+      "steps": 14326,
+      "turns": 10443,
+      "max_depth": 5,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 30.347422,
+      "character": "rog-hum-cha-mal",
+      "milestone": "Xp:5",
+      "cause_of_death": "killed by a killer bee"
+    },
+    {
+      "trajectory_id": 1,
+      "status": "completed",
+      "progress": 0.6015648510382184,
+      "ascended": false,
+      "steps": 24285,
+      "turns": 17677,
+      "max_depth": 28,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 50.170585,
+      "character": "rog-hum-cha-mal",
+      "milestone": "Dlvl:28",
+      "cause_of_death": "drowned in deep water"
+    },
+    {
+      "trajectory_id": 0,
+      "status": "completed",
+      "progress": 0.11704996473565571,
+      "ascended": false,
+      "steps": 40978,
+      "turns": 26991,
+      "max_depth": 5,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 87.455746,
+      "character": "rog-orc-cha-fem",
+      "milestone": "Xp:9",
+      "cause_of_death": "killed by a magic missile"
+    },
+    {
+      "trajectory_id": 1,
+      "status": "completed",
+      "progress": 0.0507583712345433,
+      "ascended": false,
+      "steps": 26274,
+      "turns": 17821,
+      "max_depth": 2,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 52.190543,
+      "character": "rog-orc-cha-fem",
+      "milestone": "Xp:7",
+      "cause_of_death": "killed by a rothe"
+    },
+    {
+      "trajectory_id": 0,
+      "status": "completed",
+      "progress": 0.11704996473565571,
+      "ascended": false,
+      "steps": 40978,
+      "turns": 26991,
+      "max_depth": 5,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 87.714,
+      "character": "rog-orc-cha-mal",
+      "milestone": "Xp:9",
+      "cause_of_death": "killed by a magic missile"
+    },
+    {
+      "trajectory_id": 1,
+      "status": "completed",
+      "progress": 0.0507583712345433,
+      "ascended": false,
+      "steps": 26274,
+      "turns": 17821,
+      "max_depth": 2,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 53.401913,
+      "character": "rog-orc-cha-mal",
+      "milestone": "Xp:7",
+      "cause_of_death": "killed by a rothe"
+    },
+    {
+      "trajectory_id": 0,
+      "status": "completed",
+      "progress": 0.30881240110986263,
+      "ascended": false,
+      "steps": 35176,
+      "turns": 17405,
+      "max_depth": 15,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 75.913205,
+      "character": "sam-hum-law-fem",
+      "milestone": "Dlvl:15",
+      "cause_of_death": "killed by a mountain centaur"
+    },
+    {
+      "trajectory_id": 1,
+      "status": "completed",
+      "progress": 0.6015648510382184,
+      "ascended": false,
+      "steps": 24091,
+      "turns": 15712,
+      "max_depth": 28,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 59.030977,
+      "character": "sam-hum-law-fem",
+      "milestone": "Dlvl:28",
+      "cause_of_death": "killed by an elf-lord"
+    },
+    {
+      "trajectory_id": 0,
+      "status": "completed",
+      "progress": 0.30881240110986263,
+      "ascended": false,
+      "steps": 35176,
+      "turns": 17405,
+      "max_depth": 15,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 71.081078,
+      "character": "sam-hum-law-mal",
+      "milestone": "Dlvl:15",
+      "cause_of_death": "killed by a mountain centaur"
+    },
+    {
+      "trajectory_id": 1,
+      "status": "completed",
+      "progress": 0.6465049415992812,
+      "ascended": false,
+      "steps": 18846,
+      "turns": 12774,
+      "max_depth": 29,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 49.324954,
+      "character": "sam-hum-law-mal",
+      "milestone": "Dlvl:29",
+      "cause_of_death": "killed by an earth elemental"
+    },
+    {
+      "trajectory_id": 0,
+      "status": "completed",
+      "progress": 0.6465049415992812,
+      "ascended": false,
+      "steps": 16525,
+      "turns": 14545,
+      "max_depth": 29,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 40.365658,
+      "character": "tou-hum-neu-fem",
+      "milestone": "Dlvl:29",
+      "cause_of_death": "killed by an arch-lich"
+    },
+    {
+      "trajectory_id": 1,
+      "status": "completed",
+      "progress": 0.029108986017138745,
+      "ascended": false,
+      "steps": 9074,
+      "turns": 9051,
+      "max_depth": 1,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 25.156703,
+      "character": "tou-hum-neu-fem",
+      "milestone": "Xp:5",
+      "cause_of_death": "killed by a jackal"
+    },
+    {
+      "trajectory_id": 0,
+      "status": "completed",
+      "progress": 0.6465049415992812,
+      "ascended": false,
+      "steps": 16525,
+      "turns": 14545,
+      "max_depth": 29,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 39.636306,
+      "character": "tou-hum-neu-mal",
+      "milestone": "Dlvl:29",
+      "cause_of_death": "killed by an arch-lich"
+    },
+    {
+      "trajectory_id": 1,
+      "status": "completed",
+      "progress": 0.029108986017138745,
+      "ascended": false,
+      "steps": 9074,
+      "turns": 9051,
+      "max_depth": 1,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 24.901259,
+      "character": "tou-hum-neu-mal",
+      "milestone": "Xp:5",
+      "cause_of_death": "killed by a jackal"
+    },
+    {
+      "trajectory_id": 0,
+      "status": "completed",
+      "progress": 0.5067605633802816,
+      "ascended": false,
+      "steps": 11600,
+      "turns": 8980,
+      "max_depth": 26,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 29.528705,
+      "character": "val-dwa-law-fem",
+      "milestone": "Dlvl:26",
+      "cause_of_death": "killed by a raven"
+    },
+    {
+      "trajectory_id": 1,
+      "status": "completed",
+      "progress": 0.6465049415992812,
+      "ascended": false,
+      "steps": 23263,
+      "turns": 12615,
+      "max_depth": 29,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 44.36303,
+      "character": "val-dwa-law-fem",
+      "milestone": "Dlvl:29",
+      "cause_of_death": "killed by a touch of death"
+    },
+    {
+      "trajectory_id": 0,
+      "status": "completed",
+      "progress": 0.6465049415992812,
+      "ascended": false,
+      "steps": 18329,
+      "turns": 12441,
+      "max_depth": 29,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 41.34858,
+      "character": "val-hum-law-fem",
+      "milestone": "Dlvl:29",
+      "cause_of_death": "killed by a minotaur"
+    },
+    {
+      "trajectory_id": 1,
+      "status": "completed",
+      "progress": 0.6465049415992812,
+      "ascended": false,
+      "steps": 11823,
+      "turns": 10710,
+      "max_depth": 29,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 26.602492,
+      "character": "val-hum-law-fem",
+      "milestone": "Dlvl:29",
+      "cause_of_death": "killed by a minotaur"
+    },
+    {
+      "trajectory_id": 0,
+      "status": "completed",
+      "progress": 0.6465049415992812,
+      "ascended": false,
+      "steps": 22074,
+      "turns": 14810,
+      "max_depth": 29,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 54.403538,
+      "character": "val-hum-neu-fem",
+      "milestone": "Dlvl:29",
+      "cause_of_death": "killed by an Olog-hai"
+    },
+    {
+      "trajectory_id": 1,
+      "status": "completed",
+      "progress": 0.6465049415992812,
+      "ascended": false,
+      "steps": 17517,
+      "turns": 15603,
+      "max_depth": 29,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 42.997603,
+      "character": "val-hum-neu-fem",
+      "milestone": "Dlvl:29",
+      "cause_of_death": "killed by a water elemental"
+    },
+    {
+      "trajectory_id": 0,
+      "status": "completed",
+      "progress": 0.39293747679675045,
+      "ascended": false,
+      "steps": 14759,
+      "turns": 11958,
+      "max_depth": 21,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 33.881797,
+      "character": "wiz-elf-cha-fem",
+      "milestone": "Dlvl:21",
+      "cause_of_death": "drowned in deep water"
+    },
+    {
+      "trajectory_id": 1,
+      "status": "completed",
+      "progress": 0.0507583712345433,
+      "ascended": false,
+      "steps": 15382,
+      "turns": 12188,
+      "max_depth": 3,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 36.407154,
+      "character": "wiz-elf-cha-fem",
+      "milestone": "Xp:7",
+      "cause_of_death": "killed by a rothe"
+    },
+    {
+      "trajectory_id": 0,
+      "status": "completed",
+      "progress": 0.39293747679675045,
+      "ascended": false,
+      "steps": 14759,
+      "turns": 11958,
+      "max_depth": 21,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 34.098383,
+      "character": "wiz-elf-cha-mal",
+      "milestone": "Dlvl:21",
+      "cause_of_death": "drowned in deep water"
+    },
+    {
+      "trajectory_id": 1,
+      "status": "completed",
+      "progress": 0.0507583712345433,
+      "ascended": false,
+      "steps": 15382,
+      "turns": 12188,
+      "max_depth": 3,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 34.352011,
+      "character": "wiz-elf-cha-mal",
+      "milestone": "Xp:7",
+      "cause_of_death": "killed by a rothe"
+    },
+    {
+      "trajectory_id": 0,
+      "status": "completed",
+      "progress": 0.01847840456172601,
+      "ascended": false,
+      "steps": 4107,
+      "turns": 1497,
+      "max_depth": 1,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 9.493728,
+      "character": "wiz-gno-neu-fem",
+      "milestone": "Xp:2",
+      "cause_of_death": "killed by a newt"
+    },
+    {
+      "trajectory_id": 1,
+      "status": "completed",
+      "progress": 0.0507583712345433,
+      "ascended": false,
+      "steps": 15021,
+      "turns": 11139,
+      "max_depth": 3,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 35.205411,
+      "character": "wiz-gno-neu-fem",
+      "milestone": "Xp:7",
+      "cause_of_death": "killed by a giant ant"
+    },
+    {
+      "trajectory_id": 0,
+      "status": "completed",
+      "progress": 0.01847840456172601,
+      "ascended": false,
+      "steps": 4107,
+      "turns": 1497,
+      "max_depth": 1,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 9.038432,
+      "character": "wiz-gno-neu-mal",
+      "milestone": "Xp:2",
+      "cause_of_death": "killed by a newt"
+    },
+    {
+      "trajectory_id": 1,
+      "status": "completed",
+      "progress": 0.0507583712345433,
+      "ascended": false,
+      "steps": 15021,
+      "turns": 11139,
+      "max_depth": 3,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 34.244022,
+      "character": "wiz-gno-neu-mal",
+      "milestone": "Xp:7",
+      "cause_of_death": "killed by a giant ant"
+    },
+    {
+      "trajectory_id": 0,
+      "status": "completed",
+      "progress": 0.0507583712345433,
+      "ascended": false,
+      "steps": 13392,
+      "turns": 9477,
+      "max_depth": 3,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 29.786275,
+      "character": "wiz-hum-cha-fem",
+      "milestone": "Xp:7",
+      "cause_of_death": "killed by a giant ant"
+    },
+    {
+      "trajectory_id": 1,
+      "status": "completed",
+      "progress": 0.20612854836308672,
+      "ascended": false,
+      "steps": 13542,
+      "turns": 10474,
+      "max_depth": 12,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 29.814689,
+      "character": "wiz-hum-cha-fem",
+      "milestone": "Dlvl:12",
+      "cause_of_death": "poisoned by an orcish arrow"
+    },
+    {
+      "trajectory_id": 0,
+      "status": "completed",
+      "progress": 0.0507583712345433,
+      "ascended": false,
+      "steps": 13392,
+      "turns": 9477,
+      "max_depth": 3,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 29.271079,
+      "character": "wiz-hum-cha-mal",
+      "milestone": "Xp:7",
+      "cause_of_death": "killed by a giant ant"
+    },
+    {
+      "trajectory_id": 1,
+      "status": "completed",
+      "progress": 0.20612854836308672,
+      "ascended": false,
+      "steps": 13542,
+      "turns": 10474,
+      "max_depth": 12,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 29.402984,
+      "character": "wiz-hum-cha-mal",
+      "milestone": "Dlvl:12",
+      "cause_of_death": "poisoned by an orcish arrow"
+    },
+    {
+      "trajectory_id": 0,
+      "status": "completed",
+      "progress": 0.0507583712345433,
+      "ascended": false,
+      "steps": 19871,
+      "turns": 15212,
+      "max_depth": 5,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 42.743131,
+      "character": "wiz-hum-neu-fem",
+      "milestone": "Xp:7",
+      "cause_of_death": "killed by a black unicorn"
+    },
+    {
+      "trajectory_id": 1,
+      "status": "completed",
+      "progress": 0.029108986017138745,
+      "ascended": false,
+      "steps": 8089,
+      "turns": 7024,
+      "max_depth": 3,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 19.5889,
+      "character": "wiz-hum-neu-fem",
+      "milestone": "Xp:5",
+      "cause_of_death": "killed by a rothe"
+    },
+    {
+      "trajectory_id": 0,
+      "status": "completed",
+      "progress": 0.0507583712345433,
+      "ascended": false,
+      "steps": 19871,
+      "turns": 15212,
+      "max_depth": 5,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 42.345786,
+      "character": "wiz-hum-neu-mal",
+      "milestone": "Xp:7",
+      "cause_of_death": "killed by a black unicorn"
+    },
+    {
+      "trajectory_id": 1,
+      "status": "completed",
+      "progress": 0.029108986017138745,
+      "ascended": false,
+      "steps": 8089,
+      "turns": 7024,
+      "max_depth": 3,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 19.336102,
+      "character": "wiz-hum-neu-mal",
+      "milestone": "Xp:5",
+      "cause_of_death": "killed by a rothe"
+    },
+    {
+      "trajectory_id": 0,
+      "status": "completed",
+      "progress": 0.036887590648350246,
+      "ascended": false,
+      "steps": 11054,
+      "turns": 9527,
+      "max_depth": 4,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 25.529519,
+      "character": "wiz-orc-cha-fem",
+      "milestone": "Xp:6",
+      "cause_of_death": "died of starvation"
+    },
+    {
+      "trajectory_id": 1,
+      "status": "completed",
+      "progress": 0.029108986017138745,
+      "ascended": false,
+      "steps": 7263,
+      "turns": 5965,
+      "max_depth": 2,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 17.360188,
+      "character": "wiz-orc-cha-fem",
+      "milestone": "Xp:5",
+      "cause_of_death": "killed by a gnome"
+    },
+    {
+      "trajectory_id": 0,
+      "status": "completed",
+      "progress": 0.036887590648350246,
+      "ascended": false,
+      "steps": 11054,
+      "turns": 9527,
+      "max_depth": 4,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 25.03945,
+      "character": "wiz-orc-cha-mal",
+      "milestone": "Xp:6",
+      "cause_of_death": "died of starvation"
+    },
+    {
+      "trajectory_id": 1,
+      "status": "completed",
+      "progress": 0.029108986017138745,
+      "ascended": false,
+      "steps": 7263,
+      "turns": 5965,
+      "max_depth": 2,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 16.966357,
+      "character": "wiz-orc-cha-mal",
+      "milestone": "Xp:5",
+      "cause_of_death": "killed by a gnome"
+    }
+  ],
+  "summary": {
+    "solution_id": "runtime-tree-sha256:88acbe572f34d2ad582da57a5d6353fd3a4a04acdc04821dd8aae9f858c0e292",
+    "kind": "executed",
+    "panel": "all-identities-controlled-validation-v3",
+    "purpose": "validation",
+    "runtime_fingerprint": "37205d633dbb422492cb687994a941096f07d07b8ea691a87408492860827b75",
+    "identities": 73,
+    "dungeons": 2,
+    "episodes": 146,
+    "macro_mean_progress": 0.3524182450788174,
+    "macro_ascension_rate": 0.0,
+    "ascensions": 0,
+    "status_counts": {
+      "completed": 146
+    },
+    "normalized_bot_failure_rows": 0,
+    "eligible_for_comparison": true,
+    "by_identity": {
+      "arc-dwa-law-fem": {
+        "episodes": 2,
+        "mean_progress": 0.449849020088516,
+        "ascensions": 0,
+        "ascension_rate": 0.0,
+        "status_counts": {
+          "completed": 2
+        }
+      },
+      "arc-dwa-law-mal": {
+        "episodes": 2,
+        "mean_progress": 0.449849020088516,
+        "ascensions": 0,
+        "ascension_rate": 0.0,
+        "status_counts": {
+          "completed": 2
+        }
+      },
+      "arc-gno-neu-fem": {
+        "episodes": 2,
+        "mean_progress": 0.5197212091980158,
+        "ascensions": 0,
+        "ascension_rate": 0.0,
+        "status_counts": {
+          "completed": 2
+        }
+      },
+      "arc-gno-neu-mal": {
+        "episodes": 2,
+        "mean_progress": 0.5197212091980158,
+        "ascensions": 0,
+        "ascension_rate": 0.0,
+        "status_counts": {
+          "completed": 2
+        }
+      },
+      "arc-hum-law-fem": {
+        "episodes": 2,
+        "mean_progress": 0.46637631565303056,
+        "ascensions": 0,
+        "ascension_rate": 0.0,
+        "status_counts": {
+          "completed": 2
+        }
+      },
+      "arc-hum-law-mal": {
+        "episodes": 2,
+        "mean_progress": 0.46637631565303056,
+        "ascensions": 0,
+        "ascension_rate": 0.0,
+        "status_counts": {
+          "completed": 2
+        }
+      },
+      "arc-hum-neu-fem": {
+        "episodes": 2,
+        "mean_progress": 0.33625243200805865,
+        "ascensions": 0,
+        "ascension_rate": 0.0,
+        "status_counts": {
+          "completed": 2
+        }
+      },
+      "arc-hum-neu-mal": {
+        "episodes": 2,
+        "mean_progress": 0.33625243200805865,
+        "ascensions": 0,
+        "ascension_rate": 0.0,
+        "status_counts": {
+          "completed": 2
+        }
+      },
+      "bar-hum-cha-fem": {
+        "episodes": 2,
+        "mean_progress": 0.5766327524897814,
+        "ascensions": 0,
+        "ascension_rate": 0.0,
+        "status_counts": {
+          "completed": 2
+        }
+      },
+      "bar-hum-cha-mal": {
+        "episodes": 2,
+        "mean_progress": 0.5766327524897814,
+        "ascensions": 0,
+        "ascension_rate": 0.0,
+        "status_counts": {
+          "completed": 2
+        }
+      },
+      "bar-hum-neu-fem": {
+        "episodes": 2,
+        "mean_progress": 0.2906482580595609,
+        "ascensions": 0,
+        "ascension_rate": 0.0,
+        "status_counts": {
+          "completed": 2
+        }
+      },
+      "bar-hum-neu-mal": {
+        "episodes": 2,
+        "mean_progress": 0.2906482580595609,
+        "ascensions": 0,
+        "ascension_rate": 0.0,
+        "status_counts": {
+          "completed": 2
+        }
+      },
+      "bar-orc-cha-fem": {
+        "episodes": 2,
+        "mean_progress": 0.5541627072092501,
+        "ascensions": 0,
+        "ascension_rate": 0.0,
+        "status_counts": {
+          "completed": 2
+        }
+      },
+      "bar-orc-cha-mal": {
+        "episodes": 2,
+        "mean_progress": 0.5541627072092501,
+        "ascensions": 0,
+        "ascension_rate": 0.0,
+        "status_counts": {
+          "completed": 2
+        }
+      },
+      "cav-dwa-law-fem": {
+        "episodes": 2,
+        "mean_progress": 0.3416962661238157,
+        "ascensions": 0,
+        "ascension_rate": 0.0,
+        "status_counts": {
+          "completed": 2
+        }
+      },
+      "cav-dwa-law-mal": {
+        "episodes": 2,
+        "mean_progress": 0.3416962661238157,
+        "ascensions": 0,
+        "ascension_rate": 0.0,
+        "status_counts": {
+          "completed": 2
+        }
+      },
+      "cav-gno-neu-fem": {
+        "episodes": 2,
+        "mean_progress": 0.20792213494045883,
+        "ascensions": 0,
+        "ascension_rate": 0.0,
+        "status_counts": {
+          "completed": 2
+        }
+      },
+      "cav-gno-neu-mal": {
+        "episodes": 2,
+        "mean_progress": 0.20792213494045883,
+        "ascensions": 0,
+        "ascension_rate": 0.0,
+        "status_counts": {
+          "completed": 2
+        }
+      },
+      "cav-hum-law-fem": {
+        "episodes": 2,
+        "mean_progress": 0.2410344996750141,
+        "ascensions": 0,
+        "ascension_rate": 0.0,
+        "status_counts": {
+          "completed": 2
+        }
+      },
+      "cav-hum-law-mal": {
+        "episodes": 2,
+        "mean_progress": 0.2410344996750141,
+        "ascensions": 0,
+        "ascension_rate": 0.0,
+        "status_counts": {
+          "completed": 2
+        }
+      },
+      "cav-hum-neu-fem": {
+        "episodes": 2,
+        "mean_progress": 0.4355087417937398,
+        "ascensions": 0,
+        "ascension_rate": 0.0,
+        "status_counts": {
+          "completed": 2
+        }
+      },
+      "cav-hum-neu-mal": {
+        "episodes": 2,
+        "mean_progress": 0.4355087417937398,
+        "ascensions": 0,
+        "ascension_rate": 0.0,
+        "status_counts": {
+          "completed": 2
+        }
+      },
+      "hea-gno-neu-fem": {
+        "episodes": 2,
+        "mean_progress": 0.33780696380820996,
+        "ascensions": 0,
+        "ascension_rate": 0.0,
+        "status_counts": {
+          "completed": 2
+        }
+      },
+      "hea-gno-neu-mal": {
+        "episodes": 2,
+        "mean_progress": 0.33780696380820996,
+        "ascensions": 0,
+        "ascension_rate": 0.0,
+        "status_counts": {
+          "completed": 2
+        }
+      },
+      "hea-hum-neu-fem": {
+        "episodes": 2,
+        "mean_progress": 0.3665081569125232,
+        "ascensions": 0,
+        "ascension_rate": 0.0,
+        "status_counts": {
+          "completed": 2
+        }
+      },
+      "hea-hum-neu-mal": {
+        "episodes": 2,
+        "mean_progress": 0.3665081569125232,
+        "ascensions": 0,
+        "ascension_rate": 0.0,
+        "status_counts": {
+          "completed": 2
+        }
+      },
+      "kni-hum-law-fem": {
+        "episodes": 2,
+        "mean_progress": 0.33533253907491406,
+        "ascensions": 0,
+        "ascension_rate": 0.0,
+        "status_counts": {
+          "completed": 2
+        }
+      },
+      "kni-hum-law-mal": {
+        "episodes": 2,
+        "mean_progress": 0.33533253907491406,
+        "ascensions": 0,
+        "ascension_rate": 0.0,
+        "status_counts": {
+          "completed": 2
+        }
+      },
+      "mon-hum-cha-fem": {
+        "episodes": 2,
+        "mean_progress": 0.5063087863956711,
+        "ascensions": 0,
+        "ascension_rate": 0.0,
+        "status_counts": {
+          "completed": 2
+        }
+      },
+      "mon-hum-cha-mal": {
+        "episodes": 2,
+        "mean_progress": 0.6465049415992812,
+        "ascensions": 0,
+        "ascension_rate": 0.0,
+        "status_counts": {
+          "completed": 2
+        }
+      },
+      "mon-hum-law-fem": {
+        "episodes": 2,
+        "mean_progress": 0.49329188931378853,
+        "ascensions": 0,
+        "ascension_rate": 0.0,
+        "status_counts": {
+          "completed": 2
+        }
+      },
+      "mon-hum-law-mal": {
+        "episodes": 2,
+        "mean_progress": 0.49329188931378853,
+        "ascensions": 0,
+        "ascension_rate": 0.0,
+        "status_counts": {
+          "completed": 2
+        }
+      },
+      "mon-hum-neu-fem": {
+        "episodes": 2,
+        "mean_progress": 0.05182246937798944,
+        "ascensions": 0,
+        "ascension_rate": 0.0,
+        "status_counts": {
+          "completed": 2
+        }
+      },
+      "mon-hum-neu-mal": {
+        "episodes": 2,
+        "mean_progress": 0.05182246937798944,
+        "ascensions": 0,
+        "ascension_rate": 0.0,
+        "status_counts": {
+          "completed": 2
+        }
+      },
+      "pri-elf-cha-fem": {
+        "episodes": 2,
+        "mean_progress": 0.3605204471690607,
+        "ascensions": 0,
+        "ascension_rate": 0.0,
+        "status_counts": {
+          "completed": 2
+        }
+      },
+      "pri-elf-cha-mal": {
+        "episodes": 2,
+        "mean_progress": 0.5564406286261558,
+        "ascensions": 0,
+        "ascension_rate": 0.0,
+        "status_counts": {
+          "completed": 2
+        }
+      },
+      "pri-hum-cha-fem": {
+        "episodes": 2,
+        "mean_progress": 0.39564172529238434,
+        "ascensions": 0,
+        "ascension_rate": 0.0,
+        "status_counts": {
+          "completed": 2
+        }
+      },
+      "pri-hum-cha-mal": {
+        "episodes": 2,
+        "mean_progress": 0.39564172529238434,
+        "ascensions": 0,
+        "ascension_rate": 0.0,
+        "status_counts": {
+          "completed": 2
+        }
+      },
+      "pri-hum-law-fem": {
+        "episodes": 2,
+        "mean_progress": 0.5564406286261558,
+        "ascensions": 0,
+        "ascension_rate": 0.0,
+        "status_counts": {
+          "completed": 2
+        }
+      },
+      "pri-hum-law-mal": {
+        "episodes": 2,
+        "mean_progress": 0.5564406286261558,
+        "ascensions": 0,
+        "ascension_rate": 0.0,
+        "status_counts": {
+          "completed": 2
+        }
+      },
+      "pri-hum-neu-fem": {
+        "episodes": 2,
+        "mean_progress": 0.48656843951665607,
+        "ascensions": 0,
+        "ascension_rate": 0.0,
+        "status_counts": {
+          "completed": 2
+        }
+      },
+      "pri-hum-neu-mal": {
+        "episodes": 2,
+        "mean_progress": 0.48656843951665607,
+        "ascensions": 0,
+        "ascension_rate": 0.0,
+        "status_counts": {
+          "completed": 2
+        }
+      },
+      "ran-elf-cha-fem": {
+        "episodes": 2,
+        "mean_progress": 0.48352648027023126,
+        "ascensions": 0,
+        "ascension_rate": 0.0,
+        "status_counts": {
+          "completed": 2
+        }
+      },
+      "ran-elf-cha-mal": {
+        "episodes": 2,
+        "mean_progress": 0.48352648027023126,
+        "ascensions": 0,
+        "ascension_rate": 0.0,
+        "status_counts": {
+          "completed": 2
+        }
+      },
+      "ran-gno-neu-fem": {
+        "episodes": 2,
+        "mean_progress": 0.05182246937798944,
+        "ascensions": 0,
+        "ascension_rate": 0.0,
+        "status_counts": {
+          "completed": 2
+        }
+      },
+      "ran-gno-neu-mal": {
+        "episodes": 2,
+        "mean_progress": 0.33780696380820996,
+        "ascensions": 0,
+        "ascension_rate": 0.0,
+        "status_counts": {
+          "completed": 2
+        }
+      },
+      "ran-hum-cha-fem": {
+        "episodes": 2,
+        "mean_progress": 0.2679347746987102,
+        "ascensions": 0,
+        "ascension_rate": 0.0,
+        "status_counts": {
+          "completed": 2
+        }
+      },
+      "ran-hum-cha-mal": {
+        "episodes": 2,
+        "mean_progress": 0.2679347746987102,
+        "ascensions": 0,
+        "ascension_rate": 0.0,
+        "status_counts": {
+          "completed": 2
+        }
+      },
+      "ran-hum-neu-fem": {
+        "episodes": 2,
+        "mean_progress": 0.21871577088845048,
+        "ascensions": 0,
+        "ascension_rate": 0.0,
+        "status_counts": {
+          "completed": 2
+        }
+      },
+      "ran-hum-neu-mal": {
+        "episodes": 2,
+        "mean_progress": 0.21871577088845048,
+        "ascensions": 0,
+        "ascension_rate": 0.0,
+        "status_counts": {
+          "completed": 2
+        }
+      },
+      "ran-orc-cha-fem": {
+        "episodes": 2,
+        "mean_progress": 0.6240348963187499,
+        "ascensions": 0,
+        "ascension_rate": 0.0,
+        "status_counts": {
+          "completed": 2
+        }
+      },
+      "ran-orc-cha-mal": {
+        "episodes": 2,
+        "mean_progress": 0.6240348963187499,
+        "ascensions": 0,
+        "ascension_rate": 0.0,
+        "status_counts": {
+          "completed": 2
+        }
+      },
+      "rog-hum-cha-fem": {
+        "episodes": 2,
+        "mean_progress": 0.3153369185276786,
+        "ascensions": 0,
+        "ascension_rate": 0.0,
+        "status_counts": {
+          "completed": 2
+        }
+      },
+      "rog-hum-cha-mal": {
+        "episodes": 2,
+        "mean_progress": 0.3153369185276786,
+        "ascensions": 0,
+        "ascension_rate": 0.0,
+        "status_counts": {
+          "completed": 2
+        }
+      },
+      "rog-orc-cha-fem": {
+        "episodes": 2,
+        "mean_progress": 0.0839041679850995,
+        "ascensions": 0,
+        "ascension_rate": 0.0,
+        "status_counts": {
+          "completed": 2
+        }
+      },
+      "rog-orc-cha-mal": {
+        "episodes": 2,
+        "mean_progress": 0.0839041679850995,
+        "ascensions": 0,
+        "ascension_rate": 0.0,
+        "status_counts": {
+          "completed": 2
+        }
+      },
+      "sam-hum-law-fem": {
+        "episodes": 2,
+        "mean_progress": 0.45518862607404054,
+        "ascensions": 0,
+        "ascension_rate": 0.0,
+        "status_counts": {
+          "completed": 2
+        }
+      },
+      "sam-hum-law-mal": {
+        "episodes": 2,
+        "mean_progress": 0.4776586713545719,
+        "ascensions": 0,
+        "ascension_rate": 0.0,
+        "status_counts": {
+          "completed": 2
+        }
+      },
+      "tou-hum-neu-fem": {
+        "episodes": 2,
+        "mean_progress": 0.33780696380820996,
+        "ascensions": 0,
+        "ascension_rate": 0.0,
+        "status_counts": {
+          "completed": 2
+        }
+      },
+      "tou-hum-neu-mal": {
+        "episodes": 2,
+        "mean_progress": 0.33780696380820996,
+        "ascensions": 0,
+        "ascension_rate": 0.0,
+        "status_counts": {
+          "completed": 2
+        }
+      },
+      "val-dwa-law-fem": {
+        "episodes": 2,
+        "mean_progress": 0.5766327524897814,
+        "ascensions": 0,
+        "ascension_rate": 0.0,
+        "status_counts": {
+          "completed": 2
+        }
+      },
+      "val-hum-law-fem": {
+        "episodes": 2,
+        "mean_progress": 0.6465049415992812,
+        "ascensions": 0,
+        "ascension_rate": 0.0,
+        "status_counts": {
+          "completed": 2
+        }
+      },
+      "val-hum-neu-fem": {
+        "episodes": 2,
+        "mean_progress": 0.6465049415992812,
+        "ascensions": 0,
+        "ascension_rate": 0.0,
+        "status_counts": {
+          "completed": 2
+        }
+      },
+      "wiz-elf-cha-fem": {
+        "episodes": 2,
+        "mean_progress": 0.22184792401564687,
+        "ascensions": 0,
+        "ascension_rate": 0.0,
+        "status_counts": {
+          "completed": 2
+        }
+      },
+      "wiz-elf-cha-mal": {
+        "episodes": 2,
+        "mean_progress": 0.22184792401564687,
+        "ascensions": 0,
+        "ascension_rate": 0.0,
+        "status_counts": {
+          "completed": 2
+        }
+      },
+      "wiz-gno-neu-fem": {
+        "episodes": 2,
+        "mean_progress": 0.03461838789813465,
+        "ascensions": 0,
+        "ascension_rate": 0.0,
+        "status_counts": {
+          "completed": 2
+        }
+      },
+      "wiz-gno-neu-mal": {
+        "episodes": 2,
+        "mean_progress": 0.03461838789813465,
+        "ascensions": 0,
+        "ascension_rate": 0.0,
+        "status_counts": {
+          "completed": 2
+        }
+      },
+      "wiz-hum-cha-fem": {
+        "episodes": 2,
+        "mean_progress": 0.128443459798815,
+        "ascensions": 0,
+        "ascension_rate": 0.0,
+        "status_counts": {
+          "completed": 2
+        }
+      },
+      "wiz-hum-cha-mal": {
+        "episodes": 2,
+        "mean_progress": 0.128443459798815,
+        "ascensions": 0,
+        "ascension_rate": 0.0,
+        "status_counts": {
+          "completed": 2
+        }
+      },
+      "wiz-hum-neu-fem": {
+        "episodes": 2,
+        "mean_progress": 0.03993367862584102,
+        "ascensions": 0,
+        "ascension_rate": 0.0,
+        "status_counts": {
+          "completed": 2
+        }
+      },
+      "wiz-hum-neu-mal": {
+        "episodes": 2,
+        "mean_progress": 0.03993367862584102,
+        "ascensions": 0,
+        "ascension_rate": 0.0,
+        "status_counts": {
+          "completed": 2
+        }
+      },
+      "wiz-orc-cha-fem": {
+        "episodes": 2,
+        "mean_progress": 0.0329982883327445,
+        "ascensions": 0,
+        "ascension_rate": 0.0,
+        "status_counts": {
+          "completed": 2
+        }
+      },
+      "wiz-orc-cha-mal": {
+        "episodes": 2,
+        "mean_progress": 0.0329982883327445,
+        "ascensions": 0,
+        "ascension_rate": 0.0,
+        "status_counts": {
+          "completed": 2
+        }
+      }
+    }
+  }
+}

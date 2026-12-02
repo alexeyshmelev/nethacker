@@ -8,9 +8,11 @@ Run with PYTHONHASHSEED=0. The submission must be a frozen code snapshot.
 from __future__ import annotations
 
 import argparse
+import ctypes
 import hashlib
 import importlib.metadata
 import json
+import multiprocessing
 import os
 from pathlib import Path
 import platform
@@ -41,7 +43,65 @@ def source_digest(root: Path) -> str:
     return hashlib.sha256(json.dumps(entries, separators=(",", ":")).encode()).hexdigest()
 
 
+
+def clock_provenance() -> dict:
+    """Record raw engine time separately from the seeded game calendar.
+
+    NLE's fixed moon phase does not fix ubirthday. A controlled development
+    run must launch through with_frozen_time.py before Python imports NLE.
+    No timestamp is disclosed to the policy as a privileged observation.
+    """
+    value = os.environ.get("NETHACKER_FROZEN_EPOCH")
+    if value is None:
+        return {"mode": "uncontrolled-host-time", "paired_trajectory_determinism": False}
+    try:
+        epoch = int(value)
+    except ValueError as error:
+        raise ValueError("NETHACKER_FROZEN_EPOCH must be an integer") from error
+    library = next((Path(part) for part in os.environ.get("LD_PRELOAD", "").replace(":", " ").split()
+                    if Path(part).name == "libnethacker_frozen_time.so"), None)
+    if library is None or not library.is_file():
+        raise ValueError("fixed epoch requires the declared frozen-time preload library")
+    native_time = ctypes.CDLL(None).time
+    native_time.argtypes = [ctypes.c_void_p]
+    native_time.restype = ctypes.c_long
+    if native_time(None) != epoch:
+        raise ValueError("raw C time() does not match the declared frozen epoch")
+    return {"mode": "fixed-raw-c-time", "epoch": epoch,
+            "shim_source_sha256": sha256(ROOT / "tools" / "frozen_time.c"),
+            "shim_binary_sha256": sha256(library),
+            "monotonic_clock": "unchanged", "official_arena_protocol": False}
+
+
+def behavior_environment() -> dict:
+    # Capture settings read by the inherited policy without exporting the
+    # unrelated environment, credentials, or account details.
+    names = ("JF_CFG", "JF_ROLE_CFG", "JF_SCENARIO", "NHBOT_ROUTE", "NHBOT_NO_SPECIALISTS",
+             "NUMBA_DISABLE_JIT", "NUMBA_CPU_NAME", "NUMBA_CPU_FEATURES", "TZ", "LC_ALL")
+    result = {name: os.environ.get(name) for name in names}
+    result["diagnostic_logging"] = "JF_LOG_DIR" in os.environ
+    return result
+
+
+
+def verify_declared_clock(config: dict, runtime: dict) -> None:
+    if "clock_epoch" not in config:
+        return
+    expected = config["clock_epoch"]
+    clock = runtime.get("clock", {})
+    if type(expected) is not int:
+        raise ValueError("panel clock_epoch must be an integer")
+    if clock.get("mode") != "fixed-raw-c-time" or clock.get("epoch") != expected:
+        raise ValueError("observed engine clock does not match the panel's declared fixed epoch")
+
+
+def dependency_python_digest(root: Path) -> str:
+    entries = [(str(path.relative_to(root)), sha256(path)) for path in sorted(root.rglob("*.py"))]
+    return hashlib.sha256(json.dumps(entries, separators=(",", ":")).encode()).hexdigest()
+
+
 def runtime_fingerprint(harness_root: Path, config: dict) -> dict:
+    clock = clock_provenance()
     import nle
     import nle.nethack as nh
     from nethackers.arena.environment import NLEEnvironment
@@ -72,6 +132,12 @@ def runtime_fingerprint(harness_root: Path, config: dict) -> dict:
         "evaluator_image": "native-not-official:libnethack-sha256:" + sha256(engine),
         "official_leaderboard_result": False,
         "nle_version": nle.__version__, "nethack_version": match.group(1),
+        "nle_python_source_sha256": dependency_python_digest(Path(nle.__file__).parent),
+        "nhdat_sha256": sha256(Path(nle.__file__).parent / "nethackdir" / "nhdat"),
+        "clock": clock, "behavior_environment": behavior_environment(),
+        "worker_start_method": multiprocessing.get_start_method(),
+        "effective_worker_count": min(config["max_parallel_evals"],
+                                      len(config["identities"]) * len(config["trajectory_ids"])),
         "platform": platform.system().lower() + "/" + platform.machine(),
         "python_version": platform.python_version(),
         "packages": packages, "nle_binaries": binaries,
@@ -108,6 +174,7 @@ def main() -> None:
     if not set(config["identities"]) <= set(IDENTITIES):
         parser.error("panel contains an invalid starting identity")
     runtime = runtime_fingerprint(args.harness_root.resolve(), config)
+    verify_declared_clock(config, runtime)
     panel = Panel.from_dict({
         "name": config["name"], "purpose": config["purpose"],
         "seed_namespace": "hmac:" + secret_fingerprint("public") + ":" + config["evaluation_id"],
@@ -115,7 +182,9 @@ def main() -> None:
         "runtime": runtime,
     })
     before = source_digest(args.solution)
-    output = {"solution_id": "runtime-tree-sha256:" + before, "panel": panel.to_dict()}
+    output = {"solution_id": "runtime-tree-sha256:" + before, "panel": panel.to_dict(),
+              "execution_context": {"numba_cache_directory": os.environ.get("NUMBA_CACHE_DIR"),
+                                    "runner_sha256": sha256(Path(__file__))}}
     args.out.parent.mkdir(parents=True, exist_ok=True)
     declaration = args.out.with_suffix(".declared.json")
     if args.out.exists() or declaration.exists():

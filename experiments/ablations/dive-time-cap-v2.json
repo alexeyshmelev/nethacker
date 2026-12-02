@@ -1,0 +1,16 @@
+{
+  "baseline_commit": "c3352ddf79e03970735da781bac8c60609313e97",
+  "change": "DIVE_TURN from 1000000000 to 15000 in all five dive engines",
+  "changed_files": [
+    "nhbot/dive_logic.py",
+    "pf_hg/dive_logic.py",
+    "pf_hh/dive_logic.py",
+    "pf_v35/dive_logic.py",
+    "pf_pa/dive_logic.py"
+  ],
+  "rationale": "Bound early grinding following the audited public leader. No public seed fingerprinting.",
+  "panel": "all-identities-development-v2",
+  "selection_metric": "Complete-panel macro mean progression",
+  "decision_rule": "Use development results to choose whether to test this one predeclared candidate on a fresh complete validation panel. Do not select per-identity winners from the test.",
+  "status": "declared before candidate run"
+}

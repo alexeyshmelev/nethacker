@@ -1,0 +1,77 @@
+{
+  "schema": "nethacker.exploratory-comparison/v1",
+  "scope": "Complete native development panel. One shared dungeon index, all 73 identities. Raw birth timestamp was not controlled. These differences are descriptive, not isolated causal effects or official scores.",
+  "uncertainty": "Not estimated. A single dungeon cluster cannot support clustered bootstrap uncertainty.",
+  "discovered_confound": "Pinned NetHack initializes ubirthday with raw time(), outside the seeded moon/night helper. It affects ant selection and shop generation.",
+  "runs": [
+    {
+      "file": "baseline-development-v2.json",
+      "solution_id": "runtime-tree-sha256:fabb456e92afe8240778da28ec89a4c003c0512c154eb120208309078f459da0",
+      "episodes": 73,
+      "dungeons": 1,
+      "identities": 73,
+      "macro_mean_progress": 0.3611021290038925,
+      "descriptive_delta_percentage_points": 0.0,
+      "positive_episode_differences": 0,
+      "negative_episode_differences": 0,
+      "ties": 73,
+      "ascensions": 0,
+      "status_counts": {
+        "completed": 73
+      }
+    },
+    {
+      "file": "cap15k-development-v2.json",
+      "solution_id": "runtime-tree-sha256:110f117e6cf0142632cbbb8eaf1412a5e3156b87767452aea5e7e9105fe5a8aa",
+      "episodes": 73,
+      "dungeons": 1,
+      "identities": 73,
+      "macro_mean_progress": 0.33762538817259213,
+      "descriptive_delta_percentage_points": -2.347674083130036,
+      "positive_episode_differences": 7,
+      "negative_episode_differences": 13,
+      "ties": 53,
+      "ascensions": 0,
+      "status_counts": {
+        "completed": 73
+      }
+    },
+    {
+      "file": "lichen1-development-v2.json",
+      "solution_id": "runtime-tree-sha256:6109689c0a9b351c8074aa8e738c12cfe4a86dc608be2c5748305f3ffdf16cd9",
+      "episodes": 73,
+      "dungeons": 1,
+      "identities": 73,
+      "macro_mean_progress": 0.28625602251103144,
+      "descriptive_delta_percentage_points": -7.484610649286106,
+      "positive_episode_differences": 21,
+      "negative_episode_differences": 35,
+      "ties": 17,
+      "ascensions": 0,
+      "status_counts": {
+        "completed": 73
+      }
+    },
+    {
+      "file": "candidate-progression-v2.json",
+      "solution_id": "runtime-tree-sha256:a09555eb7274bd310c098f4895e887e599a58b5406331acaadcdeba454483baf",
+      "episodes": 73,
+      "dungeons": 1,
+      "identities": 73,
+      "macro_mean_progress": 0.33830209414988943,
+      "descriptive_delta_percentage_points": -2.280003485400306,
+      "positive_episode_differences": 6,
+      "negative_episode_differences": 10,
+      "ties": 57,
+      "ascensions": 0,
+      "status_counts": {
+        "completed": 73
+      }
+    }
+  ],
+  "promotion_decisions": {
+    "cap15k": "Not promoted. No complete-panel positive signal.",
+    "lichen1": "Not promoted. Single-case improvement did not carry to the complete panel.",
+    "candidate_v2": "Superseded by v3, which also preserves Quest state across same-episode restarts. Strength is assessed separately on the new clock-controlled validation panel."
+  }
+}

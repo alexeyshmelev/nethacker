@@ -1,0 +1,17 @@
+{
+  "name": "development-v2-repeatability-diagnostic",
+  "purpose": "train",
+  "evaluation_id": "ascension-foundation-development-v2",
+  "identities": [
+    "arc-dwa-law-fem",
+    "arc-gno-neu-fem"
+  ],
+  "trajectory_ids": [
+    0
+  ],
+  "max_steps": 100000,
+  "no_progress_timeout": 10000,
+  "action_timeout_seconds": 120.0,
+  "max_parallel_evals": 6,
+  "scope": "Two prespecified before-cap divergent cases. Repeatability diagnostic only, never a full-panel strength estimate."
+}

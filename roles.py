@@ -26,6 +26,10 @@ _RE = re.compile(r"You are an? (lawful|neutral|chaotic) (?:(male|female) )?(huma
                  r"(" + "|".join(_ROLES) + r")\b")
 _RE_CUT = re.compile(r"You are an? (lawful|neutral|chaotic) (?:(male|female) )?(human|elven|dwarven|gnomish|orcish)")
 _RE_TITLE = re.compile(r"Agent the (\w+)")
+_RE_ATTRIBUTES = re.compile(
+    r"You are an? [^,\r\n]+, a level \d+ (?:(male|female) )?"
+    r"(human|elven|dwarven|gnomish|orcish) (" + "|".join(_ROLES) + r")\.")
+_RE_ATTRIBUTE_ALIGNMENT = re.compile(r"You are (lawful|neutral|chaotic), on a mission for\b")
 # Xp 1 rank titles (role.c): the welcome line is cut at 80 columns for long role names
 _TITLES = {"Digger": "Archeologist", "Plunderer": "Barbarian", "Plunderess": "Barbarian",
            "Troglodyte": "Caveman", "Rhizotomist": "Healer", "Gallant": "Knight", "Candidate": "Monk",
@@ -45,6 +49,13 @@ def identity(observation) -> str | None:
     if m is not None:
         align, gender, race, role = m.groups()
     else:
+        # A full-moon notice or an item underfoot can replace the welcome
+        # message. Ordinary Ctrl-X still exposes these fields without a turn.
+        attributes = _RE_ATTRIBUTES.search(text)
+        alignment = _RE_ATTRIBUTE_ALIGNMENT.search(text)
+        if attributes is not None and alignment is not None:
+            gender, race, role = attributes.groups()
+            return _format_identity(alignment.group(1), gender, race, role)
         m = _RE_CUT.search(text)
         t = _RE_TITLE.search(text)
         if m is None or t is None or t.group(1) not in _TITLES:
@@ -54,8 +65,20 @@ def identity(observation) -> str | None:
             return _ROLES[_TITLES[t.group(1)]]
         align, gender, race = m.groups()
         role = _TITLES[t.group(1)]
+    return _format_identity(align, gender, race, role)
+
+
+def _format_identity(align, gender, race, role):
     gender = "fem" if gender == "female" or role in _FEMALE_ROLES else "mal"
     return f"{_ROLES[role]}-{_RACES[race]}-{_ALIGNS[align]}-{gender}"
+
+
+def is_complete_identity(ident: str | None) -> bool:
+    if not isinstance(ident, str):
+        return False
+    parts = ident.split("-")
+    return len(parts) == 4 and parts[0] in _ROLES.values() and parts[1] in _RACES.values() and \
+        parts[2] in _ALIGNS.values() and parts[3] in ("fem", "mal")
 
 
 def overrides_for(ident: str | None) -> dict[str, object]:

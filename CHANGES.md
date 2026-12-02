@@ -1,5 +1,32 @@
 # Changes
 
+## 2026-12-02: progression skills and controlled evaluation
+
+- Recorded the accepted engineering target of 60% macro mean progression over
+  all 73 legal identities. Ascension remains a separate metric.
+- Recovered missing public identities through bounded ordinary attributes,
+  restoring the intended Healer specialist routing. All 73 identities were
+  checked with no world-turn cost.
+- Connected observed Quest admission, ordinary stair traversal, Bell recovery,
+  and bounded known-portal revisits to all five DiveLogic engines. Verified
+  admission and actual descent for all 13 roles in prepared native fixtures.
+- Preserved Quest original alignment, completed admission and retry/visit
+  budgets across same-episode worker restarts. Pending UI and old observation
+  revisions are discarded. Unknown recovery context blocks new admission.
+- Added guarded known gain-level potion use at XL13 and XL15 in all six engines.
+  Protected the three unique Invocation dependencies from ordinary shedding.
+- Ran complete 73-identity exploratory ablations of an early-grind limit and
+  a one-corpse food reserve. Neither was promoted. Raw records are retained.
+- Proved a residual raw-clock dependency in the pinned native game. Added
+  public input/action traces, a development-only C-time control, NLE binding
+  evidence, and stricter clock/dependency/environment fingerprints.
+- Completed a 146-pair controlled comparison. Both policies scored 35.2418%
+  mean progression. All paired progression outcomes matched, so no strength
+  improvement is claimed. The 60% target remains unmet.
+- Started an isolated temporary-stash prototype for lycanthropic overload.
+  Twenty separate tests, including a real drop/recovery fixture, pass. It is
+  not imported by the candidate and has no measured score gain.
+
 ## 2026-12-02: ascension foundation over cc37d9c
 
 - Retained the stronger historical `cc37d9c` engine portfolio and identity router.

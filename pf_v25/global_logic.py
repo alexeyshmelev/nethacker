@@ -31,6 +31,11 @@ class ItemPriority(ItemPriorityBase):
         for item in forced_items:
             remaining_weight -= item.weight()
             ret_inv[item] = item.count
+        for item in items:
+            if item not in ret_inv and item.is_unambiguous() and item.object.name in (
+                    'Bell of Opening', 'Candelabrum of Invocation', 'Book of the Dead'):
+                remaining_weight -= item.weight()
+                ret_inv[item] = item.count
 
         ret_bag = {}
         bag = None

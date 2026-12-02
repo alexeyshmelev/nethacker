@@ -1,0 +1,65 @@
+{
+  "schema": "nethacker.progression-v3-validation/v1",
+  "date": "2026-12-02",
+  "timezone": "Europe/Moscow",
+  "main_test_suites": {
+    "tests": {
+      "passed": 196,
+      "skipped": 0,
+      "failed": 0
+    },
+    "knowledge": {
+      "passed": 6,
+      "skipped": 0,
+      "failed": 0
+    },
+    "total_passed": 202,
+    "native_test_methods": 10,
+    "native_scenarios": 112
+  },
+  "prototype_tests": {
+    "passed": 20,
+    "skipped": 0,
+    "failed": 0,
+    "observation_and_checkpoint_tests": 19,
+    "prepared_native_scenarios": 1,
+    "included_in_candidate_runtime": false
+  },
+  "main_commands": [
+    "PYTHONHASHSEED=0 NETHACKER_TEST_NLE=1 NETHACKER_RUN_NLE_SCENARIOS=1 python -m unittest discover -s tests -v",
+    "python -m unittest discover -s knowledge -v"
+  ],
+  "prototype_command": "PYTHONHASHSEED=0 NETHACKER_TEST_STASH_NLE=1 python -m unittest discover -s experiments/prototypes/tests -v",
+  "candidate_runtime": "runtime-tree-sha256:88acbe572f34d2ad582da57a5d6353fd3a4a04acdc04821dd8aae9f858c0e292",
+  "runtime_fingerprint": "37205d633dbb422492cb687994a941096f07d07b8ea691a87408492860827b75",
+  "fixed_clock_epoch": 1700000000,
+  "official_leaderboard_result": false,
+  "controlled_comparison": {
+    "identities": 73,
+    "dungeon_seeds": 2,
+    "episodes_per_policy": 146,
+    "baseline_macro_progress": 0.3524182450788174,
+    "candidate_macro_progress": 0.3524182450788174,
+    "paired_progress_delta": 0.0,
+    "ascensions_per_policy": 0,
+    "bot_failure_rows_per_policy": 0,
+    "matched_progress_rows": 146,
+    "matched_world_turn_rows": 146,
+    "matched_cause_of_death_rows": 146,
+    "candidate_additional_inputs": 24,
+    "episodes_with_two_additional_inputs": 12,
+    "noninferiority_certified": false,
+    "target_met": false
+  },
+  "target": {
+    "macro_mean_progress": 0.6,
+    "gap_percentage_points": 24.758175492118255
+  },
+  "limits": [
+    "Two independent dungeon clusters, not 146 independent dungeons.",
+    "Fixed birth clock changes the local protocol. Official container evaluation remains outstanding.",
+    "Policy definition preceded baseline validation. Some baseline progress logs were visible before the final byte-level candidate freeze. No policy selection used those logs.",
+    "Prepared fixtures do not establish legal acquisition, full navigation or full-game success.",
+    "No score improvement, ascension or rank claim is made."
+  ]
+}

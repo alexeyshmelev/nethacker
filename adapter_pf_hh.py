@@ -149,6 +149,8 @@ class AutoAscendDriver:
         self._agent.resumed_game = not fresh_game
         if not fresh_game and previous is not None:
             self._agent.previous_character = previous.character
+            from nethacker_core.quest_checkpoint import transfer_quest_state
+            transfer_quest_state(previous, self._agent)
         self._thread = threading.Thread(target=self._run_agent, args=(self._agent,), name="autoascend",
                                         daemon=True)
         self._thread.start()

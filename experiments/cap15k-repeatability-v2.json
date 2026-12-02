@@ -1,0 +1,119 @@
+{
+  "solution_id": "runtime-tree-sha256:110f117e6cf0142632cbbb8eaf1412a5e3156b87767452aea5e7e9105fe5a8aa",
+  "panel": {
+    "name": "development-v2-repeatability-diagnostic",
+    "purpose": "train",
+    "seed_namespace": "hmac:efa1f375d76194fa51a3556a97e641e61685f914d446979da50a551a4333ffd7:ascension-foundation-development-v2",
+    "identities": [
+      "arc-dwa-law-fem",
+      "arc-gno-neu-fem"
+    ],
+    "trajectory_ids": [
+      0
+    ],
+    "runtime": {
+      "action_table_sha256": "9e5031276845abab53e2a09bda83d563f94098028b2776ef9c19e1fbf2bc38e9",
+      "action_timeout_seconds": 120.0,
+      "blas_threads": 1,
+      "evaluator_image": "native-not-official:libnethack-sha256:becf6478c75e40cf9488d6127892951f28ef8736b7b71ce22c37af006b280027",
+      "harness_commit": "2461075b5b42dcd58da1dc0ebad6f674b50590aa",
+      "max_parallel_evals": 6,
+      "max_steps": 100000,
+      "nethack_version": "3.6.7",
+      "nle_binaries": {
+        "_pyconverter.cpython-311-x86_64-linux-gnu.so": "eba6d79fc9b8554995044e60a0d1494119c638df64cc2fa5aae531fefd920183",
+        "_pynethack.cpython-311-x86_64-linux-gnu.so": "acbfd5f9d60625a8296139b0d23118e8df5d516937835f9848df1df3435338f2",
+        "libnethack.so": "becf6478c75e40cf9488d6127892951f28ef8736b7b71ce22c37af006b280027"
+      },
+      "nle_version": "1.3.0",
+      "no_progress_timeout": 10000,
+      "official_leaderboard_result": false,
+      "packages": {
+        "gymnasium": "1.2.0",
+        "llvmlite": "0.48.0",
+        "nethackers": "0.37.9",
+        "nle": "1.3.0",
+        "nltk": "3.10.2",
+        "numba": "0.66.0",
+        "numpy": "2.4.6",
+        "opencv-python-headless": "4.14.0.94",
+        "scipy": "1.17.1",
+        "toolz": "1.1.0"
+      },
+      "platform": "linux/x86_64",
+      "python_version": "3.11.18",
+      "pythonhashseed": "0",
+      "upstream_lock_sha256": "d99216fc5e2977b8c424b9175736916dd456a3b7cc6143130ad93c751e9dd5e6"
+    }
+  },
+  "results": [
+    {
+      "trajectory_id": 0,
+      "status": "completed",
+      "progress": 0.6465049415992812,
+      "ascended": false,
+      "steps": 7686,
+      "turns": 5062,
+      "max_depth": 29,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 34.266146,
+      "character": "arc-dwa-law-fem",
+      "milestone": "Dlvl:29",
+      "cause_of_death": "killed by a minotaur"
+    },
+    {
+      "trajectory_id": 0,
+      "status": "completed",
+      "progress": 0.39293747679675045,
+      "ascended": false,
+      "steps": 9976,
+      "turns": 6121,
+      "max_depth": 21,
+      "end_status": "1",
+      "error": null,
+      "wall_seconds": 43.165144,
+      "character": "arc-gno-neu-fem",
+      "milestone": "Dlvl:21",
+      "cause_of_death": "drowned in a pool of water"
+    }
+  ],
+  "summary": {
+    "solution_id": "runtime-tree-sha256:110f117e6cf0142632cbbb8eaf1412a5e3156b87767452aea5e7e9105fe5a8aa",
+    "kind": "executed",
+    "panel": "development-v2-repeatability-diagnostic",
+    "purpose": "train",
+    "runtime_fingerprint": "a4e5fcc3cb1ee115799691165f2aaf1ac52327f9761e696ab089b14607f82db8",
+    "identities": 2,
+    "dungeons": 1,
+    "episodes": 2,
+    "macro_mean_progress": 0.5197212091980158,
+    "macro_ascension_rate": 0.0,
+    "ascensions": 0,
+    "status_counts": {
+      "completed": 2
+    },
+    "normalized_bot_failure_rows": 0,
+    "eligible_for_comparison": true,
+    "by_identity": {
+      "arc-dwa-law-fem": {
+        "episodes": 1,
+        "mean_progress": 0.6465049415992812,
+        "ascensions": 0,
+        "ascension_rate": 0.0,
+        "status_counts": {
+          "completed": 1
+        }
+      },
+      "arc-gno-neu-fem": {
+        "episodes": 1,
+        "mean_progress": 0.39293747679675045,
+        "ascensions": 0,
+        "ascension_rate": 0.0,
+        "status_counts": {
+          "completed": 1
+        }
+      }
+    }
+  }
+}

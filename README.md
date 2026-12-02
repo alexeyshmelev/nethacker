@@ -14,8 +14,16 @@ The inspected harness pins NLE 1.3.0. Its release source and our native runtime
 report NetHack 3.6.7, although the website describes 3.6.6. Formal comparisons
 must record the actual official arena image and game version.
 
+## Engineering target
+
+The accepted target is **60% macro mean progression across all 73 legal
+identities**. Each identity contributes equally after averaging its required
+episodes. Ascension rate is tracked separately. Reaching this target or first
+place has not been established. See the [explicit target](experiments/engineering-target.json).
+
 ## Start here
 
+- [Latest development results and next algorithm](docs/progression-development-2026-12-02.md)
 - [Research, critical flaws and development roadmap](docs/research-and-roadmap-2026-12-02.md)
 - [Exact action catalogue](knowledge/actions.md) and [machine-readable rules](knowledge/rules.json)
 - [Prior repository audit](docs/prior-repository-audit.md) and [public solution audit](docs/public-solutions-research.md)
@@ -35,8 +43,23 @@ eating operation.
 bounded inventory transactions, a tested Invocation controller, and a strategic
 planner that requires observed effects. The Invocation skill has completed the
 ritual in a real NLE development fixture. It is **not yet connected to an
-end-to-end ascension policy**. The planner deliberately reports missing
-executors for acquisition, Quest, Sanctum, return and plane objectives.
+end-to-end ascension policy**. A separate public-observation Quest route now runs inside the five inherited
+engines that implement DiveLogic. It verifies leader admission through the
+ordinary overview, uses observed stairs, retrieves an observed Bell, and
+preserves admission history across same-episode worker restarts. Full legal
+preparation, nemesis victory, the remaining artifact acquisition, Sanctum,
+return and plane objectives still need complete executors.
+
+The dispatcher recovers a missing identity through ordinary attributes before
+choosing a specialist. This recovery was tested on all 73 identities and adds
+no world turns. Guarded gain-level preparation is connected to all six engines,
+and unique Invocation dependencies are protected from routine inventory shedding.
+
+The development evaluator now records raw clock control as well as seeds.
+The pinned game uses an unseeded birth timestamp in ant and shop generation.
+A separate, explicitly declared local clock-control tool supports repeatable
+comparisons. It does not change the submitted bot or the upstream harness, and
+its results are not official leaderboard scores.
 
 `knowledge/` covers every permitted action index and records 72 testable rule
 requirements across 22 domains. This is a partial rules specification, not a

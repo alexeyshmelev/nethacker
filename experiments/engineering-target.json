@@ -1,0 +1,22 @@
+{
+  "schema": "nethacker.engineering-target/v1",
+  "accepted_on": "2026-12-02",
+  "user_timezone": "Europe/Moscow",
+  "primary_metric": "macro mean progression across all 73 legal identities",
+  "target": 0.6,
+  "aggregation": "For each identity, average progression over all required episodes. Average those 73 identity means equally. Bot failures retain zero credit.",
+  "secondary_metric": "ascension rate",
+  "success_evidence": "Complete fresh declared panels in the official pinned evaluator, followed by official verified result. Native diagnostics do not establish benchmark success.",
+  "current_status": "target accepted, not achieved or verified",
+  "baseline_at_target_acceptance": "c3352ddf79e03970735da781bac8c60609313e97",
+  "latest_engineering_measurement": {
+    "candidate_runtime": "runtime-tree-sha256:88acbe572f34d2ad582da57a5d6353fd3a4a04acdc04821dd8aae9f858c0e292",
+    "panel": "all-identities-controlled-validation-v3",
+    "identities": 73,
+    "dungeon_seeds": 2,
+    "episodes": 146,
+    "macro_mean_progress": 0.3524182450788174,
+    "official_leaderboard_result": false,
+    "target_met": false
+  }
+}

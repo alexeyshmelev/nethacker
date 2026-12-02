@@ -576,6 +576,8 @@ def _hold_loop(func):
 class DiveLogic:
     def __init__(self, agent):
         self.agent = agent
+        from nethacker_core.legacy_quest import QuestRoute
+        self.quest = QuestRoute(self)
         self.portal_level = None       # (dnum, lnum) of the Quest portal level
         self.visited_quest = False
         self.quest_arrival = None      # (y, x) of the portal on the Quest home level
@@ -692,6 +694,7 @@ class DiveLogic:
     # ------------------------------------------------------------------ state
 
     def update(self):
+        self.quest.update()
         agent = self.agent
         level = agent.current_level()
         key = level.key()
@@ -881,8 +884,10 @@ class DiveLogic:
                 agent.log(f'DIVE quest portal level detected: {key}')
             self.portal_level = key
 
-        if level.dungeon_number == Level.QUEST and not self.visited_quest:
+        if (level.dungeon_number == Level.QUEST and level.level_number == 1 and
+                getattr(self, '_quest_arrival_visit', None) != self.quest.visit_count):
             self.visited_quest = True
+            self._quest_arrival_visit = self.quest.visit_count
             self.quest_arrival = (agent.blstats.y, agent.blstats.x)
             agent.log(f'DIVE entered the Quest home at {self.quest_arrival}')
 
@@ -1267,8 +1272,8 @@ class DiveLogic:
             return
 
         if dnum == Level.QUEST:
-            self._task('leave quest')
-            return self.leave_quest()
+            self._task('quest progression')
+            return self.quest.plan_step()
 
         # the castle level (the dig-dive's floor): try to get round the moat to the back door's trap door
         if self.castle.active():
@@ -4795,9 +4800,21 @@ class DiveLogic:
     def should_sweep_portal(self):
         agent = self.agent
         key = agent.current_level().key()
-        if self.visited_quest or self.portal_level != key or key in self.sweep_given_up:
+        if self.portal_level != key:
             return False
-        if not SWEEP_WITH_TOOL and self.digging_tool() is not None:
+        if self.visited_quest:
+            # Reconsider a previously underlevel visit only at a known portal.
+            # A later visit gets one fresh budget, never a reset on every call.
+            if not self.quest.should_revisit() or not utils.isin(
+                    agent.current_level().objects, PORTAL).any():
+                return False
+            if getattr(self, '_quest_sweep_visit', None) != self.quest.visit_count:
+                self._quest_sweep_visit = self.quest.visit_count
+                self.sweep_started = agent.blstats.time
+                self.sweep_given_up.discard(key)
+        elif not SWEEP_WITH_TOOL and self.digging_tool() is not None:
+            return False
+        if key in self.sweep_given_up:
             return False
         if self.sweep_started is None:
             self.sweep_started = agent.blstats.time

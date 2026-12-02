@@ -1,0 +1,110 @@
+{
+  "schema": "nethacker.dev-lycanthropy-starvation-diagnostic/v1",
+  "recorded_date": "2026-12-02",
+  "official_benchmark": false,
+  "held_out_evaluation": false,
+  "selection": "One existing development-panel starvation failure, selected to diagnose the mechanism. No candidate was tested.",
+  "frozen_source_commit": "c3352ddf79e03970735da781bac8c60609313e97",
+  "harness_commit": "2461075b5b42dcd58da1dc0ebad6f674b50590aa",
+  "nle_source_commit": "70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655",
+  "seed_setup": {
+    "secret": "public",
+    "evaluation_id": "ascension-foundation-development-v2",
+    "trajectory_id": 0
+  },
+  "runner": {
+    "path": "tools/devrun.py",
+    "max_steps": 100000,
+    "no_progress_timeout": 10000,
+    "python_hash_seed": 0,
+    "workers": 1,
+    "configuration_overrides": {}
+  },
+  "metrics": {
+    "ident": "cav-gno-neu-fem",
+    "seed": 0,
+    "progress": 0.029108986017138745,
+    "milestone": "Xp:5",
+    "depth": 3,
+    "turns": 8753,
+    "steps": 9969,
+    "cause": "died of starvation",
+    "end_status": "1",
+    "error": null
+  },
+  "public_events": [
+    [
+      7650,
+      "You are beginning to feel weak."
+    ],
+    [
+      7650,
+      "You begin praying to Ishtar."
+    ],
+    [
+      7653,
+      "You feel that Ishtar is well-pleased.  Your stomach feels content."
+    ],
+    [
+      7856,
+      "You hit the wererat!  The wererat bites!  You feel feverish."
+    ],
+    [
+      7948,
+      "You stop searching.  You turn into a wererat!"
+    ],
+    [
+      7948,
+      "You can't even move a handspan with this load!"
+    ],
+    [
+      8251,
+      "You are beginning to feel hungry."
+    ],
+    [
+      8318,
+      "You are beginning to feel weak."
+    ],
+    [
+      8613,
+      "You begin praying to Ishtar.  You finish your prayer."
+    ],
+    [
+      8613,
+      "You feel that Ishtar is displeased."
+    ],
+    [
+      8613,
+      "You can't do that while carrying so much stuff."
+    ],
+    [
+      8698,
+      "You faint from lack of food.  You return to gnomish form!"
+    ],
+    [
+      8739,
+      "You turn into a wererat!  Use the command #monster to summon help."
+    ],
+    [
+      8739,
+      "You can't even move a handspan with this load!"
+    ]
+  ],
+  "last_live_observed_encumbrance": 5,
+  "source_mechanics": {
+    "engine": "https://github.com/NetHack-LE/nle/blob/70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655/src/eat.c",
+    "rule": "gethungry adds one nutrition decrement on odd turns when near_capacity() exceeds SLT_ENCUMBER.",
+    "current_policy": "wait_out_unexpected_state normally waits through polymorph. were_unload with LYCAN_UNLOAD_ALWAYS=False only runs at Weak or worse, at least Overtaxed, and with edible carried food.",
+    "previous_flag_caution": "The inherited jf_config.py comment says LYCAN_UNLOAD_ALWAYS was disabled after dropping all equipment and failing to recover it. This is source-reported historical evidence, not rerun here."
+  },
+  "next_candidate_specification": {
+    "status": "proposed, not implemented or evaluated",
+    "behavior": "A temporary stash transaction that drops only enough safe gear to remove severe encumbrance, records the observed stash square/items, and attempts recovery after rehumanization. Food search then remains possible. Preserve irreplaceable objective items and never rely on hidden inventory or location state.",
+    "required_tests": "Prepared real-engine tests for overloaded were form, minimal dropping, interrupted drop, safe gear recovery, no food, hostiles and rehumanization. Then complete predeclared multi-dungeon development and held-out comparisons before promotion."
+  },
+  "limitations": [
+    "One selected game. The trace establishes the failure mechanism, not the frequency across all games or an expected score gain.",
+    "No change to the live lycanthropy, inventory, food, or prayer policy was made."
+  ],
+  "raw_diagnostic_sha256": "3f86cce9677843735f729bb10799259994a380eac1816b8382b5dd7cfdb61272"
+}

@@ -1,0 +1,20 @@
+{
+  "baseline_commit": "c3352ddf79e03970735da781bac8c60609313e97",
+  "candidate_name": "progression-v2",
+  "fixed_before_evaluation": true,
+  "changes": [
+    "Recover exact public identity before specialist routing",
+    "Connect bounded Quest admission, observed stairs, Bell recovery, and known portal revisits to five existing engines",
+    "Use explicitly safe known gain-level potions only immediately below XL14 or XL16",
+    "Retain the three unique Invocation dependencies in all six engines"
+  ],
+  "excluded_ablations": [
+    "DIVE_TURN=15000",
+    "LICHEN_RESERVE=1"
+  ],
+  "panel": "all-identities-development-v2",
+  "scope": "All 73 identities on one development dungeon. Native local diagnostic, not official leaderboard evidence.",
+  "selection_metric": "Complete-panel macro mean progression",
+  "state": "Frozen candidate, not claimed to improve strength",
+  "repeatability_caveat": "Original baseline and two-case replay differ before any cap trigger. Investigating independently. Report scores descriptively until explained."
+}

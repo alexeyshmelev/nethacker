@@ -9,3 +9,6 @@ dev/
 *.nbc
 *.nbi
 experiments/**/*.log
+
+# NLE temporary game directories produced by local fixtures.
+/nle????????/

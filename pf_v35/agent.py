@@ -2554,6 +2554,15 @@ class Agent:
     @utils.debug_log('emergency_strategy')
     @Strategy.wrap
     def emergency_strategy(self):
+        # Opportunistic XP preparation is admitted only at a calm, unimpaired
+        # milestone gate, so urgent cures and combat keep their priority.
+        from nethacker_core.gain_level import choose_gain_level, quaff_gain_level
+        gain_level = choose_gain_level(self, nh)
+        if gain_level is not None:
+            yield True
+            self.log('PREP gain level: crossing a verified experience gate')
+            quaff_gain_level(self, gain_level, A.Command.QUAFF, nh)
+            return
         # Sickness can be fatal at full HP. Use a source-backed item cure
         # before spending prayer, with BUC proven by observed inventory text.
         from nethacker_core.cures import choose_sickness_cure, quaff_sickness_cure

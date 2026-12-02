@@ -172,6 +172,8 @@ class AutoAscendDriver:
         self._agent.resumed_game = not fresh_game
         if not fresh_game and previous is not None:
             self._agent.previous_character = previous.character
+            from nethacker_core.quest_checkpoint import transfer_quest_state
+            transfer_quest_state(previous, self._agent)
         # the prayer state survives a restart: a fresh agent took the game for prayer-free and could pray
         # again at once (pray.c: too soon -> Luck -3 and an angry god)
         try:

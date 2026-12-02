@@ -1,0 +1,24 @@
+{
+  "baseline_commit": "c3352ddf79e03970735da781bac8c60609313e97",
+  "candidate_name": "progression-v3",
+  "fixed_before_evaluation": true,
+  "changes": [
+    "Recover exact public identity before specialist routing",
+    "Connect bounded Quest admission, observed stairs, Bell recovery, and known portal revisits to five existing engines",
+    "Use explicitly safe known gain-level potions only immediately below XL14 or XL16",
+    "Retain the three unique Invocation dependencies in all six engines",
+    "Carry Quest original alignment, completed admission, attempt counts, visit budgets and portal context across same-episode worker restarts. Clear transient UI/revision state."
+  ],
+  "excluded_ablations": [
+    "DIVE_TURN=15000",
+    "LICHEN_RESERVE=1"
+  ],
+  "panel": "all-identities-controlled-validation-v3",
+  "scope": "All 73 identities on two fresh dungeons with explicit raw C time control. Changed local diagnostic protocol, not an official leaderboard result.",
+  "selection_metric": "Complete-panel macro mean progression",
+  "state": "Frozen after independent checkpoint review and ten passing restart tests. Two-dungeon complete validation has not been inspected for selection.",
+  "repeatability_caveat": "Raw host-clock birth timestamps changed engine behavior in a controlled full-policy intervention. This panel fixes C time at the declared epoch and fingerprints the shim.",
+  "validation_data_unseen_at_freeze": false,
+  "runtime_freeze_directory": "/workspace/scratch/40c6ef8628ab/candidate-progression-v3",
+  "freeze_disclosure": "The candidate policy definition was declared before the controlled panel. Final checkpoint review and the byte-level snapshot finished while the baseline arm was running. Some baseline progress logs were visible. No policy selection or tuning used those logs. The candidate was frozen before its own evaluation. This is preliminary engineering validation, not a fully blinded final test."
+}

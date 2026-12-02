@@ -1,6 +1,11 @@
 # Validation and reproduction
 
-Updated 2 December 2026, Europe/Amsterdam.
+Updated 2 December 2026, Europe/Moscow.
+
+The sections below preserve the original foundation validation. The
+[current development report](progression-development-2026-12-02.md) records
+the expanded Quest, identity, restart and full-panel experiments. The earlier
+103-check count and eight-episode smoke are historical, not the current test total.
 
 ## Result
 
@@ -31,11 +36,14 @@ engine scenarios were enabled. None of the 103 checks was skipped.
 ## The paired smoke panel
 
 The [panel declaration](../experiments/panels/four-engine-smoke-v1.json) was fixed
-before evaluating the candidate. It includes two development dungeons for each
-of the four active inherited engines. The identities are female lawful dwarf
-Valkyrie, female neutral gnome Healer, female neutral human Healer and female
-lawful human Samurai. The policies run separately through the upstream native
-process interface.
+before evaluating the candidate. It includes two development dungeons for each of four identities: female
+lawful dwarf Valkyrie, female neutral gnome Healer, female neutral human Healer
+and female lawful human Samurai. The policies run separately through the
+upstream native process interface. These identities were intended to exercise
+four engines. The later startup audit found that missing welcome text can
+route Healers to the main engine, so these older score records do not establish
+which specialist actually executed. The new 73-identity startup fixture checks
+exact identity and selected engine explicitly.
 
 | Setting or result | Baseline | Candidate |
 |---|---:|---:|

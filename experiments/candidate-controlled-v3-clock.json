@@ -1,0 +1,45 @@
+{
+  "schema": "nethacker.c-time-interposer/v1",
+  "development_only": true,
+  "official_leaderboard_result": false,
+  "source": "/workspace/scratch/40c6ef8628ab/nethacker-next/tools/frozen_time.c",
+  "source_sha256": "e0180bdfc7ce4019e35b44f85ec457246b3f9909f4eba286e6ddd22830b51106",
+  "library": "/workspace/scratch/40c6ef8628ab/frozen-time/libnethacker_frozen_time.so",
+  "library_sha256": "e9b3903ce2b6cecca4ef6ce6a5e4f815915336e9aeddfd892307e73cf6f5d053",
+  "compiler": "/usr/bin/cc",
+  "compiler_version": "cc (Debian 14.2.0-19) 14.2.0",
+  "compiler_flags": [
+    "-std=c11",
+    "-O2",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-fPIC",
+    "-shared",
+    "-fvisibility=hidden",
+    "-Wl,-z,relro,-z,now"
+  ],
+  "intercepted_symbols": [
+    "time"
+  ],
+  "unmodified_clocks": [
+    "clock_gettime",
+    "gettimeofday",
+    "CLOCK_MONOTONIC"
+  ],
+  "epoch_environment_variable": "NETHACKER_FROZEN_EPOCH",
+  "frozen_epoch": 1700000000,
+  "command": [
+    "/workspace/scratch/40c6ef8628ab/nethack-pinned-venv/bin/python",
+    "tools/run_native_panel.py",
+    "--solution",
+    "/workspace/scratch/40c6ef8628ab/candidate-progression-v3",
+    "--harness-root",
+    "/workspace/scratch/40c6ef8628ab/nethackers-harness",
+    "--panel",
+    "experiments/panels/all-identities-controlled-validation-v3.json",
+    "--out",
+    "experiments/candidate-controlled-v3.json"
+  ],
+  "prior_ld_preload": ""
+}

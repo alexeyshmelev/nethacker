@@ -1,0 +1,1113 @@
+{
+  "schema": "nethacker.dev-identity-routing/v1",
+  "benchmark_evaluation": false,
+  "wizard_mode": false,
+  "public_observations_only": true,
+  "nle_version": "1.3.0",
+  "evaluation_id": "ascension-foundation-development-v2",
+  "trajectory_id": 0,
+  "seed_secret": "public",
+  "identities_tested": 73,
+  "full_catalog": true,
+  "source_sha256": {
+    "roles.py": "237fa952b0e6b43e7018688481edbbf741210d10b534467c9e2a30999c4554a5",
+    "bot.py": "e7060e2e5eff8fb52cfbffc5c7ab4f0c89de56a5941004a779bde3bde28eec33"
+  },
+  "records": [
+    {
+      "requested_identity": "arc-dwa-law-fem",
+      "initial_public_identity": "arc",
+      "recovered_identity": "arc-dwa-law-fem",
+      "engine": "adapter",
+      "expected_engine": "adapter",
+      "startup_action_keycodes": [
+        24,
+        27
+      ],
+      "world_turns": 0,
+      "menu_closed_before_engine": true,
+      "first_engine_action_keycode": 27,
+      "initial_calendar_notice_preserved": true
+    },
+    {
+      "requested_identity": "arc-dwa-law-mal",
+      "initial_public_identity": "arc",
+      "recovered_identity": "arc-dwa-law-mal",
+      "engine": "adapter",
+      "expected_engine": "adapter",
+      "startup_action_keycodes": [
+        24,
+        27
+      ],
+      "world_turns": 0,
+      "menu_closed_before_engine": true,
+      "first_engine_action_keycode": 27,
+      "initial_calendar_notice_preserved": true
+    },
+    {
+      "requested_identity": "arc-gno-neu-fem",
+      "initial_public_identity": "arc",
+      "recovered_identity": "arc-gno-neu-fem",
+      "engine": "adapter",
+      "expected_engine": "adapter",
+      "startup_action_keycodes": [
+        24,
+        27
+      ],
+      "world_turns": 0,
+      "menu_closed_before_engine": true,
+      "first_engine_action_keycode": 27,
+      "initial_calendar_notice_preserved": true
+    },
+    {
+      "requested_identity": "arc-gno-neu-mal",
+      "initial_public_identity": "arc",
+      "recovered_identity": "arc-gno-neu-mal",
+      "engine": "adapter",
+      "expected_engine": "adapter",
+      "startup_action_keycodes": [
+        24,
+        27
+      ],
+      "world_turns": 0,
+      "menu_closed_before_engine": true,
+      "first_engine_action_keycode": 27,
+      "initial_calendar_notice_preserved": true
+    },
+    {
+      "requested_identity": "arc-hum-law-fem",
+      "initial_public_identity": "arc",
+      "recovered_identity": "arc-hum-law-fem",
+      "engine": "adapter",
+      "expected_engine": "adapter",
+      "startup_action_keycodes": [
+        24,
+        27
+      ],
+      "world_turns": 0,
+      "menu_closed_before_engine": true,
+      "first_engine_action_keycode": 27,
+      "initial_calendar_notice_preserved": true
+    },
+    {
+      "requested_identity": "arc-hum-law-mal",
+      "initial_public_identity": "arc",
+      "recovered_identity": "arc-hum-law-mal",
+      "engine": "adapter",
+      "expected_engine": "adapter",
+      "startup_action_keycodes": [
+        24,
+        27
+      ],
+      "world_turns": 0,
+      "menu_closed_before_engine": true,
+      "first_engine_action_keycode": 27,
+      "initial_calendar_notice_preserved": true
+    },
+    {
+      "requested_identity": "arc-hum-neu-fem",
+      "initial_public_identity": "arc",
+      "recovered_identity": "arc-hum-neu-fem",
+      "engine": "adapter",
+      "expected_engine": "adapter",
+      "startup_action_keycodes": [
+        24,
+        27
+      ],
+      "world_turns": 0,
+      "menu_closed_before_engine": true,
+      "first_engine_action_keycode": 27,
+      "initial_calendar_notice_preserved": true
+    },
+    {
+      "requested_identity": "arc-hum-neu-mal",
+      "initial_public_identity": "arc",
+      "recovered_identity": "arc-hum-neu-mal",
+      "engine": "adapter",
+      "expected_engine": "adapter",
+      "startup_action_keycodes": [
+        24,
+        27
+      ],
+      "world_turns": 0,
+      "menu_closed_before_engine": true,
+      "first_engine_action_keycode": 27,
+      "initial_calendar_notice_preserved": true
+    },
+    {
+      "requested_identity": "bar-hum-cha-fem",
+      "initial_public_identity": "bar",
+      "recovered_identity": "bar-hum-cha-fem",
+      "engine": "adapter",
+      "expected_engine": "adapter",
+      "startup_action_keycodes": [
+        24,
+        27
+      ],
+      "world_turns": 0,
+      "menu_closed_before_engine": true,
+      "first_engine_action_keycode": 27,
+      "initial_calendar_notice_preserved": true
+    },
+    {
+      "requested_identity": "bar-hum-cha-mal",
+      "initial_public_identity": "bar",
+      "recovered_identity": "bar-hum-cha-mal",
+      "engine": "adapter",
+      "expected_engine": "adapter",
+      "startup_action_keycodes": [
+        24,
+        27
+      ],
+      "world_turns": 0,
+      "menu_closed_before_engine": true,
+      "first_engine_action_keycode": 27,
+      "initial_calendar_notice_preserved": true
+    },
+    {
+      "requested_identity": "bar-hum-neu-fem",
+      "initial_public_identity": "bar",
+      "recovered_identity": "bar-hum-neu-fem",
+      "engine": "adapter",
+      "expected_engine": "adapter",
+      "startup_action_keycodes": [
+        24,
+        27
+      ],
+      "world_turns": 0,
+      "menu_closed_before_engine": true,
+      "first_engine_action_keycode": 27,
+      "initial_calendar_notice_preserved": true
+    },
+    {
+      "requested_identity": "bar-hum-neu-mal",
+      "initial_public_identity": "bar",
+      "recovered_identity": "bar-hum-neu-mal",
+      "engine": "adapter",
+      "expected_engine": "adapter",
+      "startup_action_keycodes": [
+        24,
+        27
+      ],
+      "world_turns": 0,
+      "menu_closed_before_engine": true,
+      "first_engine_action_keycode": 27,
+      "initial_calendar_notice_preserved": true
+    },
+    {
+      "requested_identity": "bar-orc-cha-fem",
+      "initial_public_identity": "bar",
+      "recovered_identity": "bar-orc-cha-fem",
+      "engine": "adapter",
+      "expected_engine": "adapter",
+      "startup_action_keycodes": [
+        24,
+        27
+      ],
+      "world_turns": 0,
+      "menu_closed_before_engine": true,
+      "first_engine_action_keycode": 27,
+      "initial_calendar_notice_preserved": true
+    },
+    {
+      "requested_identity": "bar-orc-cha-mal",
+      "initial_public_identity": "bar",
+      "recovered_identity": "bar-orc-cha-mal",
+      "engine": "adapter",
+      "expected_engine": "adapter",
+      "startup_action_keycodes": [
+        24,
+        27
+      ],
+      "world_turns": 0,
+      "menu_closed_before_engine": true,
+      "first_engine_action_keycode": 27,
+      "initial_calendar_notice_preserved": true
+    },
+    {
+      "requested_identity": "cav-dwa-law-fem",
+      "initial_public_identity": "cav",
+      "recovered_identity": "cav-dwa-law-fem",
+      "engine": "adapter",
+      "expected_engine": "adapter",
+      "startup_action_keycodes": [
+        24,
+        27
+      ],
+      "world_turns": 0,
+      "menu_closed_before_engine": true,
+      "first_engine_action_keycode": 27,
+      "initial_calendar_notice_preserved": true
+    },
+    {
+      "requested_identity": "cav-dwa-law-mal",
+      "initial_public_identity": "cav",
+      "recovered_identity": "cav-dwa-law-mal",
+      "engine": "adapter",
+      "expected_engine": "adapter",
+      "startup_action_keycodes": [
+        24,
+        27
+      ],
+      "world_turns": 0,
+      "menu_closed_before_engine": true,
+      "first_engine_action_keycode": 27,
+      "initial_calendar_notice_preserved": true
+    },
+    {
+      "requested_identity": "cav-gno-neu-fem",
+      "initial_public_identity": "cav",
+      "recovered_identity": "cav-gno-neu-fem",
+      "engine": "adapter",
+      "expected_engine": "adapter",
+      "startup_action_keycodes": [
+        24,
+        27
+      ],
+      "world_turns": 0,
+      "menu_closed_before_engine": true,
+      "first_engine_action_keycode": 27,
+      "initial_calendar_notice_preserved": true
+    },
+    {
+      "requested_identity": "cav-gno-neu-mal",
+      "initial_public_identity": "cav",
+      "recovered_identity": "cav-gno-neu-mal",
+      "engine": "adapter",
+      "expected_engine": "adapter",
+      "startup_action_keycodes": [
+        24,
+        27
+      ],
+      "world_turns": 0,
+      "menu_closed_before_engine": true,
+      "first_engine_action_keycode": 27,
+      "initial_calendar_notice_preserved": true
+    },
+    {
+      "requested_identity": "cav-hum-law-fem",
+      "initial_public_identity": "cav",
+      "recovered_identity": "cav-hum-law-fem",
+      "engine": "adapter",
+      "expected_engine": "adapter",
+      "startup_action_keycodes": [
+        24,
+        27
+      ],
+      "world_turns": 0,
+      "menu_closed_before_engine": true,
+      "first_engine_action_keycode": 27,
+      "initial_calendar_notice_preserved": true
+    },
+    {
+      "requested_identity": "cav-hum-law-mal",
+      "initial_public_identity": "cav",
+      "recovered_identity": "cav-hum-law-mal",
+      "engine": "adapter",
+      "expected_engine": "adapter",
+      "startup_action_keycodes": [
+        24,
+        27
+      ],
+      "world_turns": 0,
+      "menu_closed_before_engine": true,
+      "first_engine_action_keycode": 27,
+      "initial_calendar_notice_preserved": true
+    },
+    {
+      "requested_identity": "cav-hum-neu-fem",
+      "initial_public_identity": "cav",
+      "recovered_identity": "cav-hum-neu-fem",
+      "engine": "adapter",
+      "expected_engine": "adapter",
+      "startup_action_keycodes": [
+        24,
+        27
+      ],
+      "world_turns": 0,
+      "menu_closed_before_engine": true,
+      "first_engine_action_keycode": 27,
+      "initial_calendar_notice_preserved": true
+    },
+    {
+      "requested_identity": "cav-hum-neu-mal",
+      "initial_public_identity": "cav",
+      "recovered_identity": "cav-hum-neu-mal",
+      "engine": "adapter",
+      "expected_engine": "adapter",
+      "startup_action_keycodes": [
+        24,
+        27
+      ],
+      "world_turns": 0,
+      "menu_closed_before_engine": true,
+      "first_engine_action_keycode": 27,
+      "initial_calendar_notice_preserved": true
+    },
+    {
+      "requested_identity": "hea-gno-neu-fem",
+      "initial_public_identity": "hea",
+      "recovered_identity": "hea-gno-neu-fem",
+      "engine": "adapter_pf_hg",
+      "expected_engine": "adapter_pf_hg",
+      "startup_action_keycodes": [
+        24,
+        27
+      ],
+      "world_turns": 0,
+      "menu_closed_before_engine": true,
+      "first_engine_action_keycode": 27,
+      "initial_calendar_notice_preserved": true
+    },
+    {
+      "requested_identity": "hea-gno-neu-mal",
+      "initial_public_identity": "hea",
+      "recovered_identity": "hea-gno-neu-mal",
+      "engine": "adapter_pf_hg",
+      "expected_engine": "adapter_pf_hg",
+      "startup_action_keycodes": [
+        24,
+        27
+      ],
+      "world_turns": 0,
+      "menu_closed_before_engine": true,
+      "first_engine_action_keycode": 27,
+      "initial_calendar_notice_preserved": true
+    },
+    {
+      "requested_identity": "hea-hum-neu-fem",
+      "initial_public_identity": "hea",
+      "recovered_identity": "hea-hum-neu-fem",
+      "engine": "adapter_pf_hh",
+      "expected_engine": "adapter_pf_hh",
+      "startup_action_keycodes": [
+        24,
+        27
+      ],
+      "world_turns": 0,
+      "menu_closed_before_engine": true,
+      "first_engine_action_keycode": 27,
+      "initial_calendar_notice_preserved": true
+    },
+    {
+      "requested_identity": "hea-hum-neu-mal",
+      "initial_public_identity": "hea",
+      "recovered_identity": "hea-hum-neu-mal",
+      "engine": "adapter_pf_hh",
+      "expected_engine": "adapter_pf_hh",
+      "startup_action_keycodes": [
+        24,
+        27
+      ],
+      "world_turns": 0,
+      "menu_closed_before_engine": true,
+      "first_engine_action_keycode": 27,
+      "initial_calendar_notice_preserved": true
+    },
+    {
+      "requested_identity": "kni-hum-law-fem",
+      "initial_public_identity": "kni",
+      "recovered_identity": "kni-hum-law-fem",
+      "engine": "adapter",
+      "expected_engine": "adapter",
+      "startup_action_keycodes": [
+        24,
+        27
+      ],
+      "world_turns": 0,
+      "menu_closed_before_engine": true,
+      "first_engine_action_keycode": 27,
+      "initial_calendar_notice_preserved": true
+    },
+    {
+      "requested_identity": "kni-hum-law-mal",
+      "initial_public_identity": "kni",
+      "recovered_identity": "kni-hum-law-mal",
+      "engine": "adapter",
+      "expected_engine": "adapter",
+      "startup_action_keycodes": [
+        24,
+        27
+      ],
+      "world_turns": 0,
+      "menu_closed_before_engine": true,
+      "first_engine_action_keycode": 27,
+      "initial_calendar_notice_preserved": true
+    },
+    {
+      "requested_identity": "mon-hum-cha-fem",
+      "initial_public_identity": "mon",
+      "recovered_identity": "mon-hum-cha-fem",
+      "engine": "adapter",
+      "expected_engine": "adapter",
+      "startup_action_keycodes": [
+        24,
+        27
+      ],
+      "world_turns": 0,
+      "menu_closed_before_engine": true,
+      "first_engine_action_keycode": 27,
+      "initial_calendar_notice_preserved": true
+    },
+    {
+      "requested_identity": "mon-hum-cha-mal",
+      "initial_public_identity": "mon",
+      "recovered_identity": "mon-hum-cha-mal",
+      "engine": "adapter",
+      "expected_engine": "adapter",
+      "startup_action_keycodes": [
+        24,
+        27
+      ],
+      "world_turns": 0,
+      "menu_closed_before_engine": true,
+      "first_engine_action_keycode": 27,
+      "initial_calendar_notice_preserved": true
+    },
+    {
+      "requested_identity": "mon-hum-law-fem",
+      "initial_public_identity": "mon",
+      "recovered_identity": "mon-hum-law-fem",
+      "engine": "adapter",
+      "expected_engine": "adapter",
+      "startup_action_keycodes": [
+        24,
+        27
+      ],
+      "world_turns": 0,
+      "menu_closed_before_engine": true,
+      "first_engine_action_keycode": 27,
+      "initial_calendar_notice_preserved": true
+    },
+    {
+      "requested_identity": "mon-hum-law-mal",
+      "initial_public_identity": "mon",
+      "recovered_identity": "mon-hum-law-mal",
+      "engine": "adapter",
+      "expected_engine": "adapter",
+      "startup_action_keycodes": [
+        24,
+        27
+      ],
+      "world_turns": 0,
+      "menu_closed_before_engine": true,
+      "first_engine_action_keycode": 27,
+      "initial_calendar_notice_preserved": true
+    },
+    {
+      "requested_identity": "mon-hum-neu-fem",
+      "initial_public_identity": "mon",
+      "recovered_identity": "mon-hum-neu-fem",
+      "engine": "adapter",
+      "expected_engine": "adapter",
+      "startup_action_keycodes": [
+        24,
+        27
+      ],
+      "world_turns": 0,
+      "menu_closed_before_engine": true,
+      "first_engine_action_keycode": 27,
+      "initial_calendar_notice_preserved": true
+    },
+    {
+      "requested_identity": "mon-hum-neu-mal",
+      "initial_public_identity": "mon",
+      "recovered_identity": "mon-hum-neu-mal",
+      "engine": "adapter",
+      "expected_engine": "adapter",
+      "startup_action_keycodes": [
+        24,
+        27
+      ],
+      "world_turns": 0,
+      "menu_closed_before_engine": true,
+      "first_engine_action_keycode": 27,
+      "initial_calendar_notice_preserved": true
+    },
+    {
+      "requested_identity": "pri-elf-cha-fem",
+      "initial_public_identity": "pri",
+      "recovered_identity": "pri-elf-cha-fem",
+      "engine": "adapter",
+      "expected_engine": "adapter",
+      "startup_action_keycodes": [
+        24,
+        27
+      ],
+      "world_turns": 0,
+      "menu_closed_before_engine": true,
+      "first_engine_action_keycode": 27,
+      "initial_calendar_notice_preserved": true
+    },
+    {
+      "requested_identity": "pri-elf-cha-mal",
+      "initial_public_identity": "pri",
+      "recovered_identity": "pri-elf-cha-mal",
+      "engine": "adapter",
+      "expected_engine": "adapter",
+      "startup_action_keycodes": [
+        24,
+        27
+      ],
+      "world_turns": 0,
+      "menu_closed_before_engine": true,
+      "first_engine_action_keycode": 27,
+      "initial_calendar_notice_preserved": true
+    },
+    {
+      "requested_identity": "pri-hum-cha-fem",
+      "initial_public_identity": "pri",
+      "recovered_identity": "pri-hum-cha-fem",
+      "engine": "adapter",
+      "expected_engine": "adapter",
+      "startup_action_keycodes": [
+        24,
+        27
+      ],
+      "world_turns": 0,
+      "menu_closed_before_engine": true,
+      "first_engine_action_keycode": 27,
+      "initial_calendar_notice_preserved": true
+    },
+    {
+      "requested_identity": "pri-hum-cha-mal",
+      "initial_public_identity": "pri",
+      "recovered_identity": "pri-hum-cha-mal",
+      "engine": "adapter",
+      "expected_engine": "adapter",
+      "startup_action_keycodes": [
+        24,
+        27
+      ],
+      "world_turns": 0,
+      "menu_closed_before_engine": true,
+      "first_engine_action_keycode": 27,
+      "initial_calendar_notice_preserved": true
+    },
+    {
+      "requested_identity": "pri-hum-law-fem",
+      "initial_public_identity": "pri",
+      "recovered_identity": "pri-hum-law-fem",
+      "engine": "adapter",
+      "expected_engine": "adapter",
+      "startup_action_keycodes": [
+        24,
+        27
+      ],
+      "world_turns": 0,
+      "menu_closed_before_engine": true,
+      "first_engine_action_keycode": 27,
+      "initial_calendar_notice_preserved": true
+    },
+    {
+      "requested_identity": "pri-hum-law-mal",
+      "initial_public_identity": "pri",
+      "recovered_identity": "pri-hum-law-mal",
+      "engine": "adapter",
+      "expected_engine": "adapter",
+      "startup_action_keycodes": [
+        24,
+        27
+      ],
+      "world_turns": 0,
+      "menu_closed_before_engine": true,
+      "first_engine_action_keycode": 27,
+      "initial_calendar_notice_preserved": true
+    },
+    {
+      "requested_identity": "pri-hum-neu-fem",
+      "initial_public_identity": "pri",
+      "recovered_identity": "pri-hum-neu-fem",
+      "engine": "adapter",
+      "expected_engine": "adapter",
+      "startup_action_keycodes": [
+        24,
+        27
+      ],
+      "world_turns": 0,
+      "menu_closed_before_engine": true,
+      "first_engine_action_keycode": 27,
+      "initial_calendar_notice_preserved": true
+    },
+    {
+      "requested_identity": "pri-hum-neu-mal",
+      "initial_public_identity": "pri",
+      "recovered_identity": "pri-hum-neu-mal",
+      "engine": "adapter",
+      "expected_engine": "adapter",
+      "startup_action_keycodes": [
+        24,
+        27
+      ],
+      "world_turns": 0,
+      "menu_closed_before_engine": true,
+      "first_engine_action_keycode": 27,
+      "initial_calendar_notice_preserved": true
+    },
+    {
+      "requested_identity": "ran-elf-cha-fem",
+      "initial_public_identity": "ran",
+      "recovered_identity": "ran-elf-cha-fem",
+      "engine": "adapter",
+      "expected_engine": "adapter",
+      "startup_action_keycodes": [
+        24,
+        27
+      ],
+      "world_turns": 0,
+      "menu_closed_before_engine": true,
+      "first_engine_action_keycode": 27,
+      "initial_calendar_notice_preserved": true
+    },
+    {
+      "requested_identity": "ran-elf-cha-mal",
+      "initial_public_identity": "ran",
+      "recovered_identity": "ran-elf-cha-mal",
+      "engine": "adapter",
+      "expected_engine": "adapter",
+      "startup_action_keycodes": [
+        24,
+        27
+      ],
+      "world_turns": 0,
+      "menu_closed_before_engine": true,
+      "first_engine_action_keycode": 27,
+      "initial_calendar_notice_preserved": true
+    },
+    {
+      "requested_identity": "ran-gno-neu-fem",
+      "initial_public_identity": "ran",
+      "recovered_identity": "ran-gno-neu-fem",
+      "engine": "adapter",
+      "expected_engine": "adapter",
+      "startup_action_keycodes": [
+        24,
+        27
+      ],
+      "world_turns": 0,
+      "menu_closed_before_engine": true,
+      "first_engine_action_keycode": 27,
+      "initial_calendar_notice_preserved": true
+    },
+    {
+      "requested_identity": "ran-gno-neu-mal",
+      "initial_public_identity": "ran",
+      "recovered_identity": "ran-gno-neu-mal",
+      "engine": "adapter",
+      "expected_engine": "adapter",
+      "startup_action_keycodes": [
+        24,
+        27
+      ],
+      "world_turns": 0,
+      "menu_closed_before_engine": true,
+      "first_engine_action_keycode": 27,
+      "initial_calendar_notice_preserved": true
+    },
+    {
+      "requested_identity": "ran-hum-cha-fem",
+      "initial_public_identity": "ran",
+      "recovered_identity": "ran-hum-cha-fem",
+      "engine": "adapter",
+      "expected_engine": "adapter",
+      "startup_action_keycodes": [
+        24,
+        27
+      ],
+      "world_turns": 0,
+      "menu_closed_before_engine": true,
+      "first_engine_action_keycode": 27,
+      "initial_calendar_notice_preserved": true
+    },
+    {
+      "requested_identity": "ran-hum-cha-mal",
+      "initial_public_identity": "ran",
+      "recovered_identity": "ran-hum-cha-mal",
+      "engine": "adapter",
+      "expected_engine": "adapter",
+      "startup_action_keycodes": [
+        24,
+        27
+      ],
+      "world_turns": 0,
+      "menu_closed_before_engine": true,
+      "first_engine_action_keycode": 27,
+      "initial_calendar_notice_preserved": true
+    },
+    {
+      "requested_identity": "ran-hum-neu-fem",
+      "initial_public_identity": "ran",
+      "recovered_identity": "ran-hum-neu-fem",
+      "engine": "adapter",
+      "expected_engine": "adapter",
+      "startup_action_keycodes": [
+        24,
+        27
+      ],
+      "world_turns": 0,
+      "menu_closed_before_engine": true,
+      "first_engine_action_keycode": 27,
+      "initial_calendar_notice_preserved": true
+    },
+    {
+      "requested_identity": "ran-hum-neu-mal",
+      "initial_public_identity": "ran",
+      "recovered_identity": "ran-hum-neu-mal",
+      "engine": "adapter",
+      "expected_engine": "adapter",
+      "startup_action_keycodes": [
+        24,
+        27
+      ],
+      "world_turns": 0,
+      "menu_closed_before_engine": true,
+      "first_engine_action_keycode": 27,
+      "initial_calendar_notice_preserved": true
+    },
+    {
+      "requested_identity": "ran-orc-cha-fem",
+      "initial_public_identity": "ran",
+      "recovered_identity": "ran-orc-cha-fem",
+      "engine": "adapter",
+      "expected_engine": "adapter",
+      "startup_action_keycodes": [
+        24,
+        27
+      ],
+      "world_turns": 0,
+      "menu_closed_before_engine": true,
+      "first_engine_action_keycode": 27,
+      "initial_calendar_notice_preserved": true
+    },
+    {
+      "requested_identity": "ran-orc-cha-mal",
+      "initial_public_identity": "ran",
+      "recovered_identity": "ran-orc-cha-mal",
+      "engine": "adapter",
+      "expected_engine": "adapter",
+      "startup_action_keycodes": [
+        24,
+        27
+      ],
+      "world_turns": 0,
+      "menu_closed_before_engine": true,
+      "first_engine_action_keycode": 27,
+      "initial_calendar_notice_preserved": true
+    },
+    {
+      "requested_identity": "rog-hum-cha-fem",
+      "initial_public_identity": "rog",
+      "recovered_identity": "rog-hum-cha-fem",
+      "engine": "adapter",
+      "expected_engine": "adapter",
+      "startup_action_keycodes": [
+        24,
+        27
+      ],
+      "world_turns": 0,
+      "menu_closed_before_engine": true,
+      "first_engine_action_keycode": 27,
+      "initial_calendar_notice_preserved": true
+    },
+    {
+      "requested_identity": "rog-hum-cha-mal",
+      "initial_public_identity": "rog",
+      "recovered_identity": "rog-hum-cha-mal",
+      "engine": "adapter",
+      "expected_engine": "adapter",
+      "startup_action_keycodes": [
+        24,
+        27
+      ],
+      "world_turns": 0,
+      "menu_closed_before_engine": true,
+      "first_engine_action_keycode": 27,
+      "initial_calendar_notice_preserved": true
+    },
+    {
+      "requested_identity": "rog-orc-cha-fem",
+      "initial_public_identity": "rog",
+      "recovered_identity": "rog-orc-cha-fem",
+      "engine": "adapter",
+      "expected_engine": "adapter",
+      "startup_action_keycodes": [
+        24,
+        27
+      ],
+      "world_turns": 0,
+      "menu_closed_before_engine": true,
+      "first_engine_action_keycode": 27,
+      "initial_calendar_notice_preserved": true
+    },
+    {
+      "requested_identity": "rog-orc-cha-mal",
+      "initial_public_identity": "rog",
+      "recovered_identity": "rog-orc-cha-mal",
+      "engine": "adapter",
+      "expected_engine": "adapter",
+      "startup_action_keycodes": [
+        24,
+        27
+      ],
+      "world_turns": 0,
+      "menu_closed_before_engine": true,
+      "first_engine_action_keycode": 27,
+      "initial_calendar_notice_preserved": true
+    },
+    {
+      "requested_identity": "sam-hum-law-fem",
+      "initial_public_identity": "sam",
+      "recovered_identity": "sam-hum-law-fem",
+      "engine": "adapter_pf_v35",
+      "expected_engine": "adapter_pf_v35",
+      "startup_action_keycodes": [
+        24,
+        27
+      ],
+      "world_turns": 0,
+      "menu_closed_before_engine": true,
+      "first_engine_action_keycode": 27,
+      "initial_calendar_notice_preserved": true
+    },
+    {
+      "requested_identity": "sam-hum-law-mal",
+      "initial_public_identity": "sam",
+      "recovered_identity": "sam-hum-law-mal",
+      "engine": "adapter_pf_v35",
+      "expected_engine": "adapter_pf_v35",
+      "startup_action_keycodes": [
+        24,
+        27
+      ],
+      "world_turns": 0,
+      "menu_closed_before_engine": true,
+      "first_engine_action_keycode": 27,
+      "initial_calendar_notice_preserved": true
+    },
+    {
+      "requested_identity": "tou-hum-neu-fem",
+      "initial_public_identity": "tou",
+      "recovered_identity": "tou-hum-neu-fem",
+      "engine": "adapter",
+      "expected_engine": "adapter",
+      "startup_action_keycodes": [
+        24,
+        27
+      ],
+      "world_turns": 0,
+      "menu_closed_before_engine": true,
+      "first_engine_action_keycode": 27,
+      "initial_calendar_notice_preserved": true
+    },
+    {
+      "requested_identity": "tou-hum-neu-mal",
+      "initial_public_identity": "tou",
+      "recovered_identity": "tou-hum-neu-mal",
+      "engine": "adapter",
+      "expected_engine": "adapter",
+      "startup_action_keycodes": [
+        24,
+        27
+      ],
+      "world_turns": 0,
+      "menu_closed_before_engine": true,
+      "first_engine_action_keycode": 27,
+      "initial_calendar_notice_preserved": true
+    },
+    {
+      "requested_identity": "val-dwa-law-fem",
+      "initial_public_identity": "val",
+      "recovered_identity": "val-dwa-law-fem",
+      "engine": "adapter",
+      "expected_engine": "adapter",
+      "startup_action_keycodes": [
+        24,
+        27
+      ],
+      "world_turns": 0,
+      "menu_closed_before_engine": true,
+      "first_engine_action_keycode": 27,
+      "initial_calendar_notice_preserved": true
+    },
+    {
+      "requested_identity": "val-hum-law-fem",
+      "initial_public_identity": "val",
+      "recovered_identity": "val-hum-law-fem",
+      "engine": "adapter",
+      "expected_engine": "adapter",
+      "startup_action_keycodes": [
+        24,
+        27
+      ],
+      "world_turns": 0,
+      "menu_closed_before_engine": true,
+      "first_engine_action_keycode": 27,
+      "initial_calendar_notice_preserved": true
+    },
+    {
+      "requested_identity": "val-hum-neu-fem",
+      "initial_public_identity": "val",
+      "recovered_identity": "val-hum-neu-fem",
+      "engine": "adapter",
+      "expected_engine": "adapter",
+      "startup_action_keycodes": [
+        24,
+        27
+      ],
+      "world_turns": 0,
+      "menu_closed_before_engine": true,
+      "first_engine_action_keycode": 27,
+      "initial_calendar_notice_preserved": true
+    },
+    {
+      "requested_identity": "wiz-elf-cha-fem",
+      "initial_public_identity": "wiz",
+      "recovered_identity": "wiz-elf-cha-fem",
+      "engine": "adapter",
+      "expected_engine": "adapter",
+      "startup_action_keycodes": [
+        24,
+        27
+      ],
+      "world_turns": 0,
+      "menu_closed_before_engine": true,
+      "first_engine_action_keycode": 27,
+      "initial_calendar_notice_preserved": true
+    },
+    {
+      "requested_identity": "wiz-elf-cha-mal",
+      "initial_public_identity": "wiz",
+      "recovered_identity": "wiz-elf-cha-mal",
+      "engine": "adapter",
+      "expected_engine": "adapter",
+      "startup_action_keycodes": [
+        24,
+        27
+      ],
+      "world_turns": 0,
+      "menu_closed_before_engine": true,
+      "first_engine_action_keycode": 27,
+      "initial_calendar_notice_preserved": true
+    },
+    {
+      "requested_identity": "wiz-gno-neu-fem",
+      "initial_public_identity": "wiz",
+      "recovered_identity": "wiz-gno-neu-fem",
+      "engine": "adapter",
+      "expected_engine": "adapter",
+      "startup_action_keycodes": [
+        24,
+        27
+      ],
+      "world_turns": 0,
+      "menu_closed_before_engine": true,
+      "first_engine_action_keycode": 27,
+      "initial_calendar_notice_preserved": true
+    },
+    {
+      "requested_identity": "wiz-gno-neu-mal",
+      "initial_public_identity": "wiz",
+      "recovered_identity": "wiz-gno-neu-mal",
+      "engine": "adapter",
+      "expected_engine": "adapter",
+      "startup_action_keycodes": [
+        24,
+        27
+      ],
+      "world_turns": 0,
+      "menu_closed_before_engine": true,
+      "first_engine_action_keycode": 27,
+      "initial_calendar_notice_preserved": true
+    },
+    {
+      "requested_identity": "wiz-hum-cha-fem",
+      "initial_public_identity": "wiz",
+      "recovered_identity": "wiz-hum-cha-fem",
+      "engine": "adapter",
+      "expected_engine": "adapter",
+      "startup_action_keycodes": [
+        24,
+        27
+      ],
+      "world_turns": 0,
+      "menu_closed_before_engine": true,
+      "first_engine_action_keycode": 27,
+      "initial_calendar_notice_preserved": true
+    },
+    {
+      "requested_identity": "wiz-hum-cha-mal",
+      "initial_public_identity": "wiz",
+      "recovered_identity": "wiz-hum-cha-mal",
+      "engine": "adapter",
+      "expected_engine": "adapter",
+      "startup_action_keycodes": [
+        24,
+        27
+      ],
+      "world_turns": 0,
+      "menu_closed_before_engine": true,
+      "first_engine_action_keycode": 27,
+      "initial_calendar_notice_preserved": true
+    },
+    {
+      "requested_identity": "wiz-hum-neu-fem",
+      "initial_public_identity": "wiz",
+      "recovered_identity": "wiz-hum-neu-fem",
+      "engine": "adapter",
+      "expected_engine": "adapter",
+      "startup_action_keycodes": [
+        24,
+        27
+      ],
+      "world_turns": 0,
+      "menu_closed_before_engine": true,
+      "first_engine_action_keycode": 27,
+      "initial_calendar_notice_preserved": true
+    },
+    {
+      "requested_identity": "wiz-hum-neu-mal",
+      "initial_public_identity": "wiz",
+      "recovered_identity": "wiz-hum-neu-mal",
+      "engine": "adapter",
+      "expected_engine": "adapter",
+      "startup_action_keycodes": [
+        24,
+        27
+      ],
+      "world_turns": 0,
+      "menu_closed_before_engine": true,
+      "first_engine_action_keycode": 27,
+      "initial_calendar_notice_preserved": true
+    },
+    {
+      "requested_identity": "wiz-orc-cha-fem",
+      "initial_public_identity": "wiz",
+      "recovered_identity": "wiz-orc-cha-fem",
+      "engine": "adapter",
+      "expected_engine": "adapter",
+      "startup_action_keycodes": [
+        24,
+        27
+      ],
+      "world_turns": 0,
+      "menu_closed_before_engine": true,
+      "first_engine_action_keycode": 27,
+      "initial_calendar_notice_preserved": true
+    },
+    {
+      "requested_identity": "wiz-orc-cha-mal",
+      "initial_public_identity": "wiz",
+      "recovered_identity": "wiz-orc-cha-mal",
+      "engine": "adapter",
+      "expected_engine": "adapter",
+      "startup_action_keycodes": [
+        24,
+        27
+      ],
+      "world_turns": 0,
+      "menu_closed_before_engine": true,
+      "first_engine_action_keycode": 27,
+      "initial_calendar_notice_preserved": true
+    }
+  ]
+}

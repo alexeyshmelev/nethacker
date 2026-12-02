@@ -1,0 +1,227 @@
+{
+  "schema": "nethacker.native-startup-repeatability-probe/v1",
+  "benchmark_evaluation": false,
+  "bot_used": false,
+  "source_commit": "70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655",
+  "harness_commit": "2461075b5b42dcd58da1dc0ebad6f674b50590aa",
+  "runtime": {
+    "action_table_sha256": "9e5031276845abab53e2a09bda83d563f94098028b2776ef9c19e1fbf2bc38e9",
+    "action_timeout_seconds": 120.0,
+    "blas_threads": 1,
+    "evaluator_image": "native-not-official:libnethack-sha256:becf6478c75e40cf9488d6127892951f28ef8736b7b71ce22c37af006b280027",
+    "harness_commit": "2461075b5b42dcd58da1dc0ebad6f674b50590aa",
+    "max_parallel_evals": 6,
+    "max_steps": 100000,
+    "nethack_version": "3.6.7",
+    "nle_binaries": {
+      "_pyconverter.cpython-311-x86_64-linux-gnu.so": "eba6d79fc9b8554995044e60a0d1494119c638df64cc2fa5aae531fefd920183",
+      "_pynethack.cpython-311-x86_64-linux-gnu.so": "acbfd5f9d60625a8296139b0d23118e8df5d516937835f9848df1df3435338f2",
+      "libnethack.so": "becf6478c75e40cf9488d6127892951f28ef8736b7b71ce22c37af006b280027"
+    },
+    "nle_version": "1.3.0",
+    "no_progress_timeout": 10000,
+    "official_leaderboard_result": false,
+    "packages": {
+      "gymnasium": "1.2.0",
+      "llvmlite": "0.48.0",
+      "nethackers": "0.37.9",
+      "nle": "1.3.0",
+      "nltk": "3.10.2",
+      "numba": "0.66.0",
+      "numpy": "2.4.6",
+      "opencv-python-headless": "4.14.0.94",
+      "scipy": "1.17.1",
+      "toolz": "1.1.0"
+    },
+    "platform": "linux/x86_64",
+    "python_version": "3.11.18",
+    "pythonhashseed": "0",
+    "upstream_lock_sha256": "d99216fc5e2977b8c424b9175736916dd456a3b7cc6143130ad93c751e9dd5e6"
+  },
+  "seed_namespace": "hmac:efa1f375d76194fa51a3556a97e641e61685f914d446979da50a551a4333ffd7:ascension-foundation-development-v2",
+  "trajectory_id": 0,
+  "script": "tools/nle_repeatability_probe.py",
+  "script_sha256": "18e0b9378870ce796f950db247eb90914aebf7888324e51d9c36eec80d1a2cca",
+  "script_provenance": "The executed scratch script was copied here with only its absolute runner/harness paths converted to relative source lookup and a CLI argument, plus documentation. No game logic changed.",
+  "command_template": "PYTHONHASHSEED=0 python tools/nle_repeatability_probe.py --workers {2|6} [--warmup] --harness-root /path/to/pinned/harness --out /path/to/probe.json",
+  "policy": "ordinary SEARCH when nonmodal, SPACE at More, ESC at other flagged prompts",
+  "environment_max_steps": 1500,
+  "no_progress_timeout": 10000,
+  "fingerprint_warmup": "exact tools/run_native_panel.runtime_fingerprint, Valkyrie VERSION game followed by close before ProcessPoolExecutor creation",
+  "observation_comparison": "SHA256 per frame over sorted names and complete bytes of all 14 public observation arrays, then SHA256 over concatenated frame digests. Exact lists of per-frame digests also compared in this report generation. Terminal frame not included.",
+  "conclusions": [
+    "Both target identities have identical recorded observations across all four startup conditions.",
+    "This excludes the tested fingerprint warmup and pool-width difference for this fixed ordinary-action path.",
+    "It does not explain or rule out deep-game, bot, cache, timeout, or other execution-dependent divergence."
+  ],
+  "conditions": [
+    {
+      "workers": 2,
+      "warmup": true,
+      "process_start_method": "fork",
+      "results": [
+        {
+          "character": "arc-dwa-law-fem",
+          "frames": 1334,
+          "digest": "d61ec39aaa6a38eff75f15532650ed43b4f2a54bf4c4d9ea5210108f7653f17f",
+          "turns": 1337,
+          "actions": 1334
+        },
+        {
+          "character": "arc-gno-neu-fem",
+          "frames": 1346,
+          "digest": "23fa0f2bfadd032ece277fa86914c8c603cf42f9b908bfb1000bc9f9ea722bb4",
+          "turns": 1442,
+          "actions": 1346
+        }
+      ]
+    },
+    {
+      "workers": 6,
+      "warmup": true,
+      "process_start_method": "fork",
+      "results": [
+        {
+          "character": "arc-dwa-law-fem",
+          "frames": 1334,
+          "digest": "d61ec39aaa6a38eff75f15532650ed43b4f2a54bf4c4d9ea5210108f7653f17f",
+          "turns": 1337,
+          "actions": 1334
+        },
+        {
+          "character": "arc-dwa-law-mal",
+          "frames": 1334,
+          "digest": "d61ec39aaa6a38eff75f15532650ed43b4f2a54bf4c4d9ea5210108f7653f17f",
+          "turns": 1337,
+          "actions": 1334
+        },
+        {
+          "character": "arc-gno-neu-fem",
+          "frames": 1346,
+          "digest": "23fa0f2bfadd032ece277fa86914c8c603cf42f9b908bfb1000bc9f9ea722bb4",
+          "turns": 1442,
+          "actions": 1346
+        },
+        {
+          "character": "arc-gno-neu-mal",
+          "frames": 1346,
+          "digest": "23fa0f2bfadd032ece277fa86914c8c603cf42f9b908bfb1000bc9f9ea722bb4",
+          "turns": 1442,
+          "actions": 1346
+        },
+        {
+          "character": "arc-hum-law-fem",
+          "frames": 1330,
+          "digest": "26d3177f3c90bac0de57e23ecb9aa7da030998650368b95b0cdfd17b6ec1efd5",
+          "turns": 1328,
+          "actions": 1330
+        },
+        {
+          "character": "arc-hum-law-mal",
+          "frames": 1330,
+          "digest": "26d3177f3c90bac0de57e23ecb9aa7da030998650368b95b0cdfd17b6ec1efd5",
+          "turns": 1328,
+          "actions": 1330
+        }
+      ]
+    },
+    {
+      "workers": 2,
+      "warmup": false,
+      "process_start_method": "fork",
+      "results": [
+        {
+          "character": "arc-dwa-law-fem",
+          "frames": 1334,
+          "digest": "d61ec39aaa6a38eff75f15532650ed43b4f2a54bf4c4d9ea5210108f7653f17f",
+          "turns": 1337,
+          "actions": 1334
+        },
+        {
+          "character": "arc-gno-neu-fem",
+          "frames": 1346,
+          "digest": "23fa0f2bfadd032ece277fa86914c8c603cf42f9b908bfb1000bc9f9ea722bb4",
+          "turns": 1442,
+          "actions": 1346
+        }
+      ]
+    },
+    {
+      "workers": 6,
+      "warmup": false,
+      "process_start_method": "fork",
+      "results": [
+        {
+          "character": "arc-dwa-law-fem",
+          "frames": 1334,
+          "digest": "d61ec39aaa6a38eff75f15532650ed43b4f2a54bf4c4d9ea5210108f7653f17f",
+          "turns": 1337,
+          "actions": 1334
+        },
+        {
+          "character": "arc-dwa-law-mal",
+          "frames": 1334,
+          "digest": "d61ec39aaa6a38eff75f15532650ed43b4f2a54bf4c4d9ea5210108f7653f17f",
+          "turns": 1337,
+          "actions": 1334
+        },
+        {
+          "character": "arc-gno-neu-fem",
+          "frames": 1346,
+          "digest": "23fa0f2bfadd032ece277fa86914c8c603cf42f9b908bfb1000bc9f9ea722bb4",
+          "turns": 1442,
+          "actions": 1346
+        },
+        {
+          "character": "arc-gno-neu-mal",
+          "frames": 1346,
+          "digest": "23fa0f2bfadd032ece277fa86914c8c603cf42f9b908bfb1000bc9f9ea722bb4",
+          "turns": 1442,
+          "actions": 1346
+        },
+        {
+          "character": "arc-hum-law-fem",
+          "frames": 1330,
+          "digest": "26d3177f3c90bac0de57e23ecb9aa7da030998650368b95b0cdfd17b6ec1efd5",
+          "turns": 1328,
+          "actions": 1330
+        },
+        {
+          "character": "arc-hum-law-mal",
+          "frames": 1330,
+          "digest": "26d3177f3c90bac0de57e23ecb9aa7da030998650368b95b0cdfd17b6ec1efd5",
+          "turns": 1328,
+          "actions": 1330
+        }
+      ]
+    }
+  ],
+  "comparisons": [
+    {
+      "character": "arc-dwa-law-fem",
+      "all_recorded_public_frames_identical": true,
+      "nonterminal_frame_count": 1334,
+      "digest": "d61ec39aaa6a38eff75f15532650ed43b4f2a54bf4c4d9ea5210108f7653f17f",
+      "final_turns": 1337,
+      "actions": 1334
+    },
+    {
+      "character": "arc-gno-neu-fem",
+      "all_recorded_public_frames_identical": true,
+      "nonterminal_frame_count": 1346,
+      "digest": "23fa0f2bfadd032ece277fa86914c8c603cf42f9b908bfb1000bc9f9ea722bb4",
+      "final_turns": 1442,
+      "actions": 1346
+    }
+  ],
+  "source_discovered_residual_time_input": {
+    "confirmed": "ubirthday is initialized from raw time() and is not controlled by fix_moon_phase",
+    "gameplay_paths": [
+      "ant species at deeper antholes",
+      "shopkeeper name selection and conditional rn2 consumption",
+      "unidentified glass-gem prices"
+    ],
+    "exclusion_limit": "The fixed SEARCH startup probe does not reach these paths and cannot exclude birthday-dependent deep-game divergence.",
+    "followup_evidence": "docs/evidence/frozen_time_binding.json"
+  }
+}

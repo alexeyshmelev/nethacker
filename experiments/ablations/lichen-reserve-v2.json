@@ -1,0 +1,18 @@
+{
+  "baseline_commit": "c3352ddf79e03970735da781bac8c60609313e97",
+  "change": "LICHEN_RESERVE from 0 to 1 in the five engines with the existing reserve policy",
+  "changed_files": [
+    "nhbot/jf_config.py",
+    "pf_hg/jf_config.py",
+    "pf_hh/jf_config.py",
+    "pf_v35/jf_config.py",
+    "pf_pa/jf_config.py"
+  ],
+  "rationale": "Preserve one nonrotting emergency food corpse. Chosen after a disclosed single-case development diagnostic, then evaluated across all 73 identities.",
+  "discovery_case": "cav-dwa-law-fem, trajectory 0, ascension-foundation-development-v2",
+  "panel": "all-identities-development-v2",
+  "selection_metric": "Complete-panel macro mean progression",
+  "decision_rule": "Use the development panel to decide whether to promote this candidate to a fresh complete validation panel. Do not select per-identity winners from validation.",
+  "status": "declared before the complete candidate panel",
+  "scope": "Configuration-only ablation. Identity recovery and new Quest/gain-level code are excluded."
+}

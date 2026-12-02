@@ -1,0 +1,178 @@
+{
+  "schema": "nethacker.dev-lichen-reserve-diagnostic/v1",
+  "recorded_date": "2026-12-02",
+  "official_benchmark": false,
+  "selection": "One cav-dwa-law-fem episode selected after inspecting an early fainting death in the development panel. Not a held-out test or a mean-progress estimate.",
+  "frozen_source_commit": "c3352ddf79e03970735da781bac8c60609313e97",
+  "harness_commit": "2461075b5b42dcd58da1dc0ebad6f674b50590aa",
+  "nle_source_commit": "70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655",
+  "seed_setup": {
+    "secret": "public",
+    "evaluation_id": "ascension-foundation-development-v2",
+    "trajectory_id": 0,
+    "derived": {
+      "trajectory_id": 0,
+      "core_seed": 2140248116092677573,
+      "display_seed": 7656104748501399075,
+      "level_seed": 3670688777866550010,
+      "bot_seed": 2358211164492916884
+    }
+  },
+  "runner": {
+    "path": "tools/devrun.py",
+    "max_steps": 100000,
+    "no_progress_timeout": 10000,
+    "python_hash_seed": 0,
+    "workers": 1,
+    "notes": "Native diagnostic runner, normal game with no wizard mode. Uses a frozen copy of source before play."
+  },
+  "baseline": {
+    "configuration_override": {},
+    "metrics": {
+      "ident": "cav-dwa-law-fem",
+      "seed": 0,
+      "progress": 0.02081163581974355,
+      "milestone": "Xp:3",
+      "depth": 1,
+      "turns": 3786,
+      "steps": 3976,
+      "cause": "killed by a large kobold",
+      "end_status": "1",
+      "error": null
+    }
+  },
+  "candidate": {
+    "configuration_override": {
+      "*": {
+        "jf_config.LICHEN_RESERVE": 1
+      }
+    },
+    "metrics": {
+      "ident": "cav-dwa-law-fem",
+      "seed": 0,
+      "progress": 0.445181408701678,
+      "milestone": "Dlvl:24",
+      "depth": 24,
+      "turns": 12327,
+      "steps": 14356,
+      "cause": "killed by a raven",
+      "end_status": "1",
+      "error": null
+    }
+  },
+  "candidate_minus_baseline_percentage_points": 42.43697728819345,
+  "repeat_with_full_message_retention": {
+    "same_game_metrics": true,
+    "retained_message_count": 4393
+  },
+  "unapplied_exact_identity_override_control": {
+    "configuration_override": {
+      "cav-dwa-law-fem": {
+        "jf_config.LICHEN_RESERVE": 1
+      }
+    },
+    "observed_initial_identity": "cav",
+    "override_applied": false,
+    "metrics_equal_baseline": true,
+    "interpretation": "Not an intervention result. It exposed the initial-observation identity parser defect."
+  },
+  "public_reserve_consumption_evidence": [
+    {
+      "picked_up_turn": 4567,
+      "weak_notice_turn": 4893,
+      "eat_command_turn": 4894,
+      "finished_turn": 4898,
+      "pickup_message": "m - a lichen corpse.",
+      "finished_message": "This lichen corpse tastes okay.  You finish eating the lichen corpse."
+    },
+    {
+      "picked_up_turn": 5328,
+      "weak_notice_turn": 6119,
+      "eat_command_turn": 6126,
+      "finished_turn": 6130,
+      "pickup_message": "i - 2 crude daggers (at the ready).  o - a lichen corpse.",
+      "finished_message": "This lichen corpse tastes okay.  You finish eating the lichen corpse."
+    },
+    {
+      "picked_up_turn": 7991,
+      "weak_notice_turn": 10912,
+      "eat_command_turn": 10912,
+      "finished_turn": 10916,
+      "pickup_message": "r - a runed dagger.  w - a lichen corpse.",
+      "finished_message": "You finish eating the lichen corpse."
+    }
+  ],
+  "baseline_final_public_messages": [
+    [
+      3723,
+      "The giant rat bites!  Slasher picks up a lichen corpse."
+    ],
+    [
+      3723,
+      "You finish your prayer.  You feel that Anu is displeased."
+    ],
+    [
+      3736,
+      "You faint from lack of food.  Slasher drops a lichen corpse."
+    ],
+    [
+      3741,
+      "Slasher picks up a lichen corpse.  You regain consciousness."
+    ],
+    [
+      3757,
+      "You can hear again.  You faint from lack of food."
+    ],
+    [
+      3775,
+      "You faint from lack of food.  You regain consciousness."
+    ],
+    [
+      3777,
+      "The large kobold throws a dart!  You are hit by a dart."
+    ],
+    [
+      3778,
+      "The dagger hits the large kobold.  You faint from lack of food."
+    ],
+    [
+      3779,
+      "The large kobold throws a dart!  You are almost hit by a dart."
+    ],
+    [
+      3781,
+      "The large kobold throws a dart!  You are hit by a dart."
+    ],
+    [
+      3786,
+      "The large kobold swings his sling.  The large kobold hits!"
+    ]
+  ],
+  "mechanics": {
+    "nle_eat_source": "https://github.com/NetHack-LE/nle/blob/70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655/src/eat.c",
+    "nle_monster_source": "https://github.com/NetHack-LE/nle/blob/70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655/src/monst.c",
+    "lichen_corpse_nutrition": 200,
+    "lichen_corpse_weight": 20,
+    "lichen_and_lizard_do_not_rot": true,
+    "existing_agent_policy": "reserve_corpse keeps at most the configured number while below Weak, not diving, and within weight capacity. edible_carried_food includes lichen. eat_from_inventory allows consumption at Weak when prayer is unsafe or food-first applies, and at Fainting. The existing LIZARD_KEEP rule excludes the first lizard from ordinary food."
+  },
+  "limitations": [
+    "One selected identity and one dungeon, no claim of aggregate improvement or statistical significance.",
+    "The first observed stored lichen pickup is later than the baseline death. The divergent trajectory is not proof that storage alone prevented that exact prayer failure.",
+    "An isolated all-73-identity ablation is required before promotion. It must remain separate from the DIVE_TURN=15000 experiment.",
+    "No reason for the disabled default or historical negative reserve trial was found in the two available repository commits, CHANGES.md, or local docs."
+  ],
+  "artifact_sha256": {
+    "progression-diagnostics-v2/cav-dwa-law-fem__0.json": "4f012d939e33d95863ded03fc48a0ee89b00539cb9bad8b6240ff01597e40162",
+    "progression-lichen-reserve-wildcard-v2/cav-dwa-law-fem__0.json": "a5da2750d9204dbbd69a5d562a4deb5f2136aa69f9a51122bb29965b6cb074c1",
+    "progression-lichen-reserve-trace-v2/cav-dwa-law-fem__0.json": "46d21dbaf579b32122ade14f0c0472ef2358f660e8c7d68a70c42088989f106a",
+    "progression-lichen-reserve-v2/cav-dwa-law-fem__0.json": "ee2e08cdfc23f08c0c2d087c2e49459e52b6093688fb1c49ec54a1c37ee4df82"
+  },
+  "frozen_source_sha256": {
+    "bot.py": "32d34998c279ff1c946240f83860e76cdb76ff564d2f83c66dfc59c9779f5e0a",
+    "roles.py": "fefc062d6b997b545a2ea99043619e4fbf022d97e8870065700ee4f362768593",
+    "nhbot/agent.py": "b9d9bc3b8df4c8a51796c396caed2c1cc51b40d1063f2928081e41222aa21205",
+    "nhbot/global_logic.py": "0d32a62c3c762158bb6301ac928bf45c3e70330947c189dae33fa631ff6f5eff",
+    "nhbot/jf_config.py": "5eb0c4ac477f507b4c3997b5a7b8c15ba8160a6afeef5c99720de58ee4be5dfe"
+  }
+}

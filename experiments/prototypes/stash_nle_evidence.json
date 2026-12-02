@@ -1,0 +1,144 @@
+{
+  "schema": "nethacker.experimental-stash-fixture/v1",
+  "experimental": true,
+  "dev_wizard_fixture": true,
+  "benchmark_evaluation": false,
+  "candidate_runtime_modified": false,
+  "seed": 1001,
+  "setup": "wizard level30, created hostile wererat and observed infectious bite, clear/wishes/identification, forced were/natural forms; unrelated gear removed",
+  "engine": {
+    "nle_version": "1.3.0",
+    "nle_source_commit": "70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655",
+    "python_version": "3.11.18",
+    "wizard": true,
+    "spawn_monsters": false,
+    "fix_moon_phase": true,
+    "seed_arguments": [
+      1001,
+      1002,
+      false,
+      1003
+    ],
+    "raw_time_frozen": false
+  },
+  "source_sha256": {
+    "temporary_stash_nle.py": "9ad858006485953c04457eb4d94a0ff4b682ae1250cf1ea903a6dfdf47393018",
+    "temporary_stash.py": "72bca1d2b114915d5aeb2f71a81bf334f7fd607ded85c0a3868712ad760597b2",
+    "quest_scenario.py": "f54120d44c295643e45991594d7f0064457050a25c8d7164a324096b28eb4511"
+  },
+  "reproduce": "python experiments/prototypes/temporary_stash_nle.py --wizard-fixture --out experiments/prototypes/stash_nle_evidence.json",
+  "lycanthropy_setup_dialogue": [
+    "The wererat bites!  You feel feverish."
+  ],
+  "scope": "ordinary one-item drop, observed encumbrance relief, and normal pickup at observed stash",
+  "limitations": [
+    "wizard prepared resources, infection encounter and transformation timing",
+    "not navigation or food search",
+    "one prepared case",
+    "no performance claim"
+  ],
+  "initial_encumbrance": 5,
+  "after_drop_encumbrance": 0,
+  "credited_drops": 1,
+  "drop_attempts": 1,
+  "recovery_attempts": 1,
+  "recovered": true,
+  "stash_position": [
+    0,
+    1,
+    5,
+    8
+  ],
+  "floor_before": "You see no objects here.",
+  "floor_recovery": "You see here an uncursed +0 plate mail.",
+  "food_and_cure_preserved": true,
+  "ordinary_keycodes": [
+    100,
+    112,
+    32,
+    58,
+    44
+  ],
+  "trace": [
+    {
+      "phase": "unload",
+      "kind": "drop",
+      "keycode": 100,
+      "turn": 22,
+      "encumbrance": 5
+    },
+    {
+      "phase": "unload",
+      "kind": "drop",
+      "keycode": 112,
+      "turn": 22,
+      "encumbrance": 5
+    },
+    {
+      "phase": "unload",
+      "kind": "drop",
+      "keycode": 32,
+      "turn": 22,
+      "encumbrance": 0
+    },
+    {
+      "phase": "unload",
+      "kind": "drop_verified",
+      "keycode": null,
+      "turn": 23,
+      "encumbrance": 0
+    },
+    {
+      "phase": "recover",
+      "kind": "pickup",
+      "keycode": 44,
+      "turn": 23,
+      "encumbrance": 0
+    },
+    {
+      "phase": "recover",
+      "kind": "recovered",
+      "keycode": null,
+      "turn": 24,
+      "encumbrance": 0
+    }
+  ],
+  "checkpoint": {
+    "schema": "temporary-stash-prototype/v1",
+    "budgets": [
+      4,
+      20,
+      4,
+      20,
+      2000
+    ],
+    "drop_attempts": 1,
+    "recovery_attempts": 1,
+    "drop_started": 22,
+    "recovery_started": 23,
+    "last_turn": 24,
+    "blocked": false,
+    "records": [
+      {
+        "signature": [
+          "uncursed +0 plate mail",
+          2006
+        ],
+        "position": [
+          0,
+          1,
+          5,
+          8
+        ],
+        "attempted_turn": 22,
+        "floor_count_before": 0,
+        "inventory_count_before": 1,
+        "inventory_removed": true,
+        "burden_improved": true,
+        "recovered": true,
+        "uncertain": false
+      }
+    ]
+  },
+  "completion_modal": false
+}

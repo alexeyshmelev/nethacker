@@ -37,12 +37,36 @@ def _specialist(ident):
     return None
 
 
+def _startup_command(name):
+    # Import lazily so parsing/configuration tests do not require NLE.
+    import nle.nethack as nh
+    return tuple(nh.ACTIONS).index(getattr(nh.Command, name))
+
+
+def _prompt_active(observation):
+    try:
+        flags = observation["misc"]
+        return len(flags) != 3 or any(bool(flag) for flag in flags)
+    except (KeyError, TypeError, ValueError):
+        return True
+
+
 class Bot:
     """Routes each identity to an engine: nhbot (an AutoAscend descendant) or a specialist."""
 
     def __init__(self) -> None:
         self._drivers = {}
         self._driver = None
+        self._driver_module = None
+        self._identity = None
+        self._probe_phase = None
+        self._probe_actions = 0
+        self._reset_observation = None
+
+    # A normal probe uses Ctrl-X then ESC. Bound recovery from an unexpected
+    # initial prompt, missing menu, or stale observation before handing the
+    # game to the existing main engine's prompt recovery.
+    IDENTITY_PROBE_MAX_ACTIONS = 6
 
     def _get(self, module_name):
         if module_name not in self._drivers:
@@ -55,16 +79,62 @@ class Bot:
             ident = roles.identity(initial_observation)
         except Exception:  # noqa: BLE001
             pass
-        module_name = _specialist(ident) or "adapter"
+        self._identity = ident
+        self._driver = None
+        self._driver_module = None
+        self._probe_actions = 0
+        # Main-engine reset reads the original calendar notice to initialize
+        # prayer luck. Keep that real observation through the public probe.
+        self._reset_observation = {
+            key: value.copy() if callable(getattr(value, "copy", None)) else value
+            for key, value in initial_observation.items()
+        }
+        if roles.is_complete_identity(ident):
+            self._activate(initial_observation)
+        else:
+            self._probe_phase = "prepare"
+
+    def _activate(self, observation, *, allow_specialist=True):
+        ident = self._identity
+        module_name = (_specialist(ident) if allow_specialist else None) or "adapter"
         if module_name == "adapter":
             try:
                 roles.apply(ident)
             except Exception:  # noqa: BLE001 -- a bad override must never cost the episode
                 pass
         self._driver = self._get(module_name)
-        self._driver.reset(initial_observation)
+        self._driver_module = module_name
+        self._probe_phase = None
+        self._driver.reset(self._reset_observation if self._reset_observation is not None else observation)
+        self._reset_observation = None
+
+    def _probe_identity(self, observation):
+        try:
+            observed = roles.identity(observation)
+        except Exception:  # noqa: BLE001
+            observed = None
+        if roles.is_complete_identity(observed) or self._identity is None:
+            self._identity = observed
+        prompt = _prompt_active(observation)
+        if not prompt and (roles.is_complete_identity(self._identity) or self._probe_phase == "attributes"):
+            self._activate(observation)
+            return None
+        if self._probe_actions >= self.IDENTITY_PROBE_MAX_ACTIONS:
+            # Never initialize a specialist while still inside our menu.
+            # The main engine has an existing bounded prompt/restart path.
+            self._activate(observation, allow_specialist=not prompt)
+            return None
+        self._probe_actions += 1
+        if prompt:
+            return _startup_command("ESC")
+        self._probe_phase = "attributes"
+        return _startup_command("ATTRIBUTES")
 
     def act(self, observation):
+        if self._driver is None:
+            action = self._probe_identity(observation)
+            if action is not None:
+                return action
         return self._driver.act(observation)
 
     def close(self):

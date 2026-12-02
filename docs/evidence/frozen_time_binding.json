@@ -1,0 +1,81 @@
+{
+  "schema": "nethacker.frozen-time-validation/v1",
+  "development_only": true,
+  "benchmark_evaluation": false,
+  "official_leaderboard_result": false,
+  "reason": "Pinned engine seeds moon/night effects but sets ubirthday from raw C time(), which affects ant species, shopkeeper selection and glass-gem pricing.",
+  "source_evidence": {
+    "birthday_assignment": "NetHack-LE/nle@70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655 src/u_init.c:648-652",
+    "ant_selection": "src/mkroom.c:487-512, with anthole generation after depth12 in src/mklev.c:789-790",
+    "shopkeeper_selection": "src/shknam.c:517-540",
+    "glass_gem_pricing": "src/shk.c:2080-2085",
+    "engine_written_birth_timestamp": "src/topten.c:375-377"
+  },
+  "interposer": {
+    "schema": "nethacker.c-time-interposer/v1",
+    "development_only": true,
+    "official_leaderboard_result": false,
+    "source": "/workspace/scratch/40c6ef8628ab/nethacker-next/tools/frozen_time.c",
+    "source_sha256": "e0180bdfc7ce4019e35b44f85ec457246b3f9909f4eba286e6ddd22830b51106",
+    "library": "/workspace/scratch/40c6ef8628ab/frozen-time/libnethacker_frozen_time.so",
+    "library_sha256": "e9b3903ce2b6cecca4ef6ce6a5e4f815915336e9aeddfd892307e73cf6f5d053",
+    "compiler": "/usr/bin/cc",
+    "compiler_version": "cc (Debian 14.2.0-19) 14.2.0",
+    "compiler_flags": [
+      "-std=c11",
+      "-O2",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fPIC",
+      "-shared",
+      "-fvisibility=hidden",
+      "-Wl,-z,relro,-z,now"
+    ],
+    "intercepted_symbols": [
+      "time"
+    ],
+    "unmodified_clocks": [
+      "clock_gettime",
+      "gettimeofday",
+      "CLOCK_MONOTONIC"
+    ],
+    "epoch_environment_variable": "NETHACKER_FROZEN_EPOCH",
+    "frozen_epoch": 1700000000,
+    "command": [
+      "/workspace/scratch/40c6ef8628ab/nethack-pinned-venv/bin/python",
+      "tools/frozen_time_probe.py",
+      "--out",
+      "/workspace/scratch/40c6ef8628ab/frozen-time/binding-1.json"
+    ],
+    "prior_ld_preload": ""
+  },
+  "binding_probe": {
+    "schema": "nethacker.frozen-c-time-binding-probe/v1",
+    "development_only": true,
+    "benchmark_evaluation": false,
+    "frozen_epoch": 1700000000,
+    "libc_time_null": 1700000000,
+    "libc_time_pointer_return": 1700000000,
+    "libc_time_pointer_value": 1700000000,
+    "monotonic_elapsed_seconds": 0.025116959000115457,
+    "python_realtime_elapsed_seconds": 0.025118350982666016,
+    "nle_xlog_starttime": 1700000000,
+    "nle_binding_verified": true,
+    "nle_version": "1.3.0",
+    "initial_public_observation_sha256": "36ecee8ab700a51dd5e3d30fd7114d7d5752fec39e149ee09e12c1b9a7c10a2d",
+    "source_sha256": "e0180bdfc7ce4019e35b44f85ec457246b3f9909f4eba286e6ddd22830b51106",
+    "library_sha256": "e9b3903ce2b6cecca4ef6ce6a5e4f815915336e9aeddfd892307e73cf6f5d053",
+    "source_commit": "70cb9b5260d05b38ee1ee1b0228d5f6f8ca54655",
+    "seed_namespace": "public:c-time-binding-diagnostic",
+    "trajectory_id": 0,
+    "policy": "no bot, two ordinary VERSION commands followed by harness budget termination",
+    "time_evidence": "engine-written xlogfile starttime from topten.c, never supplied to a policy"
+  },
+  "scope": "Overrides only C time(). Upstream harness and policy unchanged. Trustworthy post-episode xlog evidence is never supplied to a policy. Does not claim an official benchmark score.",
+  "reproduce": "python tools/with_frozen_time.py --epoch 1700000000 --build-dir /path/to/build --manifest /path/to/manifest.json -- python tools/frozen_time_probe.py --out /path/to/probe.json",
+  "exported_dynamic_symbols": [
+    "time"
+  ],
+  "symbol_verification": "nm -D --defined-only confirmed that time is the only exported shim symbol"
+}
