@@ -27,6 +27,77 @@ at a time. Character-specific decisions may use public role, equipment and
 observed hazards. They must not identify a public dungeon or choose a policy
 from an initial-observation fingerprint.
 
+## Design before implementation and bounded use of compute
+
+Plan from the pinned rules and existing evidence before changing runtime code.
+Full-game panels are conditional measurement stages. They are not the default
+way to discover a parser error, an inactive feature, or an incomplete design.
+The eight-dungeon development panel and twenty-dungeon holdout below are
+deferred until the earlier gates justify them. This section changes the work
+sequence and does not change the frozen candidate or its measured results.
+
+Before implementing a policy, complete this design record:
+
+| Design question | Required output |
+|---|---|
+| What failure does this address? | Existing trace evidence, its scope, and the specific state/action sequence to change. |
+| What does the game actually permit? | Pinned rule sources, prerequisites, effects, and exceptions. Keep source facts separate from policy choices. |
+| What can the bot know? | Exact production parser for every required observation, freshness rules, and explicit unknown values. |
+| What does the controller do? | State and transition table with entry conditions, emitted action, expected next observation, and fallback. |
+| Who owns an interactive command? | Priority relative to prompts, emergencies, combat and navigation, with a single command owner. |
+| What survives interruption? | Episode-scoped ledger and budgets, restart reconciliation, and state that must be discarded. |
+| When does it stop? | Attempt, input-action, world-turn and route budgets, with a bounded exit for each failure. |
+| What proves success? | Observed effects and telemetry, not merely an issued key or completed function. |
+| What remains uncertain? | The smallest check that can resolve each uncertainty and the decision its result would change. |
+
+Walk through the ordinary path and the relevant failure paths on paper. Include
+missing evidence, an unexpected prompt, a new hostile, a changed form or level,
+and a same-episode restart when those events can affect the policy. Review the
+design and source diff for contradictions before execution. Do not copy a
+prototype into production while its required observation fields have no
+verified parser or its command ownership is unresolved.
+
+### Validation ladder
+
+1. **Static review.** Reuse the rule catalogue, source, prior traces and recorded
+   fixture evidence. Resolve contradictions without running games.
+2. **Affected correctness checks.** After a small implementation change, run
+   the existing checks it can invalidate and new cases for genuinely new
+   transitions. Do not rerun unrelated full suites after documentation edits.
+3. **Targeted engine checks.** Use a prepared scenario only when an ordinary
+   command, parser boundary or engine effect remains uncertain. Reuse unchanged
+   fixtures and results where their code and runtime dependencies still match.
+4. **Activation diagnosis.** If necessary, predeclare a small legal-game
+   diagnostic to establish that the policy activates and interacts correctly
+   with the scheduler. Selected games do not estimate all-identity progression.
+5. **Performance comparison.** Launch an all-73-identity panel only after the
+   mechanism and integration have passed their gates. Use a frozen candidate,
+   matched protocol and a declared stopping rule. Reserve a separate holdout
+   for the selected policy.
+
+Before any execution batch, record its question, decision alternatives, reason
+existing evidence is insufficient, maximum episodes, per-episode action and
+timeout limits, worker count, and expected cost from available measurements.
+Keep CPU time separate from elapsed time. More workers can shorten a run
+without reducing its total CPU demand. If throughput is unknown, obtain timing
+from the first already-necessary narrow check instead of launching a large
+pilot solely to estimate speed. Reuse a baseline only when both the measured
+policy and evaluation protocol match exactly.
+
+A correctness failure can stop a diagnostic or invalidate a comparison.
+Preserve all resulting records and label an interrupted panel incomplete.
+Do not stop, extend, or selectively report a performance panel because its
+interim score is favorable. Additional runs need a named remaining uncertainty
+or a declared promotion gate. Avoid blind parameter sweeps and repeated runs
+that cannot change the implementation or evaluation decision.
+
+Planning can establish dependency consistency and make boundedness and
+protected-item invariants reviewable. It cannot establish the frequency of a
+rare event or a 60% expected progression score without full-game evidence.
+Lean is an option for a small, valuable state-machine invariant if its
+formalization cost is justified. A proof about that model would not validate
+the production parser, the complete engine, or the policy's progression score.
+
 ## 1. Recoverable temporary stash during lycanthropic overload
 
 ### Observed problem
@@ -50,8 +121,16 @@ and `blocked` states. Trigger on an observed lycanthropic form and severe
 encumbrance. Record the episode, level and square, dropped item descriptions and
 counts, observed load before and after each drop, and the recovery deadline.
 
-Choose the smallest practical drop set that restores movement and eating.
-Prefer reaching Slight encumbrance or better to remove the extra hunger cost.
+For the first integration, preserve the prototype's explicit objective:
+bounded unloading while observed burden is severe, with a ledger that supports
+recovery. Select the heaviest eligible item, one transaction at a time, and stop
+dropping when observed burden falls below rank 4. This policy may reduce the
+number of drop commands, but it does not minimize dropped value or weight and
+does not ensure Slight encumbrance or better. Reducing the remaining hunger
+cost or optimizing the drop set is a separate policy change, requiring its own
+design and evidence. Do not describe the current policy as an optimal or
+minimum-loss drop set.
+
 Keep objective artifacts, useful food and cures, and the means needed for the
 current escape. Never assume an equipped or cursed object can be dropped.
 Weight estimates only propose a drop. The resulting public inventory and
@@ -64,6 +143,36 @@ currently acceptable route. Refresh floor evidence before pickup. A vanished
 item, changed level, dangerous return route, or failed prompt ends or defers
 recovery instead of causing an endless loop. Preserve the transaction across a
 same-episode worker restart. Do not copy stale inventory letters.
+
+### Integration contracts to settle before runtime edits
+
+The isolated transaction is not yet a complete integration design. Resolve
+these interfaces through source inspection before wiring it into an engine:
+
+- **Public evidence adapter.** Map each `StashObservation` field to the exact
+  production parser. Ownership, form, a non-shop safe floor, complete inventory,
+  floor entries, and pickup selections need explicit evidence. Unknown must not
+  become false. Define how an ordinary floor inspection produces evidence for
+  the current observation revision.
+- **Command ownership.** Specify the sole owner of each drop, More, pickup and
+  confirmation phase. Emergency and combat priority must be able to interrupt
+  the transaction without a competing handler sending a second key. Advance
+  at most once per fresh observation and reconcile the next frame before
+  allowing another command owner to act.
+- **Episode lifecycle.** The first integration keeps one stash location and
+  the existing finite attempt budgets for the entire episode. A later infection
+  does not reset them. A new game clears the ledger. A same-episode restart
+  preserves it and the spent budgets while discarding pending keys and stale
+  observation revisions. Any broader lifecycle is a separate design change.
+- **Return and foraging.** Specify their schedulers, route evidence, danger
+  conditions, absolute budgets, and termination rules separately from the drop
+  transaction. Return requires an observed acceptable route and a fresh floor
+  inspection on arrival. The prototype currently implements neither navigation
+  nor food search, so neither may be credited as complete.
+- **Activation evidence.** Define compact events for eligibility, refusal
+  reason, command issued, observed effect, interruption, recovery, and equipment
+  still missing. Existing identical episode scores do not show whether a skill
+  was eligible, invoked, or blocked. Establish activation before broad scoring.
 
 ### Reuse, fixtures and decision gate
 
@@ -236,14 +345,25 @@ setup is a mechanic test and cannot supply an item or location in a scored game.
 
 ## Common full-panel promotion rule
 
-1. Pass the stage's positive and negative engine fixtures. Freeze source,
+These are conditional later stages, not work scheduled for the next edit.
+First complete the design record and validation ladder above. The proposed
+eight- and twenty-dungeon counts are planning choices, not a proof of adequate
+statistical power. Reassess feasibility and the required precision using
+development evidence before declaring a new performance experiment. If the
+required evidence is too expensive, report the uncertainty and leave the
+performance claim unestablished.
+
+1. Establish legal activation and pass the stage's relevant positive and
+   negative engine fixtures. Freeze source,
    feature settings, runtime, clock setup, resource limits and panel membership
    before launching either arm. Repeatability checks precede causal comparisons.
 2. Use all 73 identities on every declared dungeon. The current two-dungeon
-   validation is an initial screen. For the next development round, predeclare
+   validation is an initial screen. Once a development comparison is justified,
+   the provisional design is to predeclare
    eight fresh dungeon indices per arm, 584 episodes, and a fixed set of policy
    alternatives. Reuse only results with identical protocol metadata.
-3. Choose one complete candidate using development evidence. Compare it with the
+3. Choose one complete candidate using development evidence. Once a holdout
+   comparison is justified, the provisional design is to compare it with the
    frozen baseline on a separately declared 20-dungeon holdout, 1,460 episodes
    per arm. Do not inspect part of the holdout and then change the policy,
    select identities, or extend the run until a favorable result appears.

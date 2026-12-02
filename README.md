@@ -24,6 +24,7 @@ place has not been established. See the [explicit target](experiments/engineerin
 ## Start here
 
 - [Latest development results and next algorithm](docs/progression-development-2026-12-02.md)
+- [Design before implementation and bounded use of compute](docs/next-algorithm-plan.md#design-before-implementation-and-bounded-use-of-compute)
 - [Research, critical flaws and development roadmap](docs/research-and-roadmap-2026-12-02.md)
 - [Exact action catalogue](knowledge/actions.md) and [machine-readable rules](knowledge/rules.json)
 - [Prior repository audit](docs/prior-repository-audit.md) and [public solution audit](docs/public-solutions-research.md)
